@@ -1,4 +1,4 @@
-name: Studio Tooling & Config Sanity
+name: Studio Tooling & Godot 4 Headless Verification
 
 on:
   push:
@@ -22,3 +22,30 @@ jobs:
         run: |
           python3 -m py_compile game/tools/*.py tools/game_studio/*.py tools/art_factory/*.py
           python3 -c 'import json, pathlib; [json.loads(pathlib.Path(p).read_text(encoding="utf-8")) for p in ["tools/game_studio/config.json", "game/addons.lock.json", "game/data/atlases/shadow_vanguard_role.json", "game/data/atlases/shadow_vanguard_effup.json"]]; print("JSON configs valid")'
+
+  godot-headless:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Cache Godot 4.7.2 Linux binary
+        id: cache-godot
+        uses: actions/cache@v4
+        with:
+          path: /tmp/godot-4.7.2
+          key: godot-linux-4.7.2-stable
+
+      - name: Install Godot 4.7.2 Linux binary
+        if: steps.cache-godot.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p /tmp/godot-4.7.2
+          curl -sSL "https://github.com/godotengine/godot-builds/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.x86_64.zip" -o /tmp/godot.zip
+          unzip -q /tmp/godot.zip -d /tmp/godot-4.7.2
+          chmod +x /tmp/godot-4.7.2/Godot_v4.7.2-stable_linux.x86_64
+
+      - name: Import Godot project and run headless test suite
+        run: |
+          GODOT="/tmp/godot-4.7.2/Godot_v4.7.2-stable_linux.x86_64"
+          "$GODOT" --headless --path game --import
+          "$GODOT" --headless --path game --script res://tests/test_runner.gd
