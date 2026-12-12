@@ -1,0 +1,54 @@
+name: "[WO] Studio Work Order"
+description: Phiếu giao việc kỹ thuật có phạm vi rõ ràng để đội thợ thực thi / Scoped implementation work order
+title: "[WO] "
+labels: ["type:work-order", "status:ready-for-worker"]
+body:
+  - type: dropdown
+    id: phase
+    attributes:
+      label: Giai đoạn / Phase
+      options:
+        - sprint:phase-1 (Core Faithful)
+        - sprint:phase-2 (2D Silhouette Next)
+        - sprint:phase-3 (Original IP)
+    validations:
+      required: true
+  - type: dropdown
+    id: owner_director
+    attributes:
+      label: Giám đốc đề xuất / Originating Co-Director
+      options:
+        - director:muse
+        - director:neon
+    validations:
+      required: true
+  - type: textarea
+    id: target_files
+    attributes:
+      label: Tệp được phép sửa & Vùng cấm chạm / Target Files & Freeze Zone
+      description: Liệt kê chính xác tệp cần sửa và những tệp tuyệt đối không được sửa lan.
+      placeholder: |
+        - Được phép sửa: game/scripts/combat/fighter_actor.gd, game/tests/test_runner.gd
+        - Không chạm: game/project.godot, game/data/db/heroes.json
+    validations:
+      required: true
+  - type: textarea
+    id: requirements
+    attributes:
+      label: Yêu cầu kỹ thuật đo được / Acceptance Criteria
+      description: Mô tả ngắn gọn, rõ ràng hành vi cần đạt (giữ <= 1.5 KB để đội thợ chạy gọn).
+    validations:
+      required: true
+  - type: textarea
+    id: lore_and_quality
+    attributes:
+      label: Đối chiếu chất LoS 1 & Nghiên cứu cộng đồng / LoS 1 DNA Check
+      description: Khẳng định bám sát 2D bóng đen, không P2W, giải quyết đúng nỗi đau trong docs/RESEARCH_AND_VISION.md.
+      value: Giữ trọn phong cách 2D bóng đen tốc độ cao của LoS 1, không thêm tường nạp/VIP/AI slop.
+  - type: input
+    id: verification
+    attributes:
+      label: Lệnh tự kiểm tra / Verification Command
+      value: "godot4 --headless --path game --script res://tests/test_runner.gd"
+    validations:
+      required: true

@@ -1,0 +1,37 @@
+name: "[RFC] Co-Director Architecture & Strategy Proposal"
+description: Đề xuất thiết kế GDD, cân bằng 30 tướng, chế độ mới hoặc thay đổi kiến trúc / Strategic or architectural RFC
+title: "[RFC] "
+labels: ["type:director-rfc"]
+body:
+  - type: dropdown
+    id: director_author
+    attributes:
+      label: Giám đốc khởi tạo / Proposing Co-Director
+      options:
+        - director:muse
+        - director:neon
+    validations:
+      required: true
+  - type: textarea
+    id: proposal_summary
+    attributes:
+      label: Quyết định & Đề xuất cốt lõi / Proposal Summary
+    validations:
+      required: true
+  - type: textarea
+    id: community_alignment
+    attributes:
+      label: Cơ sở tâm lý người chơi (docs/RESEARCH_AND_VISION.md)
+      description: Đề xuất này giải quyết mong muốn nào của fan LoS 1 và tránh bẫy gì của LoS 2/3?
+    validations:
+      required: true
+  - type: textarea
+    id: risks_and_blindspots
+    attributes:
+      label: Rủi ro, điểm mù & phương án giảm thiểu / Risks & Mitigations
+    validations:
+      required: true
+  - type: textarea
+    id: spawned_work_orders
+    attributes:
+      label: Các phiếu Work Order dự kiến tách ra / Proposed Child Work Orders

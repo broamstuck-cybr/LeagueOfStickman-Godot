@@ -1,0 +1,70 @@
+{
+  "texture": "res://assets/original_heroes/shadow_vanguard_effup.png",
+  "frames": {
+    "attack_02": {
+      "region": [
+        0.0,
+        0.0,
+        256.0,
+        256.0
+      ],
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "rotated": false
+    },
+    "attack_03": {
+      "region": [
+        256.0,
+        0.0,
+        256.0,
+        256.0
+      ],
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "rotated": false
+    },
+    "attack_04": {
+      "region": [
+        512.0,
+        0.0,
+        256.0,
+        256.0
+      ],
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "rotated": false
+    },
+    "attack_05": {
+      "region": [
+        0.0,
+        256.0,
+        256.0,
+        256.0
+      ],
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "rotated": false
+    },
+    "attack_06": {
+      "region": [
+        256.0,
+        256.0,
+        256.0,
+        256.0
+      ],
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "rotated": false
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "godot_target": "4.7.2",
+  "addons": [
+    {
+      "name": "phantom_camera",
+      "repo": "ramokz/phantom-camera",
+      "tag": "v0.12.1.1",
+      "source_subdir": "addons/phantom_camera",
+      "target_dir": "addons/phantom_camera",
+      "license": "MIT",
+      "purpose": "Smooth 2D player framing, arena bounds, boss camera transitions, and screen shake orchestration"
+    },
+    {
+      "name": "beehave",
+      "repo": "bitbrain/beehave",
+      "tag": "v2.9.3",
+      "source_subdir": "addons/beehave",
+      "target_dir": "addons/beehave",
+      "license": "MIT",
+      "purpose": "Pure GDScript Behavior Trees for telegraphed Boss phases and smarter Partner AI (safe across Linux and Android export)"
+    },
+    {
+      "name": "gdUnit4",
+      "repo": "MikeSchulze/gdunit4",
+      "tag": "v6.2.3",
+      "source_subdir": "addons/gdUnit4",
+      "target_dir": "addons/gdUnit4",
+      "license": "MIT",
+      "purpose": "Structured unit and scene regression testing for combat frame logic, drops, and save schemas"
+    }
+  ]
+}

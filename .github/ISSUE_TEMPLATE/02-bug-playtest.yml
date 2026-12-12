@@ -1,0 +1,24 @@
+name: "[BUG] Playtest & Combat Feel Bug"
+description: Báo lỗi gameplay, hitbox, khung hình, âm thanh hoặc cảm giác đánh / Combat or playtest regression
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: input
+    id: target_hero_stage
+    attributes:
+      label: Tướng / Màn chơi / Hệ thống bị lỗi (Hero / Stage / System)
+      placeholder: "Ví dụ: Athy (1005) chiêu W tại Chapter 1"
+    validations:
+      required: true
+  - type: textarea
+    id: expected_vs_actual
+    attributes:
+      label: Hành vi gốc kỳ vọng vs Thực tế đang xảy ra (Expected vs Actual)
+    validations:
+      required: true
+  - type: textarea
+    id: repro_steps
+    attributes:
+      label: Cách tái hiện & Dữ liệu liên quan (Steps to Reproduce & Data Refs)
+    validations:
+      required: true

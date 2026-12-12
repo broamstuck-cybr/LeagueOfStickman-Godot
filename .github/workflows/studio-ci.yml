@@ -1,0 +1,24 @@
+name: Studio Tooling & Config Sanity
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  sanity:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check Python syntax and JSON configs
+        run: |
+          python3 -m py_compile game/tools/*.py tools/game_studio/*.py tools/art_factory/*.py
+          python3 -c 'import json, pathlib; [json.loads(pathlib.Path(p).read_text(encoding="utf-8")) for p in ["tools/game_studio/config.json", "game/addons.lock.json", "game/data/atlases/shadow_vanguard_role.json", "game/data/atlases/shadow_vanguard_effup.json"]]; print("JSON configs valid")'

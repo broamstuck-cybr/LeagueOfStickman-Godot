@@ -1,0 +1,36 @@
+# Local signing keys and credentials (never commit)
+keys/
+*.jks
+*.keystore
+*.pem
+*.key
+KEYSTORE_PASSWORD.txt
+
+# Local environment overrides
+.env
+.env.*
+!.env.example
+
+# Temporary & workspace outputs
+tmp/
+.worktrees/
+*.log
+*.bak
+__pycache__/
+*.pyc
+.DS_Store
+
+# Godot 4 editor cache & auto-generated .import sidecars (assets/, data/, addons/ remain committed)
+game/.godot/
+*.import
+
+# Never allow Android binary packages into the source repository
+*.apk
+*.obb
+*.xapk
+*.aab
+*.idsig
+*.smali
+
+# Local AI studio working notes (never commit to GitHub)
+.studio/

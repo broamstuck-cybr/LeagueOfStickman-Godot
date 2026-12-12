@@ -1,0 +1,213 @@
+{
+  "texture": "res://assets/original_heroes/shadow_vanguard_role.png",
+  "frames": {
+    "stand_00": {
+      "region": [
+        0.0,
+        0.0,
+        256.0,
+        256.0
+      ],
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "rotated": false
+    },
+    "stand_01": {
+      "region": [
+        256.0,
+        0.0,
+        256.0,
+        256.0
+      ],
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "rotated": false
+    },
+    "stand_02": {
+      "region": [
+        512.0,
+        0.0,
+        256.0,
+        256.0
+      ],
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "rotated": false
+    },
+    "stand_03": {
+      "region": [
+        768.0,
+        0.0,
+        256.0,
+        256.0
+      ],
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "rotated": false
+    },
+    "stand_04": {
+      "region": [
+        0.0,
+        256.0,
+        256.0,
+        256.0
+      ],
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "rotated": false
+    },
+    "stand_05": {
+      "region": [
+        256.0,
+        256.0,
+        256.0,
+        256.0
+      ],
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "rotated": false
+    },
+    "stand_06": {
+      "region": [
+        512.0,
+        256.0,
+        256.0,
+        256.0
+      ],
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "rotated": false
+    },
+    "stand_07": {
+      "region": [
+        768.0,
+        256.0,
+        256.0,
+        256.0
+      ],
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "rotated": false
+    },
+    "attack_00": {
+      "region": [
+        0.0,
+        512.0,
+        256.0,
+        256.0
+      ],
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "rotated": false
+    },
+    "attack_01": {
+      "region": [
+        256.0,
+        512.0,
+        256.0,
+        256.0
+      ],
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "rotated": false
+    },
+    "attack_02": {
+      "region": [
+        512.0,
+        512.0,
+        256.0,
+        256.0
+      ],
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "rotated": false
+    },
+    "attack_03": {
+      "region": [
+        768.0,
+        512.0,
+        256.0,
+        256.0
+      ],
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "rotated": false
+    },
+    "attack_04": {
+      "region": [
+        0.0,
+        768.0,
+        256.0,
+        256.0
+      ],
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "rotated": false
+    },
+    "attack_05": {
+      "region": [
+        256.0,
+        768.0,
+        256.0,
+        256.0
+      ],
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "rotated": false
+    },
+    "attack_06": {
+      "region": [
+        512.0,
+        768.0,
+        256.0,
+        256.0
+      ],
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "rotated": false
+    },
+    "attack_07": {
+      "region": [
+        768.0,
+        768.0,
+        256.0,
+        256.0
+      ],
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "rotated": false
+    }
+  }
+}
