@@ -1,0 +1,5746 @@
+{
+  "选择上场英雄": {
+    "en": "Select your hero",
+    "cn": "请选择上场英雄"
+  },
+  "上阵英雄已满": {
+    "en": "Max hero picked",
+    "cn": "上场英雄已满"
+  },
+  "万": {
+    "en": "x10k",
+    "cn": "万"
+  },
+  "首次过关奖励": {
+    "en": "1st clear reward",
+    "cn": "首次过关奖励"
+  },
+  "战利品": {
+    "en": "Prize",
+    "cn": "战利品"
+  },
+  "退出": {
+    "en": "Exit",
+    "cn": "退出"
+  },
+  "再次挑战": {
+    "en": "Rechallenge",
+    "cn": "再次挑战"
+  },
+  "下一关": {
+    "en": "Next Stage",
+    "cn": "下一关"
+  },
+  "复活": {
+    "en": "Respawn",
+    "cn": "复活"
+  },
+  "数量": {
+    "en": "Qty",
+    "cn": "数量"
+  },
+  "单价": {
+    "en": "Price",
+    "cn": "单价"
+  },
+  "最大": {
+    "en": "Max",
+    "cn": "最大"
+  },
+  "使用": {
+    "en": "Use",
+    "cn": "使用"
+  },
+  "出售": {
+    "en": "Sell",
+    "cn": "出售"
+  },
+  "该物品不能使用": {
+    "en": "Cannot use this item",
+    "cn": "该物品不能使用"
+  },
+  "攻击": {
+    "en": "ATK",
+    "cn": "攻击"
+  },
+  "防御": {
+    "en": "DEF",
+    "cn": "防御"
+  },
+  "生命": {
+    "en": "HP",
+    "cn": "生命"
+  },
+  "暴击": {
+    "en": "Crit",
+    "cn": "暴击"
+  },
+  "装备栏已满!": {
+    "en": "Equipment slot's full!",
+    "cn": "装备栏已满!"
+  },
+  "人物属性": {
+    "en": "Hero Info",
+    "cn": "人物属性"
+  },
+  "一": {
+    "en": "1",
+    "cn": "一"
+  },
+  "二": {
+    "en": "2",
+    "cn": "二"
+  },
+  "三": {
+    "en": "3",
+    "cn": "三"
+  },
+  "四": {
+    "en": "4",
+    "cn": "四"
+  },
+  "五": {
+    "en": "5",
+    "cn": "五"
+  },
+  "装备": {
+    "en": "Equip",
+    "cn": "装备"
+  },
+  "卸下": {
+    "en": "Remove",
+    "cn": "卸下"
+  },
+  "背包进阶": {
+    "en": "Advanced sack",
+    "cn": "背包进阶"
+  },
+  "等级": {
+    "en": "Lv.",
+    "cn": "等级"
+  },
+  "经验": {
+    "en": "EXP",
+    "cn": "经验"
+  },
+  "升级": {
+    "en": "Upgrade",
+    "cn": "升级"
+  },
+  "可装备": {
+    "en": "Equip",
+    "cn": "可装备"
+  },
+  "装备已满级!": {
+    "en": "Max equipment level!",
+    "cn": "装备已满级!"
+  },
+  "强化": {
+    "en": "Enhance",
+    "cn": "强化"
+  },
+  "伤害": {
+    "en": "Damage",
+    "cn": "伤害"
+  },
+  "效果": {
+    "en": "Effect",
+    "cn": "效果"
+  },
+  "冷却": {
+    "en": "CD",
+    "cn": "冷却"
+  },
+  "解锁": {
+    "en": "Unlock",
+    "cn": "解锁"
+  },
+  "技能等级不能超过人物等级!": {
+    "en": "Skill level cannot exceed hero level!",
+    "cn": "技能等级不能超过人物等级!"
+  },
+  "抽奖": {
+    "en": "Lottery",
+    "cn": "抽奖"
+  },
+  "十连抽": {
+    "en": "10×Spin",
+    "cn": "十连抽"
+  },
+  "人数限制": {
+    "en": "Available heroes",
+    "cn": "人数限制"
+  },
+  "星": {
+    "en": "Star",
+    "cn": "星"
+  },
+  "角色信息": {
+    "en": "Character info",
+    "cn": "角色信息"
+  },
+  "物品信息": {
+    "en": "Item info",
+    "cn": "物品信息"
+  },
+  "获得": {
+    "en": "Gain",
+    "cn": "获得"
+  },
+  "成功": {
+    "en": "Success",
+    "cn": "成功"
+  },
+  "基础攻击": {
+    "en": "Attack",
+    "cn": "基础攻击"
+  },
+  "技能升级成功!": {
+    "en": "Skill upgraded!",
+    "cn": "技能升级成功!"
+  },
+  "继续": {
+    "en": "Continue",
+    "cn": "继续"
+  },
+  "试玩": {
+    "en": "Trial",
+    "cn": "试玩"
+  },
+  "点击未解锁的英雄可以试玩": {
+    "en": "Click locked heroes for trial",
+    "cn": "点击未解锁的英雄可以试玩"
+  },
+  "强化成功!": {
+    "en": "Enhance Success!",
+    "cn": "强化成功!"
+  },
+  "免费": {
+    "en": "Free",
+    "cn": "免费"
+  },
+  "免费钻石": {
+    "en": "Free Gems",
+    "cn": "免费钻石"
+  },
+  "使用钻石抽奖可额外获得": {
+    "en": "Use gems to win extra equipments from lottery",
+    "cn": "使用钻石抽奖一次可额外获得"
+  },
+  "星装备背包": {
+    "en": "-star equip",
+    "cn": "星装备背包"
+  },
+  "一星装备解锁条件": {
+    "en": "Reaching level 10 unlocks 2-star sack!",
+    "cn": "人物升到10级将解锁2星背包!\n (1星装备可在章节1-6中获得)"
+  },
+  "二星装备解锁条件": {
+    "en": "Reaching level 20 unlocks 3-star sack!",
+    "cn": "人物升到20级将解锁3星背包!\n (2星装备可在章节7-10中获得)"
+  },
+  "三星装备解锁条件": {
+    "en": "Reaching level 30 unlocks 4-star sack!",
+    "cn": "人物升到30级将解锁4星背包!\n (3星装备可在章节11-14中获得)"
+  },
+  "四星装备解锁条件": {
+    "en": "Reaching level 40 unlocks 5-star sack!",
+    "cn": "人物升到40级将解锁5星背包!\n (4星装备可在章节14-24后获得)"
+  },
+  "购买": {
+    "en": "Buy",
+    "cn": "购买"
+  },
+  "是否花费": {
+    "en": "Buy or not",
+    "cn": "是否花费"
+  },
+  "背包": {
+    "en": "Bag",
+    "cn": "背包"
+  },
+  "技能": {
+    "en": "Skill",
+    "cn": "技能"
+  },
+  "商城": {
+    "en": "Shop",
+    "cn": "商城"
+  },
+  "确定": {
+    "en": "OK",
+    "cn": "确定"
+  },
+  "取消": {
+    "en": "Cancel",
+    "cn": "取消"
+  },
+  "物品详情": {
+    "en": "Item informations",
+    "cn": "物品详情"
+  },
+  "武器": {
+    "en": "Wpn",
+    "cn": "武器"
+  },
+  "防具": {
+    "en": "Shield",
+    "cn": "防具"
+  },
+  "饰品": {
+    "en": "Acc",
+    "cn": "饰品"
+  },
+  "满级": {
+    "en": "Max",
+    "cn": "满级"
+  },
+  "排行": {
+    "en": "Ranking",
+    "cn": "排行"
+  },
+  "欢迎来到火柴人联盟，让我们一起来战斗吧": {
+    "en": "Welcome to the League of Stickman! Bring your weapons, we have a tough battle ahead of us!",
+    "cn": "欢迎来到火柴人联盟，带上你的武器，我们马上就会有一场死斗了！"
+  },
+  "我们先来一起熟悉下游戏的一些基础操作吧。": {
+    "en": "Let's familiarize with some basic operation.",
+    "cn": "让我们先来一起熟悉下一些基础操作~"
+  },
+  "掌握了这些技巧，你就可以上战场进行厮杀了。": {
+    "en": "You will only survive by knowing these techniques!",
+    "cn": "只有掌握这些技巧，你才能在战场上存活下来！"
+  },
+  "是不是打到了很多极品装备呢？赶紧给自己装备上，让自己牛逼起来。": {
+    "en": "It seems the monsters dropped a few equipment…finders keepers; it's better than nothing…",
+    "cn": "听说刚才的怪物掉了几件破装备？不管了，赶紧给自己装备上，总比什么都没有来的强…"
+  },
+  "有了极品属性的装备，是不是想让装备更强，让自己更强大呢。我们来试试装备强化吧": {
+    "en": "Enhance your mediocre equipment will let you kill more minions!",
+    "cn": "显然现在这些装备有点差，我们来试着强化它，强化后应该能让你多砍几个小兵!"
+  },
+  "有了强大的装备增强自己的实力是远远不够的，我们来试试技能升级吧": {
+    "en": "These equipment are not enough to strengthen your ability; you must upgrade!",
+    "cn": "就这么点装备远不能提高你的战斗力，升级技能才是你的首选!"
+  },
+  "是不是觉得极品装备不够用了呢？我们来试试打开神秘宝箱吧，极品装备都藏在这里面呢": {
+    "en": "The battles only get harder! Find some good equipment. Let's look into this treasure…",
+    "cn": "后面的战斗会越来越难！不搞点极品装备，估计删游戏的心都有了，我们先来开个宝箱看看…"
+  },
+  "恭喜你等级达到10级，解锁一个新的背包格子，一起来看看吧。": {
+    "en": "Level 10 at last! You will gain an extra sack with equipment to strengthen your ability! Check your sack regularly.",
+    "cn": "终于升到10级了，你将获得一个额外的背包,更多的装备会更大的提升你的战斗力!注意随时查看."
+  },
+  "自己孤军奋战是不是有点孤独，召唤几个小伙伴跟我们一起战斗吧！": {
+    "en": "There are a lot of champions you could use.  Try the new great champions!",
+    "cn": "游戏里提供很多英雄给玩家操作，来试试新的强力英雄吧！"
+  },
+  "选择战场": {
+    "en": "Select battlefield",
+    "cn": "选择战场"
+  },
+  "选择一个关卡": {
+    "en": "Select stage",
+    "cn": "选择关卡"
+  },
+  "选择一个上场英雄": {
+    "en": "Select hero",
+    "cn": "选择上场英雄"
+  },
+  "进入战斗开始厮杀吧！": {
+    "en": "Fight!",
+    "cn": "开打吧!"
+  },
+  "尝试着控制人物向左移动": {
+    "en": "Move left",
+    "cn": "控制人物向左移动"
+  },
+  "尝试着控制人物向右移动": {
+    "en": "Move right",
+    "cn": "控制人物向右移动"
+  },
+  "当有两个英雄上场时可以切换操作英雄": {
+    "en": "Switch heroes (requires second hero)",
+    "cn": "切换英雄（当有2个英雄时）"
+  },
+  "这是普通攻击": {
+    "en": "Tap for to attack. Hold to combo.",
+    "cn": "点击普通攻击，按住可连续攻击"
+  },
+  "每个英雄有四个技能，试试吧": {
+    "en": "Every hero has 4 skills",
+    "cn": "每个英雄有4个技能"
+  },
+  "打开装备面板": {
+    "en": "Open [Equipment]",
+    "cn": "打开[装备]"
+  },
+  "穿上装备": {
+    "en": "Equip",
+    "cn": "穿上装备"
+  },
+  "打开强化面板": {
+    "en": "Open [Enhance]",
+    "cn": "打开强化"
+  },
+  "强化一次": {
+    "en": "Tap to enhance (hold for continuous enhancement)",
+    "cn": "点击强化（按住可连续强化）"
+  },
+  "打开技能升级面板": {
+    "en": "Open [Skill Upgrade]",
+    "cn": "打开[技能升级]"
+  },
+  "升级一次": {
+    "en": "Tap to upgrade (hold to keep upgrading)",
+    "cn": "点击升级（按住可连续升级）"
+  },
+  "打开宝箱面板": {
+    "en": "Open [Treasure]",
+    "cn": "打开[宝箱]"
+  },
+  "打开10个宝箱": {
+    "en": "Open 10 treasure",
+    "cn": "打开10个宝箱"
+  },
+  "从右向左滑动": {
+    "en": "Shift left",
+    "cn": "向左滑动"
+  },
+  "选择购买一个战友": {
+    "en": "Unlock a hero",
+    "cn": "解锁一个英雄"
+  },
+  "返回主界面，看看有什么新功能吧": {
+    "en": "Return to camp to find fun items…",
+    "cn": "返回主界面，看看有什么新功能吧！"
+  },
+  "短剑": {
+    "en": "Dagger",
+    "cn": "短剑"
+  },
+  "布甲": {
+    "en": "Quilted Armor",
+    "cn": "布甲"
+  },
+  "绿色宝珠": {
+    "en": "Ruby",
+    "cn": "红宝石"
+  },
+  "多兰剑": {
+    "en": "Machete",
+    "cn": "弯刀"
+  },
+  "多兰盾": {
+    "en": "Buckler",
+    "cn": "圆盾"
+  },
+  "多兰戒": {
+    "en": "Rune",
+    "cn": "咒文石"
+  },
+  "贪婪宝刀": {
+    "en": "War Hammer",
+    "cn": "战槌"
+  },
+  "圣盾": {
+    "en": "Rondache",
+    "cn": "轻盾"
+  },
+  "红色宝珠": {
+    "en": "Garnet",
+    "cn": "红晶"
+  },
+  "冰牙": {
+    "en": "Viceroy",
+    "cn": "阔剑"
+  },
+  "十字镐": {
+    "en": "Gladius",
+    "cn": "罗马短剑"
+  },
+  "锁子甲": {
+    "en": "Leather Armor",
+    "cn": "皮甲"
+  },
+  "小红水晶": {
+    "en": "Sapphire Ring",
+    "cn": "海蓝之戒"
+  },
+  "狂刀": {
+    "en": "Naginata",
+    "cn": "斩马刀"
+  },
+  "圆盾": {
+    "en": "Heraldic Shield",
+    "cn": "纹章盾"
+  },
+  "大红水晶": {
+    "en": "Ruby Ring",
+    "cn": "火红之戒"
+  },
+  "神秘之刃": {
+    "en": "Scotchmore",
+    "cn": "大剑"
+  },
+  "铠甲": {
+    "en": "Light Plate",
+    "cn": "轻甲"
+  },
+  "燃烧宝石": {
+    "en": "Emerald Pendant",
+    "cn": "叶绿挂坠"
+  },
+  "讽刺之剑": {
+    "en": "Orichalcum",
+    "cn": "血刃"
+  },
+  "残暴": {
+    "en": "Mountain Breaker",
+    "cn": "暴虐"
+  },
+  "腰带": {
+    "en": "Conjurer's Ring",
+    "cn": "魔力指环"
+  },
+  "魔刀": {
+    "en": "Flamberge",
+    "cn": "火舌"
+  },
+  "幽灵面具": {
+    "en": "Plate Mail",
+    "cn": "板甲"
+  },
+  "巨人腰带": {
+    "en": "Nature's Touch",
+    "cn": "自然护符"
+  },
+  "比尔弯刀": {
+    "en": "Dragon Edge",
+    "cn": "龙棱"
+  },
+  "幽魂面纱": {
+    "en": "Tabard",
+    "cn": "武斗之袍"
+  },
+  "恶魔腰带": {
+    "en": "Bloodstone",
+    "cn": "血精石"
+  },
+  "大剑": {
+    "en": "Frostblade",
+    "cn": "劈山巨刃"
+  },
+  "提玛特": {
+    "en": "Medea's Shiv",
+    "cn": "背叛之锋"
+  },
+  "荆棘护甲": {
+    "en": "Scarlet Helm",
+    "cn": "誓言头冠"
+  },
+  "邪恶圣杯": {
+    "en": "Dragontooth",
+    "cn": "龙牙坠饰"
+  },
+  "神圣之刀": {
+    "en": "Twin Fangs",
+    "cn": "干将莫邪"
+  },
+  "振奋护甲": {
+    "en": "Dragon Shield",
+    "cn": "龙盾"
+  },
+  "妖精吊坠": {
+    "en": "Devil's Gaze",
+    "cn": "恶魔的凝视"
+  },
+  "血色之剑": {
+    "en": "Omega Sword",
+    "cn": "断钢剑"
+  },
+  "蓝盾": {
+    "en": "Dragon Pelt",
+    "cn": "龙鳞宝甲"
+  },
+  "狂徒铠甲": {
+    "en": "Runed Crystal",
+    "cn": "贤者之石"
+  },
+  "阿塔戟": {
+    "en": "Malice",
+    "cn": "刑天"
+  },
+  "鳞甲": {
+    "en": "Scale Mail",
+    "cn": "鳞甲"
+  },
+  "大天使之剑": {
+    "en": "Gram",
+    "cn": "终焉圣剑"
+  },
+  "猎人的双刀": {
+    "en": "Gogol's Grief",
+    "cn": "命运之枪"
+  },
+  "猎人的斗篷": {
+    "en": "Sage Robe",
+    "cn": "贤者法衣"
+  },
+  "女神的血泪": {
+    "en": "Titan's Heart",
+    "cn": "泰坦之心"
+  },
+  "狂徒的镰刀": {
+    "en": "Dainslef",
+    "cn": "灾厄之刃"
+  },
+  "轻盈护甲": {
+    "en": "Hellstorm Shield",
+    "cn": "狱火魔盾"
+  },
+  "催化神石": {
+    "en": "Sacred Writings",
+    "cn": "大圣典"
+  },
+  "龙牙剑": {
+    "en": "Leviathan",
+    "cn": "破灭之枝"
+  },
+  "烈焰铠甲": {
+    "en": "Demon Cage",
+    "cn": "魔骨牢笼"
+  },
+  "龙胄": {
+    "en": "Saint Cross",
+    "cn": "天堂之纹"
+  },
+  "铜钱": {
+    "en": "Coin",
+    "cn": "铜钱"
+  },
+  "钻石": {
+    "en": "Gem",
+    "cn": "钻石"
+  },
+  "盖伦": {
+    "en": "Gus",
+    "cn": "盖伦"
+  },
+  "寒冰": {
+    "en": "Athy",
+    "cn": "寒冰"
+  },
+  "铁拳": {
+    "en": "Feist",
+    "cn": "铁拳"
+  },
+  "流浪": {
+    "en": "Sven",
+    "cn": "流浪"
+  },
+  "小丑": {
+    "en": "Klown",
+    "cn": "小丑"
+  },
+  "剑圣": {
+    "en": "BM",
+    "cn": "剑圣"
+  },
+  "提示1": {
+    "en": "New sack with different equipment will unlock at level 10/20/30.",
+    "cn": "10级,20级,30级时会解锁新的装备背包,每个背包对应不同的装备."
+  },
+  "提示2": {
+    "en": "You can sell extra equipment for additional income.",
+    "cn": "多余的装备可以出售,这将会是你额外的收入途径."
+  },
+  "提示3": {
+    "en": "Distribute equipment equally for max strength. Choose wisely.",
+    "cn": "理论上平均分配装备可以最大化你的战斗力,但要怎么装备…取决于你."
+  },
+  "提示4": {
+    "en": "Press [Enhance] for rapid enhancement",
+    "cn": "按住[强化]按钮可以进行快速的连续强化."
+  },
+  "提示5": {
+    "en": "Total strength is the sum of all the heroes' strength.",
+    "cn": "排行榜的总战斗力是所有英雄的战斗力总和."
+  },
+  "提示6": {
+    "en": "Upgrade equipment and enhance skill when game gets hard.",
+    "cn": "当你觉得游戏很难的时候,记得强化你的装备,升级你的技能."
+  },
+  "提示7": {
+    "en": "Lucky draw is the fastest way to a great equipment",
+    "cn": "抽宝箱是获得极品装备的最快途径"
+  },
+  "提示8": {
+    "en": "Switch heroes to use different skills to win!",
+    "cn": "灵活的切换英雄释放技能是取胜的关键!"
+  },
+  "提示9": {
+    "en": "If you cannot beat it, run away and wait for your CD to recover!",
+    "cn": "当你真的打不过的时候,试着边跑边打等CD恢复吧!"
+  },
+  "提示10": {
+    "en": "Distant attackers are harmful; kill them first!",
+    "cn": "远程单位的伤害较高,记得第一时间解决他们!"
+  },
+  "提示11": {
+    "en": "Every monster could drop an advanced equipment; good luck!",
+    "cn": "每个怪物都有可能掉落极品装备,能不能掉落,就看你的运气了."
+  },
+  "提示12": {
+    "en": "If you are stuck at a level, try another level, gain coins and equipment to enhance strength.",
+    "cn": "当你卡在某关的时候,可以试着去前面的关卡刷刷金币,刷刷装备,提升下战斗力."
+  },
+  "提示13": {
+    "en": "5 upgrades for white equipment, 10 for green, 15 for blue, 20 for purple; attributes double at final upgrade.",
+    "cn": "白色装备可强化5次,绿色10次,蓝色15次,紫色20次,满级属性翻倍."
+  },
+  "提示14": {
+    "en": "70% of enhancement cost is refunded as an enhanced item is sold.",
+    "cn": "出售强化后的装备,将保留70%的强化价格."
+  },
+  "第1章": {
+    "en": "Chapter 1",
+    "cn": "第1章"
+  },
+  "第2章": {
+    "en": "Chapter 2",
+    "cn": "第2章"
+  },
+  "第3章": {
+    "en": "Chapter 3",
+    "cn": "第3章"
+  },
+  "第4章": {
+    "en": "Chapter 4",
+    "cn": "第4章"
+  },
+  "第5章": {
+    "en": "Chapter 5",
+    "cn": "第5章"
+  },
+  "第6章": {
+    "en": "Chapter 6",
+    "cn": "第6章"
+  },
+  "第7章": {
+    "en": "Chapter 7",
+    "cn": "第7章"
+  },
+  "第8章": {
+    "en": "Chapter 8",
+    "cn": "第8章"
+  },
+  "第9章": {
+    "en": "Chapter 9",
+    "cn": "第9章"
+  },
+  "第10章": {
+    "en": "Chapter 10",
+    "cn": "第10章"
+  },
+  "第11章": {
+    "en": "Chapter 11",
+    "cn": "第11章"
+  },
+  "第12章": {
+    "en": "Chapter 12",
+    "cn": "第12章"
+  },
+  "第13章": {
+    "en": "Chapter 13",
+    "cn": "第13章"
+  },
+  "第14章": {
+    "en": "Chapter 14",
+    "cn": "第14章"
+  },
+  "第15章": {
+    "en": "Chapter 15",
+    "cn": "第15章"
+  },
+  "第16章": {
+    "en": "Chapter 16",
+    "cn": "第16章"
+  },
+  "第17章": {
+    "en": "Chapter 17",
+    "cn": "第17章"
+  },
+  "第18章": {
+    "en": "Chapter 18",
+    "cn": "第18章"
+  },
+  "第19章": {
+    "en": "Chapter 19",
+    "cn": "第19章"
+  },
+  "第20章": {
+    "en": "Chapter 20",
+    "cn": "第20章"
+  },
+  "第21章": {
+    "en": "Chapter 21",
+    "cn": "第21章"
+  },
+  "第22章": {
+    "en": "Chapter 22",
+    "cn": "第22章"
+  },
+  "第23章": {
+    "en": "Chapter 23",
+    "cn": "第23章"
+  },
+  "第24章": {
+    "en": "Chapter 24",
+    "cn": "第24章"
+  },
+  "第25章": {
+    "en": "Chapter 25",
+    "cn": "第25章"
+  },
+  "第26章": {
+    "en": "Chapter 26",
+    "cn": "第26章"
+  },
+  "第27章": {
+    "en": "Chapter 27",
+    "cn": "第27章"
+  },
+  "第28章": {
+    "en": "Chapter 28",
+    "cn": "第28章"
+  },
+  "第29章": {
+    "en": "Chapter 29",
+    "cn": "第29章"
+  },
+  "第30章": {
+    "en": "Chapter 30",
+    "cn": "第30章"
+  },
+  "第31章": {
+    "en": "Chapter 31",
+    "cn": "第31章"
+  },
+  "第32章": {
+    "en": "Chapter 32",
+    "cn": "第32章"
+  },
+  "第33章": {
+    "en": "Chapter 33",
+    "cn": "第33章"
+  },
+  "第34章": {
+    "en": "Chapter 34",
+    "cn": "第34章"
+  },
+  "第35章": {
+    "en": "Chapter 35",
+    "cn": "第35章"
+  },
+  "第36章": {
+    "en": "Chapter 36",
+    "cn": "第36章"
+  },
+  "第37章": {
+    "en": "Chapter 37",
+    "cn": "第37章"
+  },
+  "第38章": {
+    "en": "Chapter 38",
+    "cn": "第38章"
+  },
+  "第39章": {
+    "en": "Chapter 39",
+    "cn": "第39章"
+  },
+  "第40章": {
+    "en": "Chapter 40",
+    "cn": "第40章"
+  },
+  "第41章": {
+    "en": "Chapter 41",
+    "cn": "第41章"
+  },
+  "第42章": {
+    "en": "Chapter 42",
+    "cn": "第42章"
+  },
+  "第43章": {
+    "en": "Chapter 43",
+    "cn": "第43章"
+  },
+  "第44章": {
+    "en": "Chapter 44",
+    "cn": "第44章"
+  },
+  "第45章": {
+    "en": "Chapter 45",
+    "cn": "第45章"
+  },
+  "第46章": {
+    "en": "Chapter 46",
+    "cn": "第46章"
+  },
+  "第47章": {
+    "en": "Chapter 47",
+    "cn": "第47章"
+  },
+  "第48章": {
+    "en": "Chapter 48",
+    "cn": "第48章"
+  },
+  "第49章": {
+    "en": "Chapter 49",
+    "cn": "第49章"
+  },
+  "第50章": {
+    "en": "Chapter 50",
+    "cn": "第50章"
+  },
+  "第51章": {
+    "en": "Chapter 51",
+    "cn": "第51章"
+  },
+  "第52章": {
+    "en": "Chapter 52",
+    "cn": "第52章"
+  },
+  "第53章": {
+    "en": "Chapter 53",
+    "cn": "第53章"
+  },
+  "第54章": {
+    "en": "Chapter 54",
+    "cn": "第54章"
+  },
+  "第55章": {
+    "en": "Chapter 55",
+    "cn": "第55章"
+  },
+  "第56章": {
+    "en": "Chapter 56",
+    "cn": "第56章"
+  },
+  "第57章": {
+    "en": "Chapter 57",
+    "cn": "第57章"
+  },
+  "第58章": {
+    "en": "Chapter 58",
+    "cn": "第58章"
+  },
+  "第59章": {
+    "en": "Chapter 59",
+    "cn": "第59章"
+  },
+  "第60章": {
+    "en": "Chapter 60",
+    "cn": "第60章"
+  },
+  "第61章": {
+    "en": "Chapter 61",
+    "cn": "第61章"
+  },
+  "第62章": {
+    "en": "Chapter 62",
+    "cn": "第62章"
+  },
+  "第63章": {
+    "en": "Chapter 63",
+    "cn": "第63章"
+  },
+  "第64章": {
+    "en": "Chapter 64",
+    "cn": "第64章"
+  },
+  "第65章": {
+    "en": "Chapter 65",
+    "cn": "第65章"
+  },
+  "第66章": {
+    "en": "Chapter 66",
+    "cn": "第66章"
+  },
+  "第67章": {
+    "en": "Chapter 67",
+    "cn": "第67章"
+  },
+  "第68章": {
+    "en": "Chapter 68",
+    "cn": "第68章"
+  },
+  "第69章": {
+    "en": "Chapter 69",
+    "cn": "第69章"
+  },
+  "第70章": {
+    "en": "Chapter 70",
+    "cn": "第70章"
+  },
+  "宝箱": {
+    "en": "Treasure",
+    "cn": "宝箱"
+  },
+  "全部": {
+    "en": "All",
+    "cn": "全部"
+  },
+  "已装备": {
+    "en": "Equipped",
+    "cn": "已装备"
+  },
+  "寻宝": {
+    "en": "Treasure hunting",
+    "cn": "寻宝"
+  },
+  "充值": {
+    "en": "Top-up",
+    "cn": "充值"
+  },
+  "暂停": {
+    "en": "Pause",
+    "cn": "暂停"
+  },
+  "战斗力": {
+    "en": "Strength",
+    "cn": "战力"
+  },
+  "普通一星宝箱": {
+    "en": "Standard 1-star treasure",
+    "cn": "普通一星宝箱"
+  },
+  "高级一星宝箱": {
+    "en": "Deluxe 1-star treasure",
+    "cn": "高级一星宝箱"
+  },
+  "普通二星宝箱": {
+    "en": "Standard 2-star treasure",
+    "cn": "普通二星宝箱"
+  },
+  "高级二星宝箱": {
+    "en": "Deluxe 2-star treasure",
+    "cn": "高级二星宝箱"
+  },
+  "普通三星星宝箱": {
+    "en": "Standard 3-star treasure",
+    "cn": "普通三星宝箱"
+  },
+  "高级三星宝箱": {
+    "en": "Deluxe 3-star treasure",
+    "cn": "高级三星宝箱"
+  },
+  "普通四星宝箱": {
+    "en": "Standard 4-star treasure",
+    "cn": "普通四星宝箱"
+  },
+  "高级四星宝箱": {
+    "en": "Deluxe 4-star treasure",
+    "cn": "高级四星宝箱"
+  },
+  "高概率获得一星白色,绿色装备，小概率获得一星蓝色装备，微概率获得一星紫色装备": {
+    "en": "If you're lucky, you might win a 1-star equipment of any quality",
+    "cn": "有一定概率获得各种质量的一星装备,纯粹碰运气~"
+  },
+  "高概率获得一星蓝色紫色装备，十连抽必得一星紫色装备": {
+    "en": "1 purple equipment in 10 lucky draws…Such silly rules",
+    "cn": "十连抽必得一件紫色装备,这到底是哪里来的规则…"
+  },
+  "高概率获得二星白色,绿色装备，小概率获得二星蓝色装备，微概率获得二星紫色装备": {
+    "en": "If you're lucky you will get a great equipment, otherwise…",
+    "cn": "如果运气好,你可以得到很好的装备,如果…"
+  },
+  "高概率获得二星蓝色紫色装备，十连抽必得二星紫色装备": {
+    "en": "A purple equipment is the equivalent of 6 standard items; do you want it or not?",
+    "cn": "一件紫色装备顶的过普通的6件装备,你说你要还是不要?"
+  },
+  "高概率获得三星白色,绿色装备，小概率获得三星蓝色装备，微概率获得三星紫色装备": {
+    "en": "If you win a purple equipment, go buy a lottery ticket！",
+    "cn": "万一你抽到了一个紫色装备,速度记下时间,按这时间去买彩票!!万一中了呢?"
+  },
+  "高概率获得三星蓝色紫色装备，十连抽必得三星紫色装备": {
+    "en": "10 gems was awarded once you've passed a stage for the very first time…",
+    "cn": "首次过关送10钻,慢慢打你也能来这里抽抽风了…"
+  },
+  "高概率获得四星白色,绿色装备，小概率获得四星蓝色装备，微概率获得四星紫色装备": {
+    "en": "Stop dreaming, go to the next chest for the lucky draw…",
+    "cn": "好了,别做梦了,老老实实的去隔壁抽奖吧…"
+  },
+  "高概率获得四星蓝色紫色装备，十连抽必得四星紫色装备": {
+    "en": "Tell yourself \"I'm going to be a billionaire\" for 100 times, and you may just win 3 purple equipment!",
+    "cn": "心里默念\"我要中500W!我要中500W!\"100次,就有机会一次抽中3件紫装!"
+  },
+  "6RMB": {
+    "en": "US$0.99",
+    "cn": "6RMB"
+  },
+  "18RMB": {
+    "en": "US$2.99",
+    "cn": "18RMB"
+  },
+  "68RMB": {
+    "en": "US$9.99",
+    "cn": "68RMB"
+  },
+  "98RMB": {
+    "en": "US$14.99",
+    "cn": "98RMB"
+  },
+  "128RMB": {
+    "en": "US$19.99",
+    "cn": "128RMB"
+  },
+  "198RMB": {
+    "en": "US$29.99",
+    "cn": "198RMB"
+  },
+  "328RMB": {
+    "en": "US$49.99",
+    "cn": "328RMB"
+  },
+  "648RMB": {
+    "en": "US$99.99",
+    "cn": "648RMB"
+  },
+  "不足": {
+    "en": "Shortage",
+    "cn": "不足"
+  },
+  "秒": {
+    "en": "Sec",
+    "cn": "秒"
+  },
+  "无": {
+    "en": "None",
+    "cn": "无"
+  },
+  "battleEnd_lose.png": {
+    "en": "battleEnd_lose.png",
+    "cn": "battleEnd_lose.png"
+  },
+  "battleEnd_win.png": {
+    "en": "battleEnd_win.png",
+    "cn": "battleEnd_win.png"
+  },
+  "检测到第三方修改工具，请关闭后重新进入游戏！": {
+    "en": "Third party application detected; please delete and restart the phone to re-login to the game!",
+    "cn": "检测到第三方修改工具，请删除后重启手机重新进入游戏！"
+  },
+  "劫": {
+    "en": "Kalpa",
+    "cn": "劫"
+  },
+  "给予五星好评，即可获得200钻石": {
+    "en": "Rating 5-star will get 100 gems",
+    "cn": "给予五星好评，即可获得100钻石"
+  },
+  "评论": {
+    "en": "Rate",
+    "cn": "评论"
+  },
+  "五星装备解锁条件": {
+    "en": "All existing sacks available",
+    "cn": "当前装备背包已经全部解锁"
+  },
+  "普通五星宝箱": {
+    "en": "Standard 5-star treasure",
+    "cn": "普通五星宝箱"
+  },
+  "高级五星宝箱": {
+    "en": "Deluxe 5-star treasure",
+    "cn": "高级五星宝箱"
+  },
+  "高概率获得五星白色,绿色装备，小概率获得五星蓝色装备，微概率获得五星紫色装备": {
+    "en": "I guess nobody draws single lottery now…",
+    "cn": "现在没人会单抽吧，毫无存在感啊…"
+  },
+  "高概率获得五星蓝色紫色装备，十连抽必得五星紫色装备": {
+    "en": "Play the lottery, you got nothing to lose and 1 brick to gain at every level!",
+    "cn": "抽吧抽吧，反正每关会奖励1砖石，屌丝再也不怕十连抽了！"
+  },
+  "未到账单恢复": {
+    "en": "—",
+    "cn": "未到账单恢复"
+  },
+  "恢复": {
+    "en": "Recover",
+    "cn": "恢复"
+  },
+  "蓝牙联机": {
+    "en": "Bluetooth",
+    "cn": "蓝牙联机"
+  },
+  "开启蓝牙即可联机": {
+    "en": "Turn on Bluetooth or use Wi-Fi to connect",
+    "cn": "开启蓝牙或WIFI即可联机"
+  },
+  "副机3P": {
+    "en": "Guest 3P",
+    "cn": "副机3P"
+  },
+  "主机2P": {
+    "en": "Host 2P",
+    "cn": "主机2P"
+  },
+  "加入房间": {
+    "en": "Join Room",
+    "cn": "加入房间"
+  },
+  "创建房间": {
+    "en": "Create Room",
+    "cn": "创建房间"
+  },
+  "创建主机成功，等待好友加入…": {
+    "en": "Host created successfully; waiting for friends to join…",
+    "cn": "创建主机成功，等待好友加入…"
+  },
+  "蓝牙连接已断开！": {
+    "en": "Disconnected",
+    "cn": "连接已断开！"
+  },
+  "蓝牙连接成功，等待主机选择关卡！": {
+    "en": "connected, waiting for main device selects chapter",
+    "cn": "连接成功，等待主机选择关卡！"
+  },
+  "瑞文": {
+    "en": "Raven",
+    "cn": "瑞文"
+  },
+  "推荐等级": {
+    "en": "Up to Level",
+    "cn": "推荐等级"
+  },
+  "掉落1星装备": {
+    "en": "Take 1-star equip",
+    "cn": "掉落1星装备"
+  },
+  "掉落2星装备": {
+    "en": "Take 2-star equip",
+    "cn": "掉落2星装备"
+  },
+  "掉落3星装备": {
+    "en": "Take 3-star equip",
+    "cn": "掉落3星装备"
+  },
+  "掉落4星装备": {
+    "en": "Take 4-star equip",
+    "cn": "掉落4星装备"
+  },
+  "掉落5星装备": {
+    "en": "Take 5-star equip",
+    "cn": "掉落5星装备"
+  },
+  "猴子": {
+    "en": "Monkey",
+    "cn": "猴子"
+  },
+  "可以同时上场三个英雄": {
+    "en": "Select 3 heroes",
+    "cn": "可以同时上场三个英雄"
+  },
+  "通关第三章解锁": {
+    "en": "Unlock after Chapter 3",
+    "cn": "通关第三章后解锁"
+  },
+  "正在尝试登录，请稍后": {
+    "en": "Logging in… please wait",
+    "cn": "正在尝试登录，请稍后"
+  },
+  "购买失败": {
+    "en": "Purchase failed",
+    "cn": "购买失败"
+  },
+  "登录失败": {
+    "en": "Login failed",
+    "cn": "登录失败"
+  },
+  "分享成功": {
+    "en": "Sharing complete",
+    "cn": "分享成功"
+  },
+  "分享失败": {
+    "en": "Sharing fail, Please try again or install Facebook App",
+    "cn": "分享失败，请安装Facebook App或重新尝试"
+  },
+  "恭喜进入全球前%d名": {
+    "en": "Congrats! You are now top %d player worldwide",
+    "cn": "恭喜进入全球前%d名"
+  },
+  "恭喜进入全国前%d名": {
+    "en": "Congrats! You are now top %d player nationwide",
+    "cn": "恭喜进入全国前%d名"
+  },
+  "关闭音乐": {
+    "en": "Music off",
+    "cn": "关闭音乐"
+  },
+  "关闭音效": {
+    "en": "Sound off",
+    "cn": "关闭音效"
+  },
+  "开启音乐": {
+    "en": "Music on",
+    "cn": "开启音乐"
+  },
+  "开启音效": {
+    "en": "Sound on",
+    "cn": "开启音效"
+  },
+  "选择三人副本": {
+    "en": "Choose 3 Hero in Dungeon",
+    "cn": "选择三人副本"
+  },
+  "至少上阵": {
+    "en": "Least",
+    "cn": "至少上阵"
+  },
+  "个英雄": {
+    "en": "Hero",
+    "cn": "个英雄"
+  },
+  "暂无可观看视频": {
+    "en": "There isn't any available videos at the moment",
+    "cn": "暂无可观看视频"
+  },
+  "兑换成功": {
+    "en": "Trade Succeeded",
+    "cn": "兑换成功"
+  },
+  "兑换失败": {
+    "en": "Trade Failed",
+    "cn": "兑换失败"
+  },
+  "请输入兑换码": {
+    "en": "Please enter CDK",
+    "cn": "请输入CDK"
+  },
+  "恭喜通关第%d个世界Boss": {
+    "en": "Congrats! %d Elite Boss slain",
+    "cn": "恭喜通关第%d个精英Boss"
+  },
+  "请在联网状态下兑换": {
+    "en": "Please trade when you have Internet connection",
+    "cn": "请在联网状态下兑换"
+  },
+  "启动码已被使用": {
+    "en": "This CDK has already been claimed",
+    "cn": "CDKey已被使用"
+  },
+  "启动码不可用": {
+    "en": "This CDK is not availble",
+    "cn": "CDKey不可用"
+  },
+  "已使用过同种类启动码": {
+    "en": "You have used the similar CDK before",
+    "cn": "已使用过同种类CDKey"
+  },
+  "BOSS已经被我击败，2015年度第一动作手游《League of Stickman》，值得去玩！": {
+    "en": "I have already defeated the BOSS. Check out the best action game of 2017 - League of Stickman!",
+    "cn": "BOSS已经被我击败，2017年度第一动作手游《League of Stickman》，值得去玩！"
+  },
+  "再按一次退出游戏": {
+    "en": "Tap again to exit",
+    "cn": "再按一次退出游戏"
+  },
+  "铜钱不足，是否前往商城购买": {
+    "en": "Not enough Coins↓ Would you want to go in store to purchase",
+    "cn": "铜钱不足，是否前往商城购买"
+  },
+  "钻石不足，是否前往商城购买": {
+    "en": "Not enough Gems↓ Would you want to go in store to purchase",
+    "cn": "钻石不足，是否前往商城购买"
+  },
+  "是否花费%d钻石购买%f英雄": {
+    "en": "Do you want to spend %d diamonds to purchase %f hero?",
+    "cn": "是否花费%d钻石购买%f英雄"
+  },
+  "感谢您支持火柴人联盟，如果您喜欢我们的游戏，请给我们一个好评，您的鼓励对我们很重要，谢谢。": {
+    "en": "Thank you for your support towards League of Stickman.↓ If you like it, please rate us. Your encouragement means a lot to us.",
+    "cn": "感谢您支持火柴人联盟，如果您喜欢我们的游戏，请给我们一个好评，您的鼓励对我们很重要，谢谢。"
+  },
+  "武士": {
+    "en": "Samurai",
+    "cn": "武士"
+  },
+  "立即下载": {
+    "en": "Download",
+    "cn": "立即下载"
+  },
+  "想要体验更多最新英雄↓请下载完整版游戏！": {
+    "en": "For more heroes and welfare please download the full version Your data can be restored.",
+    "cn": "想体验更多英雄和福利请下载完整版，数据可平移。"
+  },
+  "英雄": {
+    "en": "Hero",
+    "cn": "英雄"
+  },
+  "云存储": {
+    "en": "Storage",
+    "cn": "云存储"
+  },
+  "联网状态下,数据才会保存": {
+    "en": "Data can only be saved online.",
+    "cn": "联网状态下,数据才会保存"
+  },
+  "保存数据": {
+    "en": "Save Data",
+    "cn": "保存资料"
+  },
+  "恢复数据": {
+    "en": "Recover Data",
+    "cn": "恢复资料"
+  },
+  "只限本设备恢复数据↓玩家ID：%s": {
+    "en": "You can only restore the data on this device↓player id：%s",
+    "cn": "只限本设备恢复数据↓玩家ID：%s"
+  },
+  "保存数据后回覆盖掉之前的数据,请谨慎操作，是否继续保存?": {
+    "en": "Saving data will overwrite the previous data↓Do you want to continue?",
+    "cn": "保存数据后会覆盖掉之前的资料,是否继续保存?"
+  },
+  "恢复数据后回覆盖现有数据存档,请谨慎操作，是否继续保存?": {
+    "en": "Restoring the data will overwrite the existing data↓Do you want to continue?",
+    "cn": "恢复数据后会覆盖现有资料存盘,是否继续保存?"
+  },
+  "以防数据丢失,是否保存当前的资料?": {
+    "en": "Do you want to save the current data to prevent data loss?",
+    "cn": "以防数据丢失,是否保存当前的资料?"
+  },
+  "首充礼包": {
+    "en": "Starter Pack",
+    "cn": "首充礼包"
+  },
+  "充值返利": {
+    "en": "Bonus",
+    "cn": "特惠礼包"
+  },
+  "打折英雄": {
+    "en": "Discount Hero",
+    "cn": "打折英雄"
+  },
+  "领取": {
+    "en": "Claim",
+    "cn": "领取"
+  },
+  "在%s时间内首次充值任意金额即可领取": {
+    "en": "Activity Times：%s↓The first recharge immediately claim",
+    "cn": "活动时间：%s↓首次充值任意金额即可领取"
+  },
+  "在%s时间内累计充值%d%s即可领取": {
+    "en": "Activity Times：%s↓Accumulative recharge %d%s can be claim",
+    "cn": "活动时间：%s↓累计充值 %d%s 即可领取"
+  },
+  "版本限时打折英雄：瑞文": {
+    "en": "Limited Time Discount Hero: Raven",
+    "cn": "版本限时打折英雄：瑞文"
+  },
+  "火神": {
+    "en": "Vulcan",
+    "cn": "火神"
+  },
+  "猎手": {
+    "en": "Hunter",
+    "cn": "猎手"
+  },
+  "亿": {
+    "en": "B",
+    "cn": "亿"
+  },
+  "活动": {
+    "en": "Event",
+    "cn": "活动"
+  },
+  "数据恢复成功，重新启动游戏后生效": {
+    "en": "Data restore successfully↓ please restart the game to take effect",
+    "cn": "资料恢复成功，重新启动游戏后生效"
+  },
+  "是": {
+    "en": "Yes",
+    "cn": "是"
+  },
+  "否": {
+    "en": "No",
+    "cn": "否"
+  },
+  "已领取": {
+    "en": "Received",
+    "cn": "已领取"
+  },
+  "没有下载免费版本或没有存储免费版数据，当前无数据下载": {
+    "en": "You haven't downloaded free version/haven't stored any free version data. ↓No data available for download.",
+    "cn": "没有下载免费版本或没有存储免费版数据，当前无数据下载"
+  },
+  "免费版本数据会覆盖现有数据存档，是否继续保存？": {
+    "en": "Downloading free version storage data↓ will override current paid version data↓ Do you wish to continue",
+    "cn": "下载免费版本存档资料，会覆盖付费版本当前资料↓是否继续下载"
+  },
+  "恢复存盘过于频繁，请稍后再使用": {
+    "en": "You have just restored data recently. Please try again later",
+    "cn": "距离上次恢复数据时间较短，请稍后尝试"
+  },
+  "今日恢复资料已达上限，请明天在试": {
+    "en": "You have reached the maximum data restore chances for today↓Please try again tomorrow",
+    "cn": "今日恢复资料已达上限，请明天在试"
+  },
+  "数据加载失败，请重试": {
+    "en": "Failed to load game data. Please try again",
+    "cn": "数据加载失败，请重试"
+  },
+  "资料互通": {
+    "en": "Cross-server Data Interoperability",
+    "cn": "资料互通"
+  },
+  "我的排名": {
+    "en": "My Ranking",
+    "cn": "我的排名"
+  },
+  "上周排名": {
+    "en": "Last Week",
+    "cn": "上周排名"
+  },
+  "邀请好友": {
+    "en": "Invite Friends",
+    "cn": "邀请好友"
+  },
+  "天": {
+    "en": "Day",
+    "cn": "天"
+  },
+  "购买已达上限,今日无法购买": {
+    "en": "Today's number of times has run out.",
+    "cn": "今日次数已用完"
+  },
+  "恭喜获得上周奖励": {
+    "en": "Congrats! You won the last week's reward",
+    "cn": "恭喜获得上周奖励"
+  },
+  "领奖": {
+    "en": "Claim",
+    "cn": "领奖"
+  },
+  "哈哈, 我在火柴人联盟": {
+    "en": "Haha I got my new best result in the Endless",
+    "cn": "哈哈, 我在火柴人联盟"
+  },
+  "无尽模式里获得了新的成绩：": {
+    "en": "Mode in League of Stickman:",
+    "cn": "无尽模式里获得了新的成绩："
+  },
+  "快来挑战我吧!!": {
+    "en": "Come challenge me!",
+    "cn": "快来挑战我吧!!"
+  },
+  "击杀怪物": {
+    "en": "Kill Monsters",
+    "cn": "击杀怪物"
+  },
+  "击杀BOSS": {
+    "en": "Kill BOSS",
+    "cn": "击杀BOSS"
+  },
+  "获得金币": {
+    "en": "Won Coins",
+    "cn": "获得金币"
+  },
+  "正在尝试登录，请稍后。": {
+    "en": "Logging in... Please wait",
+    "cn": "正在尝试登录，请稍后。"
+  },
+  "钻石不足,无法使用道具": {
+    "en": "Insufficient gems. Unable to use props",
+    "cn": "钻石不足,无法使用道具"
+  },
+  "角色全部死亡,无法使用道具": {
+    "en": "The heroes are all dead. Unable to use props.",
+    "cn": "英雄全部死亡,无法使用道具"
+  },
+  "英雄已经阵亡,无法选择": {
+    "en": "Hero has died. Unable to choose",
+    "cn": "英雄已经阵亡,无法选择"
+  },
+  "换人": {
+    "en": "Next",
+    "cn": "换人"
+  },
+  "通关第五章解锁": {
+    "en": "Unlock after Chapter 5",
+    "cn": "通关第五章后解锁"
+  },
+  "神秘礼包": {
+    "en": "Mystery Gift",
+    "cn": "神秘礼包"
+  },
+  "怪物波数": {
+    "en": "Waves",
+    "cn": "怪物波数"
+  },
+  "玩法说明": {
+    "en": "Game Info",
+    "cn": "玩法说明"
+  },
+  "选择1至3名英雄上阵，英雄阵亡后可以再次选择1至3名英雄接力作战，战斗直至上阵英雄全部阵亡后结束。\n怪物死亡后会掉落“魂魄”，单局收集数量决定了你的排名。每周结算后，好友排名前": {
+    "en": "1.When you have started the level, the army of monsters will keep invading.Send in 1-3 heroes. When the heroes died, you will get to choose another 1-3 heroes to continue. The battle will end if all heroes died.\r\n2.Monsters will leave their \"souls\" after",
+    "cn": "1.选择1至3名英雄上阵，英雄阵亡后可以再次选择1至3名英雄接力作战，战斗直至上阵英雄全部阵亡后结束。\r\n2.怪物死亡后会掉落“魂魄”，单局收集数量决定了你的排名。每周四结算后，好友排名前三还可获得额外奖励!\r\n3.每天有3次挑战机会，另外可以消耗钻石额外购买3次挑战机会,挑战次数每天0点重置。\r\n4.战斗前可以购买属性加成道具，提升你的战力。\r\n5.可以购买血瓶恢复生命值。\r\n6.无尽模式会产出大量的星石和魂石。"
+  },
+  "即将超越": {
+    "en": "About to Pass",
+    "cn": "即将超越"
+  },
+  "距离本周结算还有%d天": {
+    "en": "%d D till Weekly Count",
+    "cn": "距离本周结算还有%d天"
+  },
+  "第     波": {
+    "en": "Wave",
+    "cn": "第     波"
+  },
+  "无尽模式": {
+    "en": "Endless Mode",
+    "cn": "无尽模式"
+  },
+  "距离本周结算还有%d:%d": {
+    "en": "%dh%dm till Weekly Count",
+    "cn": "距离本周结算还有%d小时%d分"
+  },
+  "邀请好友成功": {
+    "en": "Sent successfully",
+    "cn": "发送成功"
+  },
+  "邀请好友失败": {
+    "en": "Failed to send",
+    "cn": "发送失败"
+  },
+  "网络连接失败": {
+    "en": "Network connection is lost",
+    "cn": "网络连接失败"
+  },
+  "购买成功": {
+    "en": "Buy Success",
+    "cn": "购买成功"
+  },
+  "刀妹": {
+    "en": "Bladey",
+    "cn": "刀妹"
+  },
+  "七日登录": {
+    "en": "7-Day Login",
+    "cn": "七日奖励"
+  },
+  "Today": {
+    "en": "Today",
+    "cn": "今日"
+  },
+  "tomorrow": {
+    "en": "Tomorrow",
+    "cn": "明日"
+  },
+  "已结束": {
+    "en": "Ended",
+    "cn": "已结束"
+  },
+  "第一天": {
+    "en": "Day 1",
+    "cn": "第一天"
+  },
+  "第二天": {
+    "en": "Day 2",
+    "cn": "第二天"
+  },
+  "第三天": {
+    "en": "Day 3",
+    "cn": "第三天"
+  },
+  "第四天": {
+    "en": "Day 4",
+    "cn": "第四天"
+  },
+  "第五天": {
+    "en": "Day 5",
+    "cn": "第五天"
+  },
+  "第六天": {
+    "en": "Day 6",
+    "cn": "第六天"
+  },
+  "第七天": {
+    "en": "Day 7",
+    "cn": "第七天"
+  },
+  "您已领取所有七日奖励": {
+    "en": "You have already claimed all 7-Day Rewards",
+    "cn": "您已领取所有七日奖励"
+  },
+  "明日可领取": {
+    "en": "You can claim %s tomorrow",
+    "cn": "明日可领取%s"
+  },
+  "节日奖励": {
+    "en": "Free gifts",
+    "cn": "免费领取"
+  },
+  "公告": {
+    "en": "Notice",
+    "cn": "公告"
+  },
+  "圣诞专属装备礼包限时抢购": {
+    "en": "Christmas Equipment Pack ↓Sale for limited time",
+    "cn": "圣诞专属装备礼包限时抢购"
+  },
+  "限时购买": {
+    "en": "Get it",
+    "cn": "限时购买"
+  },
+  "登陆免费领取": {
+    "en": "Free gifts upon login",
+    "cn": "登陆免费领取"
+  },
+  "圣诞礼包": {
+    "en": "Christmas Pack",
+    "cn": "圣诞礼包"
+  },
+  "圣诞帽子": {
+    "en": "Christmas Hat",
+    "cn": "圣诞帽子"
+  },
+  "圣诞腰带": {
+    "en": "Christmas Belt",
+    "cn": "圣诞腰带"
+  },
+  "圣诞手套": {
+    "en": "Christmas Gloves",
+    "cn": "圣诞手套"
+  },
+  "圣诞衣服": {
+    "en": "Christmas Clothes",
+    "cn": "圣诞衣服"
+  },
+  "圣诞靴子": {
+    "en": "Christmas Boots",
+    "cn": "圣诞靴子"
+  },
+  "圣诞权杖": {
+    "en": "Christmas Cane",
+    "cn": "圣诞权杖"
+  },
+  "在普通副本中杀死%d只普通怪物": {
+    "en": "Kill %d Normal Monster(s) in ↓  Normal Dungeons",
+    "cn": "在普通副本中杀死%d只普通怪物"
+  },
+  "在普通副本中杀死%d只精英怪物": {
+    "en": "Kill %d Elite Monster(s) in↓ Normal Dungeons",
+    "cn": "在普通副本中杀死%d只精英怪物"
+  },
+  "在普通副本中杀死%d只boss": {
+    "en": "Kill %d Boss(es) in Normal Dungeons",
+    "cn": "在普通副本中杀死%d只boss"
+  },
+  "通关普通副本%d次": {
+    "en": "Clear Normal Dungeons for %d time(s)",
+    "cn": "通关普通副本%d次"
+  },
+  "在精英副本中杀死%d只普通怪物": {
+    "en": "Kill %d Normal Monster(s) in ↓Elite Dungeons",
+    "cn": "在精英副本中杀死%d只普通怪物"
+  },
+  "在精英副本中杀死%d只boss": {
+    "en": "Kill %d Boss(es) in Elite Dungeons",
+    "cn": "在精英副本中杀死%d只boss"
+  },
+  "通关精英副本第一章第一关": {
+    "en": "Clear Stage 1 of Elite Dungeon Ch. 1",
+    "cn": "通关精英副本第一章第一关"
+  },
+  "通关精英副本第一章第二关": {
+    "en": "Clear Stage 2 of Elite Dungeon Ch. 1",
+    "cn": "通关精英副本第一章第二关"
+  },
+  "通关精英副本第一章第三关": {
+    "en": "Clear Stage 3 of Elite Dungeon Ch. 1",
+    "cn": "通关精英副本第一章第三关"
+  },
+  "通关精英副本第一章第四关": {
+    "en": "Clear Stage 4 of Elite Dungeon Ch. 1",
+    "cn": "通关精英副本第一章第四关"
+  },
+  "通关精英副本第一章第五关": {
+    "en": "Clear Stage 5 of Elite Dungeon Ch. 1",
+    "cn": "通关精英副本第一章第五关"
+  },
+  "通关精英副本第二章第一关": {
+    "en": "Clear Stage 1 of Elite Dungeon Ch. 2",
+    "cn": "通关精英副本第二章第一关"
+  },
+  "通关精英副本第二章第二关": {
+    "en": "Clear Stage 2 of Elite Dungeon Ch. 2",
+    "cn": "通关精英副本第二章第二关"
+  },
+  "通关精英副本第二章第三关": {
+    "en": "Clear Stage 3 of Elite Dungeon Ch. 2",
+    "cn": "通关精英副本第二章第三关"
+  },
+  "通关精英副本第二章第四关": {
+    "en": "Clear Stage 4 of Elite Dungeon Ch. 2",
+    "cn": "通关精英副本第二章第四关"
+  },
+  "通关精英副本第二章第五关": {
+    "en": "Clear Stage 5 of Elite Dungeon Ch. 2",
+    "cn": "通关精英副本第二章第五关"
+  },
+  "精英副本分享%d次": {
+    "en": "Share Elite Dungeons for %d time(s)",
+    "cn": "精英副本分享%d次"
+  },
+  "无尽模式中累计获得%d金币": {
+    "en": "Earn %d coins total from Endless Mode",
+    "cn": "无尽模式中累计获得%d金币"
+  },
+  "无尽模式中单次杀死%d波怪物": {
+    "en": "Kill %d wave(s) of Monsters once in ↓ Endless Mode",
+    "cn": "无尽模式中单次杀死%d波怪物"
+  },
+  "无尽模式中单次获得%d灵魂": {
+    "en": "Earn %d Souls once in Endless↓Mode",
+    "cn": "无尽模式中单次获得%d灵魂"
+  },
+  "无尽模式中累计获得%d灵魂": {
+    "en": "Earn %d Souls total in Endless Mode",
+    "cn": "无尽模式中累计获得%d灵魂"
+  },
+  "无尽模式累计杀死%d只boss": {
+    "en": "Kill %d Bosses total in Endless Mode",
+    "cn": "无尽模式累计杀死%d只boss"
+  },
+  "无尽邀请好友%d次": {
+    "en": "Invite Friends %d times",
+    "cn": "无尽邀请好友%d次"
+  },
+  "分享游戏%d次": {
+    "en": "Share the game %d times",
+    "cn": "分享游戏%d次"
+  },
+  "精英副本通关%d次": {
+    "en": "Clear Elite Dungeon %d times",
+    "cn": "精英副本通关%d次"
+  },
+  "强化装备%d次": {
+    "en": "Enhance equipment %d times",
+    "cn": "强化装备%d次"
+  },
+  "强化技能%d次": {
+    "en": "Enhance skills %d times",
+    "cn": "强化技能%d次"
+  },
+  "宝箱抽奖%d次": {
+    "en": "Draw Treasure Chest %d times",
+    "cn": "宝箱抽奖%d次"
+  },
+  "观看广告%d次": {
+    "en": "Watch ads %d times",
+    "cn": "观看广告%d次"
+  },
+  "完成全部每日任务": {
+    "en": "Complete all Daily Quests",
+    "cn": "完成全部每日任务"
+  },
+  "每日任务": {
+    "en": "Task",
+    "cn": "每日任务"
+  },
+  "礼包": {
+    "en": "Gift Pack",
+    "cn": "礼包"
+  },
+  "游戏里提供很多英雄给玩家操作，来试试新的强力英雄吧": {
+    "en": "There are a lot of champions you could use. ↓ Try the new great champions!",
+    "cn": "游戏里提供很多英雄给玩家操作↓来试试新的强力英雄吧"
+  },
+  "活动内容：": {
+    "en": "Event details:",
+    "cn": "活动内容："
+  },
+  "节日登陆": {
+    "en": "Holiday Login",
+    "cn": "节日登陆"
+  },
+  "精彩活动": {
+    "en": "Great Events",
+    "cn": "精彩活动"
+  },
+  "游戏公告": {
+    "en": "News",
+    "cn": "游戏公告"
+  },
+  "优惠礼包": {
+    "en": "Discount Pack",
+    "cn": "优惠礼包"
+  },
+  "多人联机": {
+    "en": "Multiplayer Mode",
+    "cn": "多人联机"
+  },
+  "新功能": {
+    "en": "New Features",
+    "cn": "新功能"
+  },
+  "新活动": {
+    "en": "New Events",
+    "cn": "新活动"
+  },
+  "新优惠": {
+    "en": "New Discounts",
+    "cn": "新优惠"
+  },
+  "新系统每日任务激情上线": {
+    "en": "New Feature, Daily Events, has been released",
+    "cn": "新功能每日任务激情上线"
+  },
+  "联机对战碰激情": {
+    "en": "Exciting Multiplayer Mode",
+    "cn": "联机对战碰激情"
+  },
+  "元旦专属活动邀您参加": {
+    "en": "Invitation to New Year's Day Events",
+    "cn": "元旦专属活动邀您参加"
+  },
+  "优惠聚分享": {
+    "en": "Share the discount",
+    "cn": "优惠聚分享"
+  },
+  "每日登陆即可领取免费豪礼！↓PS:每个奖励只能领取一次": {
+    "en": "Login to claim free rewards!↓Note: Rewards could be claimed once only.",
+    "cn": "活动内容：每日登陆即可领取免费豪礼！↓PS:每个奖励只能领取一次"
+  },
+  "活动期间内，每天登陆游戏即可领取免费豪礼！": {
+    "en": "Login to claim free rewards during the event!",
+    "cn": "活动期间内，每天登陆游戏即可领取免费豪礼！"
+  },
+  "是否使用20钻石补签": {
+    "en": "Do you want to use 20 Diamonds to patch your login record",
+    "cn": "是否使用20钻石补签"
+  },
+  "活动已结束": {
+    "en": "You have already participated this event.",
+    "cn": "已参加过此活动"
+  },
+  "子龙": {
+    "en": "Zilong",
+    "cn": "子龙"
+  },
+  "活动时间：%s": {
+    "en": "Activity Times：%s",
+    "cn": "活动时间：%s"
+  },
+  "新英雄": {
+    "en": "New hero",
+    "cn": "新英雄"
+  },
+  "让我们来尝试一个全新玩法——无尽模式。一战到底，永不言弃": {
+    "en": "Let's try on a brand new mode, the Endless Mode. Keep on fighting till the end!",
+    "cn": "让我们来尝试一个全新玩法——无尽模式。一战到底，永不言弃"
+  },
+  "挑战无尽模式获得星石": {
+    "en": "Try out the Endless mode to win Starstones",
+    "cn": "挑战无尽模式获得星石"
+  },
+  "材料不足，通过以下途径获得": {
+    "en": "Insufficient materials. Win more through the following channels",
+    "cn": "材料不足，通过以下途径获得"
+  },
+  "星石不足": {
+    "en": "Insufficient Starstones",
+    "cn": "星石不足"
+  },
+  "铜币不足": {
+    "en": "Insufficient bronze coins",
+    "cn": "铜币不足"
+  },
+  "xx即将升至x星，请确认": {
+    "en": "xx will be upgraded to x-star. Please confirm",
+    "cn": "xx即将升至x星，请确认"
+  },
+  "一键出售": {
+    "en": "Sell Now",
+    "cn": "一键出售"
+  },
+  "白装": {
+    "en": "White equipment",
+    "cn": "白装"
+  },
+  "绿装": {
+    "en": "Green equipment",
+    "cn": "绿装"
+  },
+  "蓝装": {
+    "en": "Blue equipment",
+    "cn": "蓝装"
+  },
+  "钻石不足，是否花费4USD购买200钻石？": {
+    "en": "Insufficient gems. Do you wish↓to spend USD20 to purchase↓ 1300 gems?",
+    "cn": "钻石不足，是否花费128RMB购买↓1300钻石？"
+  },
+  "铜币不足，是否花费4USD购买200000铜币？": {
+    "en": "Insufficient bronze coins. Do↓you wish to spend USD20 to ↓purchase 1600000 bronze coins?",
+    "cn": "铜币不足，是否花费128RMB购买↓1600000铜币？"
+  },
+  "去商城": {
+    "en": "To Shop",
+    "cn": "去商城"
+  },
+  "新装备": {
+    "en": "Orange equip",
+    "cn": "新装备"
+  },
+  "专属活动邀您参加": {
+    "en": "Special Events Invitation",
+    "cn": "专属活动邀您参加"
+  },
+  "多人对战": {
+    "en": "Online",
+    "cn": "多人联机"
+  },
+  "查看邀请": {
+    "en": "View Invitation",
+    "cn": "查看邀请"
+  },
+  "快速游戏": {
+    "en": "Quick Game",
+    "cn": "快速游戏"
+  },
+  "请在同一wifi下联机": {
+    "en": "Please connect using the same WiFi",
+    "cn": "请在同一wifi下联机"
+  },
+  "房间列表": {
+    "en": "Room list",
+    "cn": "房间列表"
+  },
+  "等待副机连接": {
+    "en": "Waiting for the secondary device to connect",
+    "cn": "等待副机连接"
+  },
+  "建立主机": {
+    "en": "Create Primary device",
+    "cn": "建立主机"
+  },
+  "作为副机": {
+    "en": "As Secondary Device",
+    "cn": "作为副机"
+  },
+  "设备清单": {
+    "en": "Setting List",
+    "cn": "设备清单"
+  },
+  "情人节礼包": {
+    "en": "Valentine's Day Pack",
+    "cn": "情人节礼包"
+  },
+  "玫瑰花束": {
+    "en": "Rose Bouquet",
+    "cn": "玫瑰花束"
+  },
+  "情人礼服": {
+    "en": "Evening Gown",
+    "cn": "浪漫礼服"
+  },
+  "情人戒指": {
+    "en": "Couple Rings",
+    "cn": "情人戒指"
+  },
+  "糖果礼盒": {
+    "en": "Candy Box",
+    "cn": "糖果礼盒"
+  },
+  "奢华配饰": {
+    "en": "Accessories",
+    "cn": "奢华配饰"
+  },
+  "爱神丘比特": {
+    "en": "Cupid",
+    "cn": "爱神丘比特"
+  },
+  "选择试玩": {
+    "en": "Select demo",
+    "cn": "选择试玩"
+  },
+  "累计解锁第三位英雄": {
+    "en": "Unlock 3 heroes in total",
+    "cn": "累计解锁第三位英雄"
+  },
+  "累计解锁第六位英雄": {
+    "en": "Unlock 6 heroes in total",
+    "cn": "累计解锁第六位英雄"
+  },
+  "累计解锁第十三位英雄": {
+    "en": "Unlock 13 heroes in total",
+    "cn": "累计解锁第十三位英雄"
+  },
+  "通关普通副本第五章": {
+    "en": "Clear Normal Dungeon Ch. 5",
+    "cn": "通关普通副本第五章"
+  },
+  "通关普通副本第十章": {
+    "en": "Clear Normal Dungeon Ch. 10",
+    "cn": "通关普通副本第十章"
+  },
+  "通关普通副本第二十章": {
+    "en": "Clear Normal Dungeon Ch. 20",
+    "cn": "通关普通副本第二十章"
+  },
+  "通关普通副本第三十章": {
+    "en": "Clear Normal Dungeon Ch. 30",
+    "cn": "通关普通副本第三十章"
+  },
+  "通关普通副本第四十章": {
+    "en": "Clear Normal Dungeon Ch. 40",
+    "cn": "通关普通副本第四十章"
+  },
+  "通关普通副本第五十章": {
+    "en": "Clear Normal Dungeon Ch. 50",
+    "cn": "通关普通副本第五十章"
+  },
+  "通关普通副本第六十章": {
+    "en": "Clear Normal Dungeon Ch. 60",
+    "cn": "通关普通副本第六十章"
+  },
+  "通关普通副本第七十章": {
+    "en": "Clear Normal Dungeon Ch. 70",
+    "cn": "通关普通副本第七十章"
+  },
+  "通关精英关卡1-1": {
+    "en": "Clear Elite Dungeon 1-1",
+    "cn": "通关精英关卡1-1"
+  },
+  "通关精英关卡1-2": {
+    "en": "Clear Elite Dungeon 1-2",
+    "cn": "通关精英关卡1-2"
+  },
+  "通关精英关卡1-3": {
+    "en": "Clear Elite Dungeon 1-3",
+    "cn": "通关精英关卡1-3"
+  },
+  "通关精英关卡1-4": {
+    "en": "Clear Elite Dungeon 1-4",
+    "cn": "通关精英关卡1-4"
+  },
+  "通关精英关卡1-5": {
+    "en": "Clear Elite Dungeon 1-5",
+    "cn": "通关精英关卡1-5"
+  },
+  "无尽模式累计获得50000灵魂": {
+    "en": "Earn 50000 Souls in total in Endless Mode",
+    "cn": "无尽模式累计获得50000灵魂"
+  },
+  "无尽模式累计获得100000灵魂": {
+    "en": "Earn 100000 Souls in total in Endless Mode",
+    "cn": "无尽模式累计获得100000灵魂"
+  },
+  "无尽模式累计获得300000灵魂": {
+    "en": "Earn 300000 Souls in total in Endless Mode",
+    "cn": "无尽模式累计获得300000灵魂"
+  },
+  "无尽模式累计获得500000灵魂": {
+    "en": "Earn 500000 Souls in total in Endless Mode",
+    "cn": "无尽模式累计获得500000灵魂"
+  },
+  "无尽模式累计获得1000000灵魂": {
+    "en": "Earn 1000000 Souls in total in Endless Mode",
+    "cn": "无尽模式累计获得1000000灵魂"
+  },
+  "无尽模式累计获得3000000灵魂": {
+    "en": "Earn 3000000 Souls in total in Endless Mode",
+    "cn": "无尽模式累计获得3000000灵魂"
+  },
+  "无尽模式累计获得5000000灵魂": {
+    "en": "Earn 5000000 Souls in total in Endless Mode",
+    "cn": "无尽模式累计获得5000000灵魂"
+  },
+  "无尽模式累计获得10000000灵魂": {
+    "en": "Earn 10000000 Souls in total in Endless Mode",
+    "cn": "无尽模式累计获得10000000灵魂"
+  },
+  "累计强化技能180次": {
+    "en": "Enhance skills 180 times in total",
+    "cn": "累计强化180次技能"
+  },
+  "累计强化360次技能": {
+    "en": "Enhance skills 360 times in total",
+    "cn": "累计强化360次技能"
+  },
+  "累计强化720次技能": {
+    "en": "Enhance skills 720 times in total",
+    "cn": "累计强化720次技能"
+  },
+  "累计强化1080次技能": {
+    "en": "Enhance skills 1080 times in total",
+    "cn": "累计强化1080次技能"
+  },
+  "累计强化2160次技能": {
+    "en": "Enhance skills 2160 times in total",
+    "cn": "累计强化2160次技能"
+  },
+  "累计强化3600次技能": {
+    "en": "Enhance skills 3600 times in total",
+    "cn": "累计强化3600次技能"
+  },
+  "累计强化4680次技能": {
+    "en": "Enhance skills 4680 times in total",
+    "cn": "累计强化4680次技能"
+  },
+  "累计强化装备次数达到120次": {
+    "en": "Enhance equipment 120 times in total",
+    "cn": "累计强化装备次数达到120次"
+  },
+  "累计强化装备次数达到600次": {
+    "en": "Enhance equipment 600 times in total",
+    "cn": "累计强化装备次数达到600次"
+  },
+  "累计强化装备次数达到1200次": {
+    "en": "Enhance equipment 1200 times in total",
+    "cn": "累计强化装备次数达到1200次"
+  },
+  "累计强化装备次数达到2400次": {
+    "en": "Enhance equipment 2400 times in total",
+    "cn": "累计强化装备次数达到2400次"
+  },
+  "累计强化装备次数达到4800次": {
+    "en": "Enhance equipment 4800 times in total",
+    "cn": "累计强化装备次数达到4800次"
+  },
+  "累计强化装备次数达到8000次": {
+    "en": "Enhance equipment 8000 times in total",
+    "cn": "累计强化装备次数达到8000次"
+  },
+  "累计强化装备次数达到10000次": {
+    "en": "Enhance equipment 10000 times in total",
+    "cn": "累计强化装备次数达到10000次"
+  },
+  "累计铜币抽箱100次": {
+    "en": "Join Bronze Coin Lottery 100 times in total",
+    "cn": "累计铜币抽箱100次"
+  },
+  "累计铜币抽箱500次": {
+    "en": "Join Bronze Coin Lottery 500 times in total",
+    "cn": "累计铜币抽箱500次"
+  },
+  "累计铜币抽箱1000次": {
+    "en": "Join Bronze Coin Lottery 1000 times in total",
+    "cn": "累计铜币抽箱1000次"
+  },
+  "累计铜币抽箱5000次": {
+    "en": "Join Bronze Coin Lottery 5000 times in total",
+    "cn": "累计铜币抽箱5000次"
+  },
+  "累计铜币抽箱10000次": {
+    "en": "Join Bronze Coin Lottery 10000 times in total",
+    "cn": "累计铜币抽箱10000次"
+  },
+  "累计铜币抽箱100000次": {
+    "en": "Join Bronze Coin Lottery 100000 times in total",
+    "cn": "累计铜币抽箱100000次"
+  },
+  "累计铜币抽箱500000次": {
+    "en": "Join Bronze Coin Lottery 500000 times in total",
+    "cn": "累计铜币抽箱500000次"
+  },
+  "累计钻石抽箱100次": {
+    "en": "Join Gem Lottery 100 times in total",
+    "cn": "累计钻石抽箱100次"
+  },
+  "累计钻石抽箱500次": {
+    "en": "Join Gem Lottery 500 times in total",
+    "cn": "累计钻石抽箱500次"
+  },
+  "累计钻石抽箱1000次": {
+    "en": "Join Gem Lottery 1000 times in total",
+    "cn": "累计钻石抽箱1000次"
+  },
+  "累计钻石抽箱5000次": {
+    "en": "Join Gem Lottery 5000 times in total",
+    "cn": "累计钻石抽箱5000次"
+  },
+  "累计钻石抽箱10000次": {
+    "en": "Join Gem Lottery 10000 times in total",
+    "cn": "累计钻石抽箱10000次"
+  },
+  "累计钻石抽箱100000次": {
+    "en": "Join Gem Lottery 100000 times in total",
+    "cn": "累计钻石抽箱100000次"
+  },
+  "累计钻石抽箱500000次": {
+    "en": "Join Gem Lottery 500000 times in total",
+    "cn": "累计钻石抽箱500000次"
+  },
+  "累计观看免费视频广告50次": {
+    "en": "Watch free ad 50 times in total",
+    "cn": "累计观看免费视频广告50次"
+  },
+  "累计观看免费视频广告100次": {
+    "en": "Watch free ad 100 times in total",
+    "cn": "累计观看免费视频广告100次"
+  },
+  "累计观看免费视频广告300次": {
+    "en": "Watch free ad 300 times in total",
+    "cn": "累计观看免费视频广告300次"
+  },
+  "累计观看免费视频广告500次": {
+    "en": "Watch free ad 500 times in total",
+    "cn": "累计观看免费视频广告500次"
+  },
+  "累计观看免费视频广告1000次": {
+    "en": "Watch free ad 1000 times in total",
+    "cn": "累计观看免费视频广告1000次"
+  },
+  "累计观看免费视频广告3000次": {
+    "en": "Watch free ad 3000 times in total",
+    "cn": "累计观看免费视频广告3000次"
+  },
+  "累计观看免费视频广告5000次": {
+    "en": "Watch free ad 5000 times in total",
+    "cn": "累计观看免费视频广告5000次"
+  },
+  "累计游戏分享次数5次": {
+    "en": "Share the game 5 times in total",
+    "cn": "累计游戏分享次数5次"
+  },
+  "累计游戏分享次数10次": {
+    "en": "Share the game 10 times in total",
+    "cn": "累计游戏分享次数10次"
+  },
+  "累计游戏分享次数15次": {
+    "en": "Share the game 15 times in total",
+    "cn": "累计游戏分享次数15次"
+  },
+  "累计游戏分享次数20次": {
+    "en": "Share the game 20 times in total",
+    "cn": "累计游戏分享次数20次"
+  },
+  "累计游戏分享次数25次": {
+    "en": "Share the game 25 times in total",
+    "cn": "累计游戏分享次数25次"
+  },
+  "累计游戏分享次数30次": {
+    "en": "Share the game 30 times in total",
+    "cn": "累计游戏分享次数30次"
+  },
+  "累计邀请好友5次": {
+    "en": "Invite Friends 5 times in total",
+    "cn": "累计邀请好友5次"
+  },
+  "累计邀请好友6次": {
+    "en": "Invite Friends 6 times in total",
+    "cn": "累计邀请好友6次"
+  },
+  "累计邀请好友7次": {
+    "en": "Invite Friends 7 times in total",
+    "cn": "累计邀请好友7次"
+  },
+  "累计邀请好友8次": {
+    "en": "Invite Friends 8 times in total",
+    "cn": "累计邀请好友8次"
+  },
+  "累计邀请好友9次": {
+    "en": "Invite Friends 9 times in total",
+    "cn": "累计邀请好友9次"
+  },
+  "累计邀请好友10次": {
+    "en": "Invite Friends 10 times in total",
+    "cn": "累计邀请好友10次"
+  },
+  "累计邀请好友20次": {
+    "en": "Invite Friends 20 times in total",
+    "cn": "累计邀请好友20次"
+  },
+  "累计邀请好友30次": {
+    "en": "Invite Friends 30 times in total",
+    "cn": "累计邀请好友30次"
+  },
+  "累计获得10件紫装": {
+    "en": "Win 10 pieces of Purple equipment in total",
+    "cn": "累计获得10件紫装"
+  },
+  "累计获得50件紫装": {
+    "en": "Win 50 pieces of Purple equipment in total",
+    "cn": "累计获得50件紫装"
+  },
+  "累计获得100件紫装": {
+    "en": "Win 100 pieces of Purple equipment in total",
+    "cn": "累计获得100件紫装"
+  },
+  "累计获得300件紫装": {
+    "en": "Win 300 pieces of Purple equipment in total",
+    "cn": "累计获得300件紫装"
+  },
+  "累计获得500件紫装": {
+    "en": "Win 500 pieces of Purple equipment in total",
+    "cn": "累计获得500件紫装"
+  },
+  "累计获得1000件紫装": {
+    "en": "Win 1000 pieces of Purple equipment in total",
+    "cn": "累计获得1000件紫装"
+  },
+  "累计获得10件橙装": {
+    "en": "Win 10 pieces of Orange equipment in total",
+    "cn": "累计获得10件橙装"
+  },
+  "累计获得30件橙装": {
+    "en": "Win 30 pieces of Orange equipment in total",
+    "cn": "累计获得30件橙装"
+  },
+  "累计获得50件橙装": {
+    "en": "Win 50 pieces of Orange equipment in total",
+    "cn": "累计获得50件橙装"
+  },
+  "累计获得100件橙装": {
+    "en": "Win 100 pieces of Orange equipment in total",
+    "cn": "累计获得100件橙装"
+  },
+  "累计获得300件橙装": {
+    "en": "Win 300 pieces of Orange equipment in total",
+    "cn": "累计获得300件橙装"
+  },
+  "累计获得500件橙装": {
+    "en": "Win 500 pieces of Orange equipment in total",
+    "cn": "累计获得500件橙装"
+  },
+  "累计获得100件装备": {
+    "en": "Win 100 pieces of equipment in total",
+    "cn": "累计获得100件装备"
+  },
+  "累计获得500件装备": {
+    "en": "Win 500 pieces of equipment in total",
+    "cn": "累计获得500件装备"
+  },
+  "累计获得1000件装备": {
+    "en": "Win 1000 pieces of equipment in total",
+    "cn": "累计获得1000件装备"
+  },
+  "累计获得2000件装备": {
+    "en": "Win 2000 pieces of equipment in total",
+    "cn": "累计获得2000件装备"
+  },
+  "累计获得3000件装备": {
+    "en": "Win 3000 pieces of equipment in total",
+    "cn": "累计获得3000件装备"
+  },
+  "累计获得5000件装备": {
+    "en": "Win 5000 pieces of equipment in total",
+    "cn": "累计获得5000件装备"
+  },
+  "恭喜您解锁『%s』成就": {
+    "en": "Congrats! You unlocked『%s』succeed",
+    "cn": "恭喜您，解锁『%s』成就"
+  },
+  "成就": {
+    "en": "Achievements",
+    "cn": "成就"
+  },
+  "实时对战": {
+    "en": "Wifi",
+    "cn": "WiFi联机"
+  },
+  "节日礼包": {
+    "en": "Holiday gifts",
+    "cn": "节日礼包"
+  },
+  "选择无尽模式": {
+    "en": "Select Endless Mode",
+    "cn": "选择无尽模式"
+  },
+  "等待主机启动游戏!": {
+    "en": "Wait for the host to start the game",
+    "cn": "等待主机启动游戏！"
+  },
+  "断开联机": {
+    "en": "disconnect",
+    "cn": "断开联机"
+  },
+  "等待好友选人...": {
+    "en": "waiting for your friend's selection",
+    "cn": "等待好友选人..."
+  },
+  "全新橙装震撼来袭": {
+    "en": "New orange equip comes!",
+    "cn": "全新橙装震撼来袭"
+  },
+  "情人节专属装备礼包限时抢购": {
+    "en": "Exclusive Valentine's pack has ↓limited purchase time",
+    "cn": "情人节专属装备礼包限时抢购"
+  },
+  "蓝牙连接中，请等待主机创建关卡或断开蓝牙连接！": {
+    "en": "connected, waiting for main device selects chapter",
+    "cn": "连接成功，等待主机选择关卡！"
+  },
+  "等待副机启动游戏!": {
+    "en": "waiting for second device to start the game",
+    "cn": "等待副机启动游戏！"
+  },
+  "已购买": {
+    "en": "purchased",
+    "cn": "已购买"
+  },
+  "时空旅途": {
+    "en": "Moregame",
+    "cn": "精品推荐"
+  },
+  "橙色装备来啦！获取途径：副本60-70；精英副本第二章；宝箱1-4星": {
+    "en": "Orange equipment is here! How to win: ↓Dungeon Chapter 60-70, Elite Dungeon Chapter 2, ↓1-4 star Treasure",
+    "cn": "橙色装备来啦！获取途径：↓副本60-70；精英副本第二章；宝箱1-4星"
+  },
+  "新英雄枪女震撼来袭！": {
+    "en": "New hero Shooter is here",
+    "cn": "新英雄女枪震撼来袭！"
+  },
+  "新游戏": {
+    "en": "Game Reward",
+    "cn": "新游戏"
+  },
+  "升星": {
+    "en": "Upgrade",
+    "cn": "升星"
+  },
+  "需要材料": {
+    "en": "Required materials",
+    "cn": "需要材料"
+  },
+  "技能提升": {
+    "en": "Improve Skills",
+    "cn": "技能提升"
+  },
+  "属性提升": {
+    "en": "Improve Attributes",
+    "cn": "属性提升"
+  },
+  "此英雄已达到满星": {
+    "en": "This Hero has reached the upgrade limit",
+    "cn": "此英雄已达到满星"
+  },
+  "材料不足！": {
+    "en": "Insufficient materials to upgrade",
+    "cn": "所需升星材料不足"
+  },
+  "魂石": {
+    "en": "Soulstone",
+    "cn": "魂石"
+  },
+  "星石": {
+    "en": "Starstone",
+    "cn": "星石"
+  },
+  "武僧": {
+    "en": "Monk",
+    "cn": "武僧"
+  },
+  "推荐": {
+    "en": "DreamSky",
+    "cn": "骏梦精品"
+  },
+  "精品推荐": {
+    "en": "Recommended",
+    "cn": "精品推荐"
+  },
+  "规则": {
+    "en": "Rules",
+    "cn": "规则"
+  },
+  "本期活动已结束": {
+    "en": "Event for this period has ended.",
+    "cn": "本期活动已结束。"
+  },
+  "活动期间内可花费一定的钻石抽取到超值幸运奖励！更有四个特殊物品奖励等您来赢！↓想要获得特殊奖励,赶紧参与进来哦,可能大奖就是你的啦": {
+    "en": "Spend a certain amount of gems during the Event for a chance to win value lucky rewards!  4 special item rewards are also waiting for you!↓Join now and you could take the special rewards home！",
+    "cn": "活动期间内可花费一定的钻石抽取到超值幸运奖励！更有四个特殊物品奖励等您来赢！↓想要获得特殊奖励,赶紧参与进来哦,可能大奖就是你的啦"
+  },
+  "用于英雄升星，产出途径：普通、无尽副本": {
+    "en": "Special material used for upgrading Heroes.  Can be obtained through Hero Dungeon or Endless mode.",
+    "cn": "用于英雄升星的特殊材料，可通过英雄副本、无尽关卡获得。"
+  },
+  "用于兑换或英雄升星，产出途径：精英、无尽副本": {
+    "en": "Special material used for upgrading Heroes and trading. Can be obtained through Hero Dungeon or Endless mode.",
+    "cn": "用于英雄升星、兑换的特殊材料,可通过英雄副本、无尽关卡获得。"
+  },
+  "活动兑换": {
+    "en": "Trade",
+    "cn": "活动兑换"
+  },
+  "活动期间,使用指定材料即可兑换好礼。": {
+    "en": "Use designated materials during Event to ↓trade great gifts.",
+    "cn": "活动期间,使用指定材料即可兑换好礼。"
+  },
+  "新玩法": {
+    "en": "New Mode",
+    "cn": "新玩法"
+  },
+  "盖伦魂石": {
+    "en": "Gus Soulstone",
+    "cn": "盖伦魂石"
+  },
+  "小丑魂石": {
+    "en": "Klown Soulstone",
+    "cn": "小丑魂石"
+  },
+  "剑圣魂石": {
+    "en": "BM Soulstone",
+    "cn": "剑圣魂石"
+  },
+  "流浪魂石": {
+    "en": "Sven Soulstone",
+    "cn": "流浪魂石"
+  },
+  "寒冰魂石": {
+    "en": "Athy Soulstone",
+    "cn": "寒冰魂石"
+  },
+  "铁拳魂石": {
+    "en": "Feist Soulstone",
+    "cn": "铁拳魂石"
+  },
+  "劫魂石": {
+    "en": "Kalpa Soulstone",
+    "cn": "劫魂石"
+  },
+  "猴子魂石": {
+    "en": "Monkey Soulstone",
+    "cn": "猴子魂石"
+  },
+  "瑞文魂石": {
+    "en": "Raven Soulstone",
+    "cn": "瑞文魂石"
+  },
+  "武士魂石": {
+    "en": "Samurai Soulstone",
+    "cn": "武士魂石"
+  },
+  "猎手魂石": {
+    "en": "Hunter Soulstone",
+    "cn": "猎手魂石"
+  },
+  "刀妹魂石": {
+    "en": "Bladey Soulstone",
+    "cn": "刀妹魂石"
+  },
+  "子龙魂石": {
+    "en": "Zilong Soulstone",
+    "cn": "子龙魂石"
+  },
+  "武僧魂石": {
+    "en": "Monk Soulstone",
+    "cn": "武僧魂石"
+  },
+  "无尽及精英副本掉落机率提高": {
+    "en": "Drop chance is increased in Endless and Elite Dungeons",
+    "cn": "无尽及精英副本掉落机率提高"
+  },
+  "赛季英雄挑战-武僧": {
+    "en": "Seasonal Hero Challenge - Monk",
+    "cn": "赛季英雄挑战-武僧"
+  },
+  "活动到期时间：%s": {
+    "en": "Event ends on: %s",
+    "cn": "活动到期时间：%s"
+  },
+  "活动期间内，通过完成每日任务/副本，赢得魂石，免费获取新英雄“枪女”！": {
+    "en": "Complete daily quests and dungeons to↓get Soulstones and get the new Hero \"Spear Girl\" for free!",
+    "cn": "活动期间内，通过完成每日任务/副本，↓赢得魂石，免费获取新英雄“枪女”！"
+  },
+  "魂石产出：每日任务/无尽排行榜/抽奖/副本/": {
+    "en": "Soulstone sources: Daily Quests, Endless Leaderboard, Lottery, Dungeons",
+    "cn": "魂石产出：每日任务/无尽排行榜/抽奖/副本/"
+  },
+  "分享": {
+    "en": "Sharing",
+    "cn": "分享"
+  },
+  "帮助": {
+    "en": "Help",
+    "cn": "帮助"
+  },
+  "升星规则内容": {
+    "en": "1.Use the Upgrade function to make your existing Heroes stronger.  Every Upgrade requires different amounts of Soulstones and Starstones.↓2.Get Materials↓Soulstone：Special material used for upgrading Heroes and trading.  Can be obtained through Hero Dung",
+    "cn": "1.使用升星功能对目前已拥有的英雄进行升星操作，每次升星需要消耗不同数量的魂石、星石。↓2.材料获取↓魂石：用于英雄升星、兑换的特殊材料,可通过英雄副本和无尽关卡获得。↓星石：用于英雄升星的特殊材料，可通过英雄副本和无尽关卡获得。"
+  },
+  "英雄升星功能来了：↓提升英雄升星，提高战力，战斗更爽！": {
+    "en": "Hero Upgrade Function is here:↓Upgrade your Heroes to make them stronger and blitz ↓through battles!",
+    "cn": "英雄升星功能来了：↓提升英雄升星，提高战力，战斗更爽！"
+  },
+  "还可兑换%s次": {
+    "en": "Trade %s",
+    "cn": "兑换%s次"
+  },
+  "火神魂石": {
+    "en": "Vulcan Soulstone",
+    "cn": "火神魂石"
+  },
+  "兑换": {
+    "en": "Trade",
+    "cn": "兑换"
+  },
+  "钻石不足": {
+    "en": "Not enough Gems",
+    "cn": "钻石不足!"
+  },
+  "材料": {
+    "en": "Props",
+    "cn": "材料"
+  },
+  "副本模式": {
+    "en": "Dungeon Mode",
+    "cn": "副本模式"
+  },
+  "精英副本": {
+    "en": "Elite Dungeon",
+    "cn": "精英副本"
+  },
+  "英雄副本": {
+    "en": "Hero Dungeon",
+    "cn": "英雄副本"
+  },
+  "敬请期待": {
+    "en": "Coming Soon",
+    "cn": "敬请期待"
+  },
+  "三人模式": {
+    "en": "3-Player Mode",
+    "cn": "三人模式"
+  },
+  "单人模式": {
+    "en": "Solo Mode",
+    "cn": "单人模式"
+  },
+  "今日英雄": {
+    "en": "Today",
+    "cn": "今日英雄"
+  },
+  "参加英雄副本可掉落": {
+    "en": "Dungeons will drop",
+    "cn": "副本可掉落"
+  },
+  "副本介绍": {
+    "en": "Dungeon Information:\r\nSolo High Level Dungeon: Choose a Hero BOSS that you'd like to challenge and play as the same Hero to clear the Dungeon.\r\nSystem refreshes the Hero selection daily and resets Challenge Chances to 5.\r\nDungeon Rewards:\r\nClearing the Du",
+    "cn": "副本介绍：\r\n单英雄高级副本，可自由选择您想挑战的英雄BOSS，并使用相同英雄进入副本进行战斗。\r\n系统每日刷新副本英雄种类，并重置挑战次数。\r\n副本奖励：\r\n通关副本可随机获得挑战英雄升星、兑换所需的星石、魂石材料。（不产出金币、经验）"
+  },
+  "未拥有此英雄，是否前往购买?": {
+    "en": "You don't have this Hero. Get it now?",
+    "cn": "未拥有此英雄，是否前往获取?"
+  },
+  "开始挑战": {
+    "en": "Challenge",
+    "cn": "开始挑战"
+  },
+  "剩余次数": {
+    "en": "Remaining Chances",
+    "cn": "剩余次数"
+  },
+  "次数不足": {
+    "en": "Today's number of times has run out.",
+    "cn": "挑战次数不足"
+  },
+  "历史": {
+    "en": "History",
+    "cn": "历史"
+  },
+  "上周": {
+    "en": "Week",
+    "cn": "上周"
+  },
+  "今日": {
+    "en": "Today",
+    "cn": "今天"
+  },
+  "世界排名": {
+    "en": "World",
+    "cn": "世界排名"
+  },
+  "国家排名": {
+    "en": "Country",
+    "cn": "国家排名"
+  },
+  "好友排名": {
+    "en": "Friend",
+    "cn": "好友排名"
+  },
+  "攻击力": {
+    "en": "Strength",
+    "cn": "战力"
+  },
+  "名字": {
+    "en": "Name",
+    "cn": "名字"
+  },
+  "排名": {
+    "en": "Rank",
+    "cn": "排名"
+  },
+  "排行榜": {
+    "en": "Ranking",
+    "cn": "排行榜"
+  },
+  "英雄副本震撼来袭": {
+    "en": "Hero Dungeon comes!",
+    "cn": "英雄副本震撼来袭"
+  },
+  "国家": {
+    "en": "Country",
+    "cn": "国家"
+  },
+  "皇子": {
+    "en": "Prince",
+    "cn": "皇子"
+  },
+  "视频缓存中": {
+    "en": "Caching video, please wait...",
+    "cn": "视频缓存中,请稍后…"
+  },
+  "皇子魂石": {
+    "en": "Prince Soulstone",
+    "cn": "皇子魂石"
+  },
+  "活动期间内，通过完成每日任务/副本，赢得魂石，免费获取新英雄“皇子”！": {
+    "en": "Complete daily quests and Endless Mode to↓get Soulstones and get the new Hero \"Prince\" for free!",
+    "cn": "活动期间内，通过完成每日任务/无尽模式，↓赢得魂石，免费获取新英雄“皇子”！"
+  },
+  "选择确定": {
+    "en": "Select OK",
+    "cn": "选择确定"
+  },
+  "来试试两位英雄的操作吧！": {
+    "en": "Two heroes battle to try it！",
+    "cn": "来试试上阵两位英雄操作吧！"
+  },
+  "即将开放": {
+    "en": "Coming Soon",
+    "cn": "敬请期待"
+  },
+  "女枪": {
+    "en": "Shooter",
+    "cn": "女枪"
+  },
+  "每周礼包": {
+    "en": "Weekly",
+    "cn": "限购礼包"
+  },
+  "每周限购礼包": {
+    "en": "Weekly Limited Quantity Packs",
+    "cn": "每周限购礼包"
+  },
+  "每周限购好礼火爆来袭！": {
+    "en": "Weekly Limited Quantity Items are here!",
+    "cn": "每周限购好礼火爆来袭！"
+  },
+  "限时优惠": {
+    "en": "Was: %USD; Now for a limited time: %USD",
+    "cn": "原价：%USD;限时优惠：%USD"
+  },
+  "枪女魂石": {
+    "en": "Shooter",
+    "cn": "枪女魂石"
+  },
+  "船长": {
+    "en": "Captain",
+    "cn": "船长"
+  },
+  "灵狐": {
+    "en": "Fox",
+    "cn": "灵狐"
+  },
+  "船长魂石": {
+    "en": "Captain Soulstone",
+    "cn": "船长魂石"
+  },
+  "灵狐魂石": {
+    "en": "Fox Soulstone",
+    "cn": "灵狐魂石"
+  },
+  "返回": {
+    "en": "Back",
+    "cn": "返回"
+  },
+  "保存成功": {
+    "en": "Saved Success",
+    "cn": "保存成功"
+  },
+  "保存失败": {
+    "en": "Failed to Save",
+    "cn": "保存失败"
+  },
+  "为防止数据丢失，请登录google账号保存数据": {
+    "en": "To prevent loss of data, please log in through google account to save data",
+    "cn": "为防止数据丢失，请登录google账号保存数据"
+  },
+  "活动期间内，通过完成每日任务/副本，赢得魂石，免费获取新英雄“船长”！": {
+    "en": "Complete daily quests and Endless Mode to↓get Soulstones and get the new Hero \"captain\" for free!",
+    "cn": "活动期间内，通过完成每日任务/无尽模式，↓赢得魂石，免费获取新英雄“船长”！"
+  },
+  "PG": {
+    "en": "Pixel",
+    "cn": "Pixel"
+  },
+  "客服": {
+    "en": "Contact",
+    "cn": "客服"
+  },
+  "2016年度第一动作手游《League of Stickman》，值得去玩！": {
+    "en": "Check out the best action game of 2017 - League of Stickman !",
+    "cn": "2017年度第一动作手游《火柴人联盟》，值得去玩！"
+  },
+  "选择帮助": {
+    "en": "Select Help",
+    "cn": "选择帮助"
+  },
+  "选择英雄": {
+    "en": "Select hero",
+    "cn": "选择英雄"
+  },
+  "关闭": {
+    "en": "Closed",
+    "cn": "关闭"
+  },
+  "选择精英副本": {
+    "en": "Select Elite Dungeon",
+    "cn": "选择精英副本"
+  },
+  "元": {
+    "en": "CNY",
+    "cn": "元"
+  },
+  "记得给伙伴穿上新的装备，可以有效的提升全体战力": {
+    "en": "Don't forget to equip your Heroes with new equipment to make your whole team more powerful.",
+    "cn": "记得给伙伴穿上新的装备，可以有效的提升全体战力。"
+  },
+  "收割者": {
+    "en": "Reaper",
+    "cn": "收割者"
+  },
+  "收割者魂石": {
+    "en": "Reaper Soulstone",
+    "cn": "收割者魂石"
+  },
+  "第71章": {
+    "en": "Chapter 71",
+    "cn": "第71章"
+  },
+  "第72章": {
+    "en": "Chapter 72",
+    "cn": "第72章"
+  },
+  "第73章": {
+    "en": "Chapter 73",
+    "cn": "第73章"
+  },
+  "第74章": {
+    "en": "Chapter 74",
+    "cn": "第74章"
+  },
+  "第75章": {
+    "en": "Chapter 75",
+    "cn": "第75章"
+  },
+  "第76章": {
+    "en": "Chapter 76",
+    "cn": "第76章"
+  },
+  "第77章": {
+    "en": "Chapter 77",
+    "cn": "第77章"
+  },
+  "第78章": {
+    "en": "Chapter 78",
+    "cn": "第78章"
+  },
+  "第79章": {
+    "en": "Chapter 79",
+    "cn": "第79章"
+  },
+  "第80章": {
+    "en": "Chapter 80",
+    "cn": "第80章"
+  },
+  "第81章": {
+    "en": "Chapter 81",
+    "cn": "第81章"
+  },
+  "第82章": {
+    "en": "Chapter 82",
+    "cn": "第82章"
+  },
+  "第83章": {
+    "en": "Chapter 83",
+    "cn": "第83章"
+  },
+  "第84章": {
+    "en": "Chapter 84",
+    "cn": "第84章"
+  },
+  "第85章": {
+    "en": "Chapter 85",
+    "cn": "第85章"
+  },
+  "第86章": {
+    "en": "Chapter 86",
+    "cn": "第86章"
+  },
+  "第87章": {
+    "en": "Chapter 87",
+    "cn": "第87章"
+  },
+  "第88章": {
+    "en": "Chapter 88",
+    "cn": "第88章"
+  },
+  "第89章": {
+    "en": "Chapter 89",
+    "cn": "第89章"
+  },
+  "第90章": {
+    "en": "Chapter 90",
+    "cn": "第90章"
+  },
+  "第91章": {
+    "en": "Chapter 91",
+    "cn": "第91章"
+  },
+  "第92章": {
+    "en": "Chapter 92",
+    "cn": "第92章"
+  },
+  "第93章": {
+    "en": "Chapter 93",
+    "cn": "第93章"
+  },
+  "第94章": {
+    "en": "Chapter 94",
+    "cn": "第94章"
+  },
+  "第95章": {
+    "en": "Chapter 95",
+    "cn": "第95章"
+  },
+  "第96章": {
+    "en": "Chapter 96",
+    "cn": "第96章"
+  },
+  "第97章": {
+    "en": "Chapter 97",
+    "cn": "第97章"
+  },
+  "第98章": {
+    "en": "Chapter 98",
+    "cn": "第98章"
+  },
+  "第99章": {
+    "en": "Chapter 99",
+    "cn": "第99章"
+  },
+  "第100章": {
+    "en": "Chapter 100",
+    "cn": "第100章"
+  },
+  "装备碎片": {
+    "en": "Orange Fragment",
+    "cn": "橙色碎片"
+  },
+  "魔法扫帚": {
+    "en": "Magic Boom",
+    "cn": "魔法扫帚"
+  },
+  "南瓜头盔": {
+    "en": "Pumpkin Helmet",
+    "cn": "南瓜头盔"
+  },
+  "南瓜腰带": {
+    "en": "Pumpkin Belt",
+    "cn": "南瓜腰带"
+  },
+  "巫师斗篷": {
+    "en": "Wizard's Cloak",
+    "cn": "巫师斗篷"
+  },
+  "南瓜灯": {
+    "en": "Jack-O-Lantern",
+    "cn": "南瓜灯"
+  },
+  "南瓜娃娃": {
+    "en": "Squashling",
+    "cn": "南瓜娃娃"
+  },
+  "糖果": {
+    "en": "Candy",
+    "cn": "糖果"
+  },
+  "英雄兑换": {
+    "en": "Hero Trade",
+    "cn": "英雄兑换"
+  },
+  "装备兑换": {
+    "en": "Trade",
+    "cn": "装备兑换"
+  },
+  "需要碎片": {
+    "en": "Fragments needed",
+    "cn": "需要碎片"
+  },
+  "刷新": {
+    "en": "Refresh",
+    "cn": "刷新"
+  },
+  "可刷新次数": {
+    "en": "Refresh Times",
+    "cn": "可刷新次数"
+  },
+  "每日21点自动刷新": {
+    "en": "Refresh at 21:00(UTC) everyday.",
+    "cn": "每日21(UTC)点刷新"
+  },
+  "刷新 X %d 钻": {
+    "en": "Refresh X%d Gem",
+    "cn": "刷新 X %d 钻"
+  },
+  "刷新成功": {
+    "en": "Refresh Successfully",
+    "cn": "刷新成功"
+  },
+  "用于装备兑换，产出途径：普通、精英、无尽副本": {
+    "en": "For equipment trade, Can be obtained through: Normal dungeon, Elite dungeon",
+    "cn": "用于装备兑换，产出途径：普通、精英"
+  },
+  "用于装备兑换，产出途径：通过活动获得": {
+    "en": "For equipment trade, Can be obtained through: Acitivies",
+    "cn": "用于装备兑换，产出途径：通过活动获得"
+  },
+  "魔人": {
+    "en": "Zero",
+    "cn": "魔人"
+  },
+  "魔人魂石": {
+    "en": "Zero Soulstone",
+    "cn": "魔人魂石"
+  },
+  "奖励": {
+    "en": "Reward",
+    "cn": "奖励"
+  },
+  "世界BOSS提示": {
+    "en": "Tips: The more damage you deal to BOSS, the higher your ranking will be and more rewards you will get.",
+    "cn": "提示：对BOSS造成的伤害越多，排名越高，获得的奖励越丰厚"
+  },
+  "BOSS出现倒计时": {
+    "en": "Countdown to",
+    "cn": "倒计时"
+  },
+  "进入": {
+    "en": "Enter",
+    "cn": "进入"
+  },
+  "我的伤害": {
+    "en": "My Damage:",
+    "cn": "我的伤害:"
+  },
+  "BOSS伤害排行": {
+    "en": "Ranking of damage to BOSS",
+    "cn": "BOSS伤害排行"
+  },
+  "BOSS奖励": {
+    "en": "Reward",
+    "cn": "BOSS奖励"
+  },
+  "世界BOSS玩法介绍": {
+    "en": "Introduction of World BOSS: \r\n1. starts at 12:00 (UTC) and 24:00 (UTC) everyday, each time lasts 30 minutes; \r\n2. after challenging the World BOSS, there will be a period of cooling time which can be cleared by using diamonds; \r\n3. the rank is based on da",
+    "cn": "世界BOSS玩法介绍：\r\n1.（以UTC-0 时间为准）每天12：00和24:00刷新BOSS，每次BOSS存在30分钟。\r\n2.活动开启后所有玩家都可以进入专属地图攻击同一个BOSS。\r\n3.按照对BOSS造成的伤害进行排名，伤害越高，获得的奖励越多，最后击杀BOSS的玩家可以获得击杀奖励。\r\n4.30分钟内未击杀BOSS，则BOSS逃跑，按照伤害排行发放奖励，但无最后击杀奖励。"
+  },
+  "最后击杀": {
+    "en": "Final-kill",
+    "cn": "最后击杀"
+  },
+  "开始": {
+    "en": "Start",
+    "cn": "开始"
+  },
+  "本次排名": {
+    "en": "This ranking",
+    "cn": "本次排名"
+  },
+  "每日礼包": {
+    "en": "Daily pack",
+    "cn": "每日礼包"
+  },
+  "寒冰法杖": {
+    "en": "Ice Staff",
+    "cn": "寒冰法杖"
+  },
+  "寒冰王冠": {
+    "en": "Ice Crown",
+    "cn": "寒冰王冠"
+  },
+  "寒冰法袍": {
+    "en": "Ice Mage Robe",
+    "cn": "寒冰法袍"
+  },
+  "寒冰靴子": {
+    "en": "Ice Boots",
+    "cn": "寒冰靴子"
+  },
+  "寒冰指环": {
+    "en": "Ice Ring",
+    "cn": "寒冰指环"
+  },
+  "寒冰项链": {
+    "en": "Ice Necklace",
+    "cn": "寒冰项链"
+  },
+  "今日不再提示": {
+    "en": "No Prompted today.",
+    "cn": "今日不再提示"
+  },
+  "皮肤": {
+    "en": "Skin",
+    "cn": "皮肤"
+  },
+  "全新的技能颜色特效": {
+    "en": "Brand-new color effects for skills",
+    "cn": "全新的技能颜色特效"
+  },
+  "购买并穿戴": {
+    "en": "Buy",
+    "cn": "购买"
+  },
+  "已穿戴": {
+    "en": "Worn",
+    "cn": "已穿戴"
+  },
+  "未穿戴": {
+    "en": "Unworn",
+    "cn": "未穿戴"
+  },
+  "无极剑圣": {
+    "en": "Infinite  BM",
+    "cn": "无极剑圣"
+  },
+  "经典": {
+    "en": "Classic",
+    "cn": "经典"
+  },
+  "通关第四章后解锁": {
+    "en": "Unlock after Chapter 4",
+    "cn": "通关第四章后解锁"
+  },
+  "世界BOSS": {
+    "en": "World BOSS",
+    "cn": "世界BOSS"
+  },
+  "立即复活": {
+    "en": "RE",
+    "cn": "立即复活"
+  },
+  "鲜花": {
+    "en": "Flower",
+    "cn": "鲜花"
+  },
+  "巧克力": {
+    "en": "Chocolate",
+    "cn": "巧克力"
+  },
+  "袜子": {
+    "en": "Sock",
+    "cn": "袜子"
+  },
+  "苹果": {
+    "en": "Apple",
+    "cn": "苹果"
+  },
+  "鞭炮": {
+    "en": "Firecracker",
+    "cn": "鞭炮"
+  },
+  "烟花": {
+    "en": "Fireworks",
+    "cn": "烟花"
+  },
+  "灯笼": {
+    "en": "Lantern",
+    "cn": "灯笼"
+  },
+  "火柴棍": {
+    "en": "Matchstick",
+    "cn": "火柴棍"
+  },
+  "蛋糕": {
+    "en": "Cake",
+    "cn": "蛋糕"
+  },
+  "咖啡": {
+    "en": "Coffee",
+    "cn": "咖啡"
+  },
+  "足球": {
+    "en": "Football",
+    "cn": "足球"
+  },
+  "篮球": {
+    "en": "Basketball",
+    "cn": "篮球"
+  },
+  "小雪人": {
+    "en": "Snowman",
+    "cn": "小雪人"
+  },
+  "奖杯": {
+    "en": "Trophy",
+    "cn": "奖杯"
+  },
+  "汉堡": {
+    "en": "Hamburg",
+    "cn": "汉堡"
+  },
+  "薯条": {
+    "en": "Fries",
+    "cn": "薯条"
+  },
+  "羽毛": {
+    "en": "Feather",
+    "cn": "羽毛"
+  },
+  "面具": {
+    "en": "Mask",
+    "cn": "面具"
+  },
+  "产出途径：通过活动获得": {
+    "en": "Can be obtained through: Acitivies",
+    "cn": "产出途径：通过活动获得"
+  },
+  "已登录": {
+    "en": "Your account is signed on another device",
+    "cn": "此账号已在其他设备登录"
+  },
+  "facebook": {
+    "en": "Facebook",
+    "cn": "Facebook"
+  },
+  "modchat": {
+    "en": "Modchat",
+    "cn": "Modchat"
+  },
+  "礼包每日0点刷新": {
+    "en": "Daily pack refresh at 24:00 (UTC) everyday.",
+    "cn": "礼包内容每日24:00(UTC)点刷新"
+  },
+  "STK猎手": {
+    "en": "STK Hunter",
+    "cn": "STK猎手"
+  },
+  "需要先获得英雄": {
+    "en": "First you need to get Hero",
+    "cn": "需要先获得英雄"
+  },
+  "参与%d次世界boss": {
+    "en": "Join in  World Boss %d times",
+    "cn": "参与%d次世界boss"
+  },
+  "产出途径：无尽副本": {
+    "en": "Can be obtained through Endless mode.",
+    "cn": "产出途径：通过无尽副本获得"
+  },
+  "Snowman GO": {
+    "en": "Snowman GO",
+    "cn": "雪人GO"
+  },
+  "穿戴": {
+    "en": "Worn",
+    "cn": "穿戴"
+  },
+  "STK武士": {
+    "en": "STK Samurai",
+    "cn": "STK武士"
+  },
+  "STK瑞文": {
+    "en": "STK Raven",
+    "cn": "STK瑞文"
+  },
+  "每日0点刷新": {
+    "en": "Refresh at 24:00 (UTC) everyday.",
+    "cn": "每日24:00(UTC)点刷新"
+  },
+  "精英": {
+    "en": "Elite",
+    "cn": "精英"
+  },
+  "深渊门票": {
+    "en": "Abyss Ticket",
+    "cn": "深渊门票"
+  },
+  "用于挑战深渊模式的门票": {
+    "en": "The ticket for challenging the Abyss Mode. Can be obtained through: World BOSS and Daily quest",
+    "cn": "用于挑战深渊副本的门票，产出途径：通过世界boss和每日任务获得"
+  },
+  "门票不足": {
+    "en": "Ticket not enough",
+    "cn": "门票不足"
+  },
+  "深渊模式": {
+    "en": "Abyss",
+    "cn": "深渊模式"
+  },
+  "深渊": {
+    "en": "Abyss",
+    "cn": "深渊"
+  },
+  "恭喜通关第%d个深渊Boss": {
+    "en": "Congratulations!You have defeated↓ Level %d Abyss BOSS",
+    "cn": "恭喜通关第%d个深渊Boss"
+  },
+  "Twitter": {
+    "en": "Twitter",
+    "cn": "Twitter"
+  },
+  "官方网站": {
+    "en": "Official",
+    "cn": "官方网站"
+  },
+  "版本礼包": {
+    "en": "Version\r\nPack",
+    "cn": "版本礼包"
+  },
+  "分享专属链接，免费获得钻石": {
+    "en": "Share the exclusive link to get diamond.",
+    "cn": "分享专属链接，免费获得钻石"
+  },
+  "具体规则": {
+    "en": "Rules：",
+    "cn": "具体规则："
+  },
+  "今日点击次数": {
+    "en": "Taps Today",
+    "cn": "今日点击次数"
+  },
+  "可领取点击奖励": {
+    "en": "Reward for Tap",
+    "cn": "可领取点击奖励"
+  },
+  "可领取下载奖励": {
+    "en": "Reward for Download",
+    "cn": "可领取下载奖励"
+  },
+  "分享链接": {
+    "en": "Share link",
+    "cn": "分享链接"
+  },
+  "领取奖励": {
+    "en": "Collect",
+    "cn": "领取奖励"
+  },
+  "精灵": {
+    "en": "Spirit",
+    "cn": "精灵"
+  },
+  "总加成": {
+    "en": "Total bonus",
+    "cn": "总加成"
+  },
+  "跟随": {
+    "en": "Follow",
+    "cn": "跟随"
+  },
+  "已跟随": {
+    "en": "Followed",
+    "cn": "已跟随"
+  },
+  "天使": {
+    "en": "Angel",
+    "cn": "天使"
+  },
+  "恶魔": {
+    "en": "Demon",
+    "cn": "恶魔"
+  },
+  "蓝龙": {
+    "en": "Blue Dragon",
+    "cn": "蓝龙"
+  },
+  "凤凰": {
+    "en": "Phoenix",
+    "cn": "凤凰"
+  },
+  "绿龙": {
+    "en": "Jade Dragon",
+    "cn": "绿龙"
+  },
+  "当前": {
+    "en": "Current",
+    "cn": "当前"
+  },
+  "下一级": {
+    "en": "Next LV",
+    "cn": "下一级"
+  },
+  "培养一次": {
+    "en": "Foster",
+    "cn": "培养一次"
+  },
+  "培养十次": {
+    "en": "Foster X10",
+    "cn": "培养十次"
+  },
+  "水晶副本": {
+    "en": "Crystal Raid",
+    "cn": "水晶副本"
+  },
+  "精灵副本介绍": {
+    "en": "Introduction: \r\n1. Kill Crystal Monsters to get Elemental Crystals and upgrade your Sprites. \r\n2. 5 entries at most for each day. \r\n3. Raid refreshes at 0 o'clock (UTC)  everyday.",
+    "cn": "副本介绍：\r\n1、击杀水晶怪可以获得元素水晶，元素水晶可以用来升级精灵。\r\n2、副本每天可以进入5次。\r\n3、副本次数每天（UTC 0）点刷新"
+  },
+  "副本掉落": {
+    "en": "Raid Drops",
+    "cn": "副本掉落"
+  },
+  "水晶": {
+    "en": "Elemental Crystal",
+    "cn": "元素水晶"
+  },
+  "元素水晶用于培养精灵，在水晶副本可以获得": {
+    "en": "Elemental Crystal can be gained in Crystal Raid and used to Foster your Sprites.",
+    "cn": "元素水晶用于培养精灵，在水晶副本可以获得"
+  },
+  "忍者": {
+    "en": "Ninja",
+    "cn": "忍者"
+  },
+  "需上个精灵培养满级": {
+    "en": "Last Sprite with full LV required",
+    "cn": "需上个精灵培养满级"
+  },
+  "此精灵已经满级,新的精灵已经解锁": {
+    "en": "This Sprite has reached its level cap \r\nplease Foster a new one.",
+    "cn": "此精灵已满级，请培养新的精灵"
+  },
+  "忍者魂石": {
+    "en": "Ninja Soulstone",
+    "cn": "忍者魂石"
+  },
+  "初级副本": {
+    "en": "Easy",
+    "cn": "简单"
+  },
+  "中级副本": {
+    "en": "Normal",
+    "cn": "普通"
+  },
+  "高级副本": {
+    "en": "Hard",
+    "cn": "困难"
+  },
+  "水晶数量不足": {
+    "en": "Insufficient materials to upgrade",
+    "cn": "水晶数量不足"
+  },
+  "关注“火柴人联盟”facebook主页免费得钻石": {
+    "en": "Follow up facebook “League Of Stickman”",
+    "cn": "关注“火柴人联盟”facebook主页免费得钻石"
+  },
+  "关注“火柴人联盟”facebook主页": {
+    "en": "Follow up facebook “League Of Stickman”",
+    "cn": "关注“火柴人联盟”facebook主页"
+  },
+  "培养": {
+    "en": "Foster",
+    "cn": "培养"
+  },
+  "通关第六章后解锁": {
+    "en": "Unlock after Chapter 6",
+    "cn": "通关第六章后解锁"
+  },
+  "通关第十三章后解锁": {
+    "en": "Unlock after Chapter 13",
+    "cn": "通关第十三章后解锁"
+  },
+  "通关第二十三章后解锁": {
+    "en": "Unlock after Chapter 23",
+    "cn": "通关第二十三章后解锁"
+  },
+  "立即关注": {
+    "en": "Follow",
+    "cn": "立即关注"
+  },
+  "分享链接后，其他人每次点击，你将可以领取5个钻石，每日最多可以领取50钻。": {
+    "en": "1.You will get 3 diamonds by each tap from others after you share the link. 30 diamonds will be given at most everyday.\r\n2.You can only get 3 diamonds by the tap from the same person.\r\n3.You can only get 30 diamonds and 30 Abyss Passes by each download fr",
+    "cn": "1、分享链接后，其他人每次点击，你将可以领取3个钻石，每日最多可以领取30钻。\r\n2、每天同一个人点击，只能增加3个钻石，不能重复获得。\r\n3、其他人每下载一次游戏，你将可以30钻+30深渊票，同一个人只能下载一次，不能重复获得。"
+  },
+  "没有可以领取的钻石": {
+    "en": "No reward is available",
+    "cn": "暂无可领取奖励"
+  },
+  "精灵界面介绍": {
+    "en": "1. The sum into the properties of the display for all attributes are unlocked elves combined. \r\n2. All heroes get bonuses \r\n3. The first training level full unlock after the second elves \r\n4. Every time can only choose an elf to follow",
+    "cn": "1.总加成的属性显示为所有已解锁精灵的属性之和。\r\n2.所有英雄都会获得精灵属性加成\r\n3.第一个精灵培养满级后解锁第二个精灵\r\n4.每次只能选择一个精灵跟随"
+  },
+  "精灵培养介绍": {
+    "en": "1. The top right shows the number of crystals already owned\r\n2. The attributes of the page are the attributes of the current sprite and the attributes that grow at the next level.\r\n3. Crystal sufficient, click culture and training ten times, consumption",
+    "cn": "1.右上方显示为已拥有的水晶数量\r\n2.该页面的属性为当前精灵的属性与下一级增长的属性。\r\n3.水晶充足，点击培养一次和培养十次，消耗水晶，经验球经验增加，经验球涨满后精灵提升一级。"
+  },
+  "版本礼包原版": {
+    "en": "Version Pack",
+    "cn": "版本礼包"
+  },
+  "火柴人联盟": {
+    "en": "League of Stickman, the best action game in 2017, download now and play with me.",
+    "cn": "最好玩的动作游戏，火柴人联盟，赶快来玩吧！"
+  },
+  "限时任务": {
+    "en": "Limited Quest",
+    "cn": "限时任务"
+  },
+  "拥有6名及以上英雄方可解锁限时任务": {
+    "en": "Own 6 or above Heroes to unlock",
+    "cn": "拥有6名及以上英雄方可解锁限时任务"
+  },
+  "当前积分": {
+    "en": "CUR Score",
+    "cn": "当前积分"
+  },
+  "积分商店": {
+    "en": "Score Store",
+    "cn": "积分商店"
+  },
+  "累计积分": {
+    "en": "Total Score",
+    "cn": "累计积分"
+  },
+  "历史最高": {
+    "en": "Record High",
+    "cn": "历史最高"
+  },
+  "赛季奖励": {
+    "en": "Season Reward",
+    "cn": "本季奖励"
+  },
+  "当前可获得": {
+    "en": "Reward",
+    "cn": "本勋章奖励"
+  },
+  "祝贺你，联盟勇士！": {
+    "en": "Congrats! Warrior!",
+    "cn": "祝贺你，联盟勇士！"
+  },
+  "上期限时任务中您的最高评级为%s，特颁发以下奖励：": {
+    "en": "You ranked %s in the previous Timed Quest.\r\n Here is your reward:",
+    "cn": "上期限时任务中您的最高评级为%s，特颁发以下奖励："
+  },
+  "荣耀王者": {
+    "en": "Juggernaut",
+    "cn": "荣耀王者"
+  },
+  "最强王者": {
+    "en": "Overlord",
+    "cn": "最强王者"
+  },
+  "非凡大师": {
+    "en": "Master",
+    "cn": "非凡大师"
+  },
+  "烈焰勇士": {
+    "en": "Warrior",
+    "cn": "烈焰勇士"
+  },
+  "永恒钻石": {
+    "en": "Diamond",
+    "cn": "永恒钻石"
+  },
+  "尊贵铂金": {
+    "en": "Platinum",
+    "cn": "尊贵铂金"
+  },
+  "荣耀黄金": {
+    "en": "Gold",
+    "cn": "荣耀黄金"
+  },
+  "秩序白银": {
+    "en": "Silver",
+    "cn": "秩序白银"
+  },
+  "倔强青铜": {
+    "en": "Bronze",
+    "cn": "倔强青铜"
+  },
+  "坚定磐石": {
+    "en": "Stone",
+    "cn": "坚定磐石"
+  },
+  "限时任务皮肤奖励": {
+    "en": "Timed Quest Skin Reward",
+    "cn": "限时任务皮肤奖励"
+  },
+  "当前积分未达到5000": {
+    "en": "Score not reached 5000",
+    "cn": "当前积分未达到5000"
+  },
+  "获得限时任务%s皮肤奖励x1": {
+    "en": "%s Skin x1 obtained",
+    "cn": "获得限时任务%s皮肤奖励x1"
+  },
+  "所需积分不足": {
+    "en": "Not enough Score",
+    "cn": "所需积分不足"
+  },
+  "使用%s参与世界Boss%d次": {
+    "en": "Use % s heroes to participate in the↓world BOSS% d times",
+    "cn": "使用%s英雄参与世界Boss%d次"
+  },
+  "世界Boss入围50名以内%d次": {
+    "en": "%d In Top 50 of World BOSS ranked",
+    "cn": "世界Boss入围50名以内%d次"
+  },
+  "参与无尽模式%d次": {
+    "en": "%d Endless Mode participated",
+    "cn": "参与无尽模式%d次"
+  },
+  "通关深渊副本%d次": {
+    "en": "%d Abyss Raid completed",
+    "cn": "通关深渊副本%d次"
+  },
+  "通关英雄副本%d次": {
+    "en": "%d Hero Raid completed",
+    "cn": "通关英雄副本%d次"
+  },
+  "通关水晶副本%d次": {
+    "en": "%d Crystal Raid completed",
+    "cn": "通关水晶副本%d次"
+  },
+  "经验满后可以解锁该精灵": {
+    "en": "Unlock with Full Exp",
+    "cn": "经验满后可以解锁该精灵"
+  },
+  "该精灵未解锁": {
+    "en": "Locked",
+    "cn": "该精灵未解锁"
+  },
+  "光明之箭": {
+    "en": "Light Arrow",
+    "cn": "光明之箭"
+  },
+  "狂暴之力": {
+    "en": "Rage Power",
+    "cn": "狂暴之力"
+  },
+  "通过积分兑换": {
+    "en": "Exchange by Score",
+    "cn": "通过积分兑换"
+  },
+  "天国磐石": {
+    "en": "Celestial Boulder",
+    "cn": "天国磐石"
+  },
+  "爆走雷霆": {
+    "en": "Fury Thunder",
+    "cn": "爆走雷霆"
+  },
+  "黑色真言": {
+    "en": "Dark Mantra",
+    "cn": "黑色真言"
+  },
+  "黄昏赞歌": {
+    "en": "Dusk Hymn",
+    "cn": "黄昏赞歌"
+  },
+  "死后的祝福": {
+    "en": "Death Blessing",
+    "cn": "死后的祝福"
+  },
+  "海之烙印": {
+    "en": "Sea Stigma",
+    "cn": "海之烙印"
+  },
+  "贪婪罪徒": {
+    "en": "Greedy Sinner",
+    "cn": "贪婪罪徒"
+  },
+  "黑血": {
+    "en": "Black Blood",
+    "cn": "黑血"
+  },
+  "限时任务玩法介绍": {
+    "en": "Gameplay Intro \r\n1. Each Timed Quest lasts for about one month.\r\n2. Complete each Timed Quest to get corresponding reward to exchange for items at Score Store. Score will be erased and Entrance closed after Timed Quest ends.\r\n3. You can get corresponding",
+    "cn": "玩法介绍\r\n1.每届限时任务的持续时间大概为一个月.\r\n2.完成每个限时任务，可获得对应的积分数，当届积分可用于积分商店物品兑换，活动结束后当届积分清零，此届限时任务入口关闭.\r\n3.根据历史累计的积分获得相应的勳章，在每届限时任务结束后不同勳章可获得不同的奖励，勳章级别越高奖励越丰富.\r\n4.每届限时任务开始后，达到要求勳章的玩家均可领取该届任务特殊奖励.\r\n5.下届新的限时任务开启时，系统将自动扣除部分累计积分数，所有玩家的勳章将有所下降.\r\n6.奖励及勋章说明\r\n勋章        积分"
+  },
+  "STK刀妹": {
+    "en": "STK Bladey",
+    "cn": "STK刀妹"
+  },
+  "天国磐石碎片": {
+    "en": "Celestial Boulder",
+    "cn": "天国磐石碎片"
+  },
+  "爆走雷霆碎片": {
+    "en": "Fury Thunder",
+    "cn": "爆走雷霆碎片"
+  },
+  "深渊装备": {
+    "en": "AbyssEquip",
+    "cn": "深渊装备"
+  },
+  "需要": {
+    "en": "Require",
+    "cn": "需要"
+  },
+  "文明的纷争": {
+    "en": "Culture Clash",
+    "cn": "文明的纷争"
+  },
+  "本届限时任务中累计积分达到1000分，即可领取寒冰专属皮肤x1": {
+    "en": "This Quest reach to %s points ,you can receive special reward.",
+    "cn": "本届限时任务中达到%s段位，即可领取特殊奖励。"
+  },
+  "达到不同勋章段位的玩家，可领取该届任务深渊票奖励，勋章等级越高奖励数越多。奖励在下届任务开启时结算领取。": {
+    "en": "To achieve the different medal of the players, can receive the task↓of the abyss of votes reward, medal level higher the number of↓bonuses.After the event finished,you can claim reward",
+    "cn": "不同勋章等级奖励不同，勋章等级越高，奖励越丰厚，本届任务结束↓后，可以领取结算奖励。"
+  },
+  "参加世界Boss%d次": {
+    "en": "Challenges to World BOSS %d times",
+    "cn": "参与世界Boss%d次"
+  },
+  "通关精英副本%d次": {
+    "en": "Clear Elite Dungeon %d times",
+    "cn": "精英副本通关%d次"
+  },
+  "世界BOSS任务": {
+    "en": "World BOSS",
+    "cn": "世界BOSS任务"
+  },
+  "无尽模式任务": {
+    "en": "Endless Mode",
+    "cn": "无尽模式任务"
+  },
+  "普通副本任务": {
+    "en": "Normal Dungeon",
+    "cn": "普通副本任务"
+  },
+  "精英副本任务": {
+    "en": "Daily Dungeon",
+    "cn": "日常副本任务"
+  },
+  "分享任务": {
+    "en": "Sharing",
+    "cn": "分享任务"
+  },
+  "宝箱任务": {
+    "en": "Treasure",
+    "cn": "宝箱任务"
+  },
+  "广告任务": {
+    "en": "Ads",
+    "cn": "广告任务"
+  },
+  "倒计时": {
+    "en": "Countdown to",
+    "cn": "倒计时"
+  },
+  "经验值满后": {
+    "en": "Unlock the new wizard",
+    "cn": "经验值满后解锁新精灵"
+  },
+  "金币突破": {
+    "en": "Coin Call",
+    "cn": "金币突破"
+  },
+  "钻石突破": {
+    "en": "Gem Call",
+    "cn": "钻石突破"
+  },
+  "视频奖励": {
+    "en": "Video rewards",
+    "cn": "视频奖励"
+  },
+  "再看一遍": {
+    "en": "Once again",
+    "cn": "再看一遍"
+  },
+  "小鱼人": {
+    "en": "Fish",
+    "cn": "小鱼人"
+  },
+  "小鱼人魂石": {
+    "en": "Fish Soulstone",
+    "cn": "小鱼人魂石"
+  },
+  "英雄皮肤": {
+    "en": "Hero Skin",
+    "cn": "英雄皮肤"
+  },
+  "英雄祭坛": {
+    "en": "Hero Altar",
+    "cn": "英雄祭坛"
+  },
+  "挑战副本": {
+    "en": "Challenge",
+    "cn": "挑战副本"
+  },
+  "日常副本": {
+    "en": "Daily",
+    "cn": "日常副本"
+  },
+  "闯关副本": {
+    "en": "Campaign",
+    "cn": "闯关副本"
+  },
+  "活动副本": {
+    "en": "Event",
+    "cn": "活动副本"
+  },
+  "今日可挑战英雄": {
+    "en": "Heroes to Challenge",
+    "cn": "今日可挑战英雄"
+  },
+  "重置": {
+    "en": "Reset",
+    "cn": "重置"
+  },
+  "本周排期": {
+    "en": "Schedule",
+    "cn": "本周排期"
+  },
+  "关卡信息": {
+    "en": "Stage Info",
+    "cn": "关卡信息"
+  },
+  "星期一": {
+    "en": "Mon.",
+    "cn": "Mon."
+  },
+  "星期二": {
+    "en": "Tues.",
+    "cn": "Tues."
+  },
+  "星期三": {
+    "en": "Wed.",
+    "cn": "Wed."
+  },
+  "星期四": {
+    "en": "Thur.",
+    "cn": "Thur."
+  },
+  "星期五": {
+    "en": "Fri.",
+    "cn": "Fri."
+  },
+  "星期六": {
+    "en": "Sat.",
+    "cn": "Sat."
+  },
+  "星期日": {
+    "en": "Sun.",
+    "cn": "Sun."
+  },
+  "铜币描述": {
+    "en": "In-game currency used for gear boost and skill upgrade.",
+    "cn": "游戏内的通用货币，可用于强化装备、技能升级等。"
+  },
+  "钻石描述": {
+    "en": "In-game currency used for hero purchase, lottery and respawn, etc.",
+    "cn": "游戏内的通用货币，可用于购买英雄、抽奖、复活等。"
+  },
+  "水晶描述": {
+    "en": "For Sprite Upgrade",
+    "cn": "用于精灵升级"
+  },
+  "免费复活": {
+    "en": "Free RE",
+    "cn": "免费复活"
+  },
+  "免费次数": {
+    "en": "Times",
+    "cn": "免费次数"
+  },
+  "英雄礼包": {
+    "en": "Hero Pack",
+    "cn": "英雄礼包"
+  },
+  "获得无尽挑战次数x1": {
+    "en": "Limitless Amount x1 obtained",
+    "cn": "获得无尽次数x1"
+  },
+  "水晶不足": {
+    "en": "Not enough Crystal",
+    "cn": "水晶不足"
+  },
+  "勋章": {
+    "en": "Medal",
+    "cn": "勋章"
+  },
+  "钻石礼包原价": {
+    "en": "$6.50",
+    "cn": "¥27.00"
+  },
+  "钻石礼包现价": {
+    "en": "$2.99",
+    "cn": "¥6.00"
+  },
+  "子龙皮肤礼包原价": {
+    "en": "$9",
+    "cn": "¥50.00"
+  },
+  "子龙皮肤礼包现价": {
+    "en": "$0.99",
+    "cn": "¥6.00"
+  },
+  "装备礼包原价": {
+    "en": "$72",
+    "cn": "¥492.00"
+  },
+  "装备礼包现价": {
+    "en": "$2.99",
+    "cn": "¥18.00"
+  },
+  "英雄礼包原价": {
+    "en": "$40",
+    "cn": "¥196.00"
+  },
+  "英雄礼包现价": {
+    "en": "$9.99",
+    "cn": "¥68.00"
+  },
+  "星石礼包原价": {
+    "en": "$100",
+    "cn": "¥683.00"
+  },
+  "星石礼包现价": {
+    "en": "$6.99",
+    "cn": "¥45.00"
+  },
+  "小鱼人礼包原价": {
+    "en": "$25",
+    "cn": "¥122.00"
+  },
+  "小鱼人礼包现价": {
+    "en": "$3.99",
+    "cn": "¥25.00"
+  },
+  "武士皮肤礼包原价": {
+    "en": "$17",
+    "cn": "¥80.00"
+  },
+  "武士皮肤礼包现价": {
+    "en": "$0.99",
+    "cn": "¥6.00"
+  },
+  "武士礼包原价": {
+    "en": "$50",
+    "cn": "¥246.00"
+  },
+  "武士礼包现价": {
+    "en": "$24.99",
+    "cn": "¥98.00"
+  },
+  "水晶礼包小原价": {
+    "en": "$20",
+    "cn": "¥86.00"
+  },
+  "水晶礼包小现价": {
+    "en": "$9.99",
+    "cn": "¥30.00"
+  },
+  "水晶礼包大原价": {
+    "en": "$100",
+    "cn": "¥346.00"
+  },
+  "水晶礼包大现价": {
+    "en": "$29.99",
+    "cn": "¥123.00"
+  },
+  "双子礼包原价": {
+    "en": "$17",
+    "cn": "¥122.00"
+  },
+  "双子礼包现价": {
+    "en": "$1.99",
+    "cn": "¥12.00"
+  },
+  "猎手礼包原价": {
+    "en": "$17",
+    "cn": "¥80.00"
+  },
+  "猎手礼包现价": {
+    "en": "$3.99",
+    "cn": "¥25.00"
+  },
+  "金币礼包原价": {
+    "en": "$6.70",
+    "cn": "¥50.00"
+  },
+  "金币礼包现价": {
+    "en": "$2.99",
+    "cn": "¥6.00"
+  },
+  "剑圣礼包原价": {
+    "en": "$14",
+    "cn": "¥68.00"
+  },
+  "剑圣礼包现价": {
+    "en": "$2.99",
+    "cn": "¥18.00"
+  },
+  "船长礼包原价": {
+    "en": "$15",
+    "cn": "¥68.00"
+  },
+  "船长礼包现价": {
+    "en": "$0.99",
+    "cn": "¥6.00"
+  },
+  "超值升星礼包原价": {
+    "en": "$104",
+    "cn": "¥648.00"
+  },
+  "超值升星礼包现价": {
+    "en": "$3.99",
+    "cn": "¥25.00"
+  },
+  "超值皮肤礼包原价": {
+    "en": "$104",
+    "cn": "¥648.00"
+  },
+  "超值礼包现价": {
+    "en": "$3.99",
+    "cn": "¥25.00"
+  },
+  "STK子龙": {
+    "en": "STK Zilong",
+    "cn": "STK子龙"
+  },
+  "忍者礼包原价": {
+    "en": "$42.00",
+    "cn": "¥166.00"
+  },
+  "忍者礼包现价": {
+    "en": "$9.99",
+    "cn": "¥68.00"
+  },
+  "武士描述": {
+    "en": "If lightning fast hits and flashy moves are what you prefer, then Samurai is the obvious choice. Samurai can be used for solo clearing or as an additional damage dealer paired with tanker champions.",
+    "cn": "如果你喜欢闪电般的快速攻击，那么武士是一个不错的选择。优秀的攻击速度以及较大的攻击范围，使得武士无论对于单体攻击还是群体攻击都十分得心应手。武士的攻击以及技能都有迅捷的移动，使得其攻击十分灵活。"
+  },
+  "铁拳描述": {
+    "en": "If some champion excels in close combat that would be Feist.  after a period of adjustment you will grow to like destruction he is capable of delivering.",
+    "cn": "如果一些冠军在紧密的战斗中胜出，那将是Feist。可以说一个只使用他的拳头作为武器的冠军呢？起初，Feist可能看起来有限，但经过一段时间的调整，你将会变得像他能够交付的毁灭一样。"
+  },
+  "流浪描述": {
+    "en": "Sven’s physical abilities are nothing to write home about but his magical powers are fearsome.  decimating enemies while staying out of the harm’s way and his skill pack makes him perfect for just that.",
+    "cn": "流浪的体能实在是乏善可陈，但是他却拥有神奇而可怕的力量——雷电之力。这也决定了他的攻击方式是与敌人拉开距离，远程使用雷电魔法进行攻击，同时避免伤害。不同的雷电技能组合，使他的攻击循环更加完美。"
+  },
+  "子龙描述": {
+    "en": "The master who uses the long gun, this is the zilong! Although it is a melee hero, but the zilong's attack range is not small, using long guns can attack a wide range of enemies.",
+    "cn": "使用长枪的大师，身穿铠甲的武将，这就是子龙！子龙的身体素质很强，尽管身穿铠甲，但是依旧行动敏捷。虽然是近战英雄，但是子龙的攻击范围却不小，使用长枪可以攻击大范围的敌人，想体验淋漓尽致的大范围群攻吗？请使用子龙。"
+  },
+  "剑圣描述": {
+    "en": "This champion can stand take out all bar the strongest opponents and if things turn south BM can fall into trance-like state that will heal him for quite an amount.",
+    "cn": "如果你喜欢行动敏捷，攻击快速的剑客，那么你应该考虑尝试一下剑圣。快速的攻击，多段的伤害，以及迅速的位移，是剑圣犹如疾风剑客般的标志，同时剑圣可以通过冥想来恢复生命。"
+  },
+  "瑞文描述": {
+    "en": "Even though Raven is melee champion she has a tremendous reach with her two handed sword. That and the fact she can damage more than one opponent makes her perfect for combating large groups of enemies while staying relatively safe.",
+    "cn": "一位出色的女性战士，即是是狂暴的斗士，也可以成为钢铁般的神人，她的攻击充满力量，是以近身格斗为主的职业。使用的双手巨剑的她可以攻击更大的范围，她可以伤害一个以上的对手，使她完美地对付大群敌人，同时保持相对安全。"
+  },
+  "忍者描述": {
+    "en": "If you enjoy ninja champion capable of dealing tremendous damage, this champion can take opponents very fast. Ninja player? You should consider playing Gordan.",
+    "cn": "如果你想体验神秘的忍者操作，这是最佳的选择。忍者拥有超快的攻击速度，致命攻击的必杀，在一瞬间便可打出无数攻击，诡异的忍术使他可以进行分身攻击，以及瞬间移动，这是一个超灵活的英雄。"
+  },
+  "寒冰描述": {
+    "en": "Athy is a remote output, skills are remote attacks.  The disadvantage is that she basically no melee attack, if you like the distance from the enemy, remote output, then the Athy is a good choice.",
+    "cn": "寒冰是一位远程输出，不管是普攻还是技能，都是远程攻击。并且她的部分攻击附带冰雪效果，可以减缓敌人接近她的步伐。缺点是她基本没有近战攻击方式，如果你喜欢与敌人拉开距离，远程输出，那么寒冰是个不错的选择。"
+  },
+  "盖伦描述": {
+    "en": "Easy to use the operation, practical means of attack, although as a melee, but life-saving ability is not weak. As an early entry hero, he has always been a good partner for the player.",
+    "cn": "这是一个玩家在初始就获得的英雄，不要因此而小看他。简单易上手的操作，实用的攻击手段，虽然身为近战，但保命能力却不弱。作为初期入门英雄，他一直是玩家的好伙伴。"
+  },
+  "劫描述": {
+    "en": "This young Assassin has gone through many cruel trainings, He's one of those deadly Champions, which you will regret if you underestimate him.",
+    "cn": "没有多少英雄拥有像劫这样优雅的武器，灵动的身姿，他的攻击就像灵魂的舞蹈，危险并且致命。年轻的暗杀者，经过残酷的训练，他是千里挑一的好手，一个不容忽视的对手。劫拥有很强的爆发力，也是单挑强者，但群战能量偏弱。"
+  },
+  "收割者描述": {
+    "en": "The reaper uses a huge sickle to attack, which does not seem to be the power of his body, more like the manipulation of power.  his wide range of attacks, and multi-segment attacks.",
+    "cn": "收割者使用巨大的镰刀进行攻击，这似乎不像是他使用身体的力量来舞动，更像是念力操控。收割者看起来虽然像法师，但他却使用镰刀进行切割攻击，就像他的名字一样，对一切敌人进行收割，他的攻击范围较广，攻击段数很多。"
+  },
+  "皇子描述": {
+    "en": "Prince is well rounded champion most suitable for tasks of soaking up the damage and disabling enemies. His skill composition includes a vast array of strikes and maneuvers .",
+    "cn": "皇子是一名完美的万能型英雄，攻防均衡，既有优秀的生存能力，又有不错的伤害输出。皇子的技能都比较实用，包含了多样的技能组合打法，同时因为与盖伦的友情，皇子在战斗中可以召唤盖伦来帮助战斗。"
+  },
+  "武僧描述": {
+    "en": "Monk is a fighting warrior, he through practice to pursue the perfect situation of the individual.  The monk used the Zen and the Kung Fu to fight.",
+    "cn": "武僧是战斗的僧侣，他通过修行来追求个人的完美境地。他并不是像战士那样训练，而是训练自身，开发身体的潜能。武僧使用禅杖和功夫进行战斗，在攻击上他有着比拟战士一样的爆发力，同时有着更快的速度。"
+  },
+  "女枪描述": {
+    "en": "Shooter is a good sniper, she stood far away from the enemy to attack, before the enemy close or die do not stop the attack.  She shoots in a variety of ways, covering a wider range of attacks.",
+    "cn": "女枪是一名出色的狙击手，她站在很远的地方对敌人进行狙杀，在敌人接近或死亡前不要停止攻击。敏捷的行动和出色的位移技能，使得女枪很容易拉开与敌人的距离。她的射击方式多样，涵盖更广阔的攻击范围。"
+  },
+  "猎手描述": {
+    "en": "Player will find that play style with Hunter is similar to Athys, albeit the lack of screen-wide abilities. No matter, like any other ranged champion she works best with tank melee heroes.",
+    "cn": "同样作为远程英雄，猎手的游戏风格与其他远程英雄类似，但不同的是猎手还拥有近战的能力。与其他远程英雄相比，猎手更追求敏捷与攻速，猎手可以通过技能迅速的移动，并且进行狂风暴雨般的快速攻击。"
+  },
+  "狐狸描述": {
+    "en": "The fox is good at using her tail with spells to change the attack, and her charm of the surgery also makes her enemies easily into a crisis without knowing.",
+    "cn": "灵狐是由狐狸修炼成人形的千年狐妖，拥有强大的法力。作为法师型英雄，灵狐具有中等的攻击距离，和大范围的法术伤害。灵狐擅长使用她的尾巴结合法术进行多变的攻击，同时她的魅惑之术也使她的敌人轻易的陷入危机而不自知。"
+  },
+  "火神描述": {
+    "en": "Vulcan himself is a good fighting master, good at using fist Kung Fu, while using his talent to the flame into the fist, the enemy caused a greater range of fire injury.",
+    "cn": "拥有可以使用神火的能力，这种能力不同于魔法，是一种与生俱来的天赋。火神本身是一名出色的格斗家，擅长使用拳脚功夫，同时又利用他的天赋将火焰融入拳脚之中，对敌人造成更大范围的火伤。"
+  },
+  "猴子描述": {
+    "en": "This is a flexible monkey,  will use sticks to beat the enemy.  The monkey's attack has a flexible rhythm, he acts agile, often jump to the air on the ground to attack the enemy.",
+    "cn": "这是一只灵活的猴子，喜欢翻腾跳跃，会使用棍棒敲打敌人。他的棍棒可以随心所欲的变大缩小，这给他的敌人带来很多麻烦。猴子的攻击拥有灵活的节奏，他行动敏捷，经常会跳到空中对地面的敌人进行攻击。"
+  },
+  "小丑描述": {
+    "en": "Klown is a terrifying opponent. If you are type of player that enjoys playing champions who can dispatch enemies with haste you will definitely enjoy controlling Klown.",
+    "cn": "血量低、防御低。但是高伤害与敏捷足以弥补这些缺陷，如果你喜欢迅速消灭敌人，你一定会喜欢他的。古怪的着装，奇怪的道具，小丑的战斗行为具有鲜明的特色。"
+  },
+  "魔人描述": {
+    "en": "Zero is the embodiment of the devil, claws is his weapon, with tearing all the destructive power. He beat the opponent in the most brutal way.",
+    "cn": "他是恶魔的化身，利爪就是他的武器，拥有撕裂一切的破坏力。他用最残忍的手段击败对手，人们对他闻风丧胆。赶快和他一起，踏上你的征服之路吧。"
+  },
+  "刀妹描述": {
+    "en": "Bladey is a champion of dealing fast and painful strikes.Players who get accustomed to Bladey’s flashy play style will definitely enjoy what this champion has to offer.",
+    "cn": "动作优雅，精致。极其富有画面感，她是一个攻速快且面伤多的英雄。她能够感应操作自己的武器，即使是远处的地方也能不费吹灰之力将其击杀。如果你喜欢华丽的动作，你一定会喜欢她的。"
+  },
+  "船长描述": {
+    "en": "As a qualified pirate Captain, he has an iconic hook and pistol. Far and near the combination of attack techniques can make him a variety of fighting. One of the few have the skill to restore blood .",
+    "cn": "作为一名合格的海盗船长，他拥有标志性的铁钩与手枪。远近结合的攻击手法可以令他对面各种战斗。不耐揍？船长可是为数不多拥有恢复技能的英雄，如果你也和他一样有个性，就不要犹豫了，他会是你的最佳拍档。"
+  },
+  "小鱼人描述": {
+    "en": "He is the angel of the sea and the friend of human beings.  his strength stems from the sea. the enemy will face the roar of the sea, ready to take risks with him.",
+    "cn": "古灵精怪，淘气可爱。他是海洋的使者，也是人类的朋友。身手了得，敏捷异常，你以为他只是一个活泼的小鱼人吗？不，他的力量源于大海。没错，敌人面对的将是大海的咆哮，快做好准备和他一起冒险吧。"
+  },
+  "精灵降临火柴人世界，快来培养精灵一起战斗吧！": {
+    "en": "Spirit come on League of stickman world ,hurry to upgrade spirit together fight!",
+    "cn": "精灵降临火柴人世界，快来培养精灵一起战斗吧！"
+  },
+  "试玩英雄%d次": {
+    "en": "Trail hero %d time",
+    "cn": "试玩英雄%d次"
+  },
+  "消耗": {
+    "en": "Costly",
+    "cn": "消耗"
+  },
+  "副本": {
+    "en": "Dungeon",
+    "cn": "副本"
+  },
+  "普通副本": {
+    "en": "Normal Dungeon",
+    "cn": "普通副本"
+  },
+  "普通": {
+    "en": "Normai",
+    "cn": "普通"
+  },
+  "深渊副本": {
+    "en": "Abyss Dungeon",
+    "cn": "深渊副本"
+  },
+  "打开精灵面板": {
+    "en": "Open [Sprite]",
+    "cn": "打开[精灵]"
+  },
+  "斯巴达描述": {
+    "en": "Sparta always takes down foes in a great number with his mighty blows. His wide attack range makes it impossible for enemies to approach him. Living for the glory in battle.",
+    "cn": "斯巴达是一个凶狠好战的战士，常常以一敌十，他有着优秀的攻击力及较大的攻击范围，使得别人无法靠近他，身附技能多样化完美覆盖了平凡的外观体型，他只为战斗的荣耀而活，只要斯巴达一息尚存，他便渴望将对手击败"
+  },
+  "斯巴达": {
+    "en": "Sparta",
+    "cn": "斯巴达"
+  },
+  "斯巴达魂石": {
+    "en": "Sparta Soulstone",
+    "cn": "斯巴达魂石"
+  },
+  "黑色真言碎片": {
+    "en": "Dark Mantra",
+    "cn": "黑色真言碎片"
+  },
+  "黄昏赞歌碎片": {
+    "en": "Dusk Hymn",
+    "cn": "黄昏赞歌碎片"
+  },
+  "死后的祝福碎片": {
+    "en": "Death Blessing",
+    "cn": "死后的祝福碎片"
+  },
+  "海之烙印碎片": {
+    "en": "Sea Stigma",
+    "cn": "海之烙印碎片"
+  },
+  "贪婪罪徒碎片": {
+    "en": "Greedy Sinner",
+    "cn": "贪婪罪徒碎片"
+  },
+  "黑血碎片": {
+    "en": "Black Blood",
+    "cn": "黑血碎片"
+  },
+  "当前装备未开启": {
+    "en": "This bag isn't unlock",
+    "cn": "当前背包未开启"
+  },
+  "斯巴达礼包原价": {
+    "en": "¥20",
+    "cn": "¥86.00"
+  },
+  "斯巴达礼包现价": {
+    "en": "¥3.99",
+    "cn": "¥25.00"
+  },
+  "猎手升星礼包原价": {
+    "en": "¥104",
+    "cn": "¥648.00"
+  },
+  "猎手升星礼包现价": {
+    "en": "¥3.99",
+    "cn": "¥25.00"
+  },
+  "火柴人联盟1": {
+    "en": "火柴人联盟",
+    "cn": "火柴人联盟"
+  },
+  "钻石周卡价格": {
+    "en": "¥9.99",
+    "cn": "¥68.00"
+  },
+  "道具周卡价格": {
+    "en": "¥6.99",
+    "cn": "¥45.00"
+  },
+  "周卡介绍": {
+    "en": "1. Purchase to gain what is in the chest and later log in everyday to claim rewards for corresponding days. \r\n2. You can repeat purchase after claiming all rewards, purchase unlimited. \r\n3. You can purchase Item Week Card and Diamond Week Card at the same",
+    "cn": "1、当天购买立即获得宝箱内的物品，之后每天登陆可以领取对应天数的奖励。\r\n2、奖励全部领取完成后可以重复购买，不限购买次数。\r\n3、道具周卡和钻石周卡可以同时购买。"
+  },
+  "限时礼包价格": {
+    "en": "¥3.99",
+    "cn": "¥25.00"
+  },
+  "特惠礼包1价格": {
+    "en": "¥1.99",
+    "cn": "¥12.00"
+  },
+  "特惠礼包2价格": {
+    "en": "¥3.99",
+    "cn": "¥25.00"
+  },
+  "特惠礼包3价格": {
+    "en": "¥9.99",
+    "cn": "¥68.00"
+  },
+  "钻石周卡": {
+    "en": "Gem",
+    "cn": "钻石周卡"
+  },
+  "道具周卡": {
+    "en": "Item",
+    "cn": "道具周卡"
+  },
+  "限时礼包": {
+    "en": "Time Pack",
+    "cn": "限时礼包"
+  },
+  "特惠礼包": {
+    "en": "Offer Pack",
+    "cn": "特惠礼包"
+  },
+  "活动内容：活动期间每个礼包累计可购买次数:": {
+    "en": "Total purchase for each Pack during Event:",
+    "cn": "活动期间每个礼包累计可购买次数："
+  },
+  "不可领取，请明日再试": {
+    "en": "Unable to claim, please try again tomorrow",
+    "cn": "不可领取，请明日再试"
+  },
+  "活动已结束，请等待下次活动开启": {
+    "en": "Event ended, please wait for next time",
+    "cn": "活动已结束，请等待下次活动开启"
+  },
+  "周卡": {
+    "en": "Week Card",
+    "cn": "周卡"
+  },
+  "活动时间:": {
+    "en": "Activity Times：",
+    "cn": "活动时间："
+  },
+  "STK寒冰": {
+    "en": "STK Athy",
+    "cn": "STK寒冰"
+  },
+  "STK劫": {
+    "en": "STK Kalpa",
+    "cn": "STK 劫"
+  },
+  "购买后才能领取": {
+    "en": "after purchase can claim",
+    "cn": "购买后才能领取"
+  },
+  "激励下载": {
+    "en": "Free Gem",
+    "cn": "免费钻石"
+  },
+  "下载应用获得奖励": {
+    "en": "Reward for Download",
+    "cn": "下载应用获得奖励"
+  },
+  "幽灵": {
+    "en": "Ghost",
+    "cn": "幽灵"
+  },
+  "死神镰刀": {
+    "en": "Reaper's Scythe",
+    "cn": "死神镰刀"
+  },
+  "死神上衣": {
+    "en": "Reaper's Raiment",
+    "cn": "死神上衣"
+  },
+  "死神裤子": {
+    "en": "Reaper's Pants",
+    "cn": "死神裤子"
+  },
+  "死神项链": {
+    "en": "Reaper's Necklace",
+    "cn": "死神项链"
+  },
+  "死神戒指": {
+    "en": "Reaper's Ring",
+    "cn": "死神戒指"
+  },
+  "死神手镯": {
+    "en": "Reaper's Bracelet",
+    "cn": "死神手镯"
+  },
+  "脉冲少女": {
+    "en": "Pulse Girl",
+    "cn": "脉冲少女"
+  },
+  "脉冲少女描述": {
+    "en": "Pulse Girl is good at for long-range strike. Her flexible posture, the flying Photosphere and the extra-long-distance strike will bring you new and different experiences.",
+    "cn": "脉冲少女作为光精灵的化身，擅长使用元素光球作为远程打击，灵动的身姿，飘逸的光球，超远程的技能打击，将会给你带来一种不一样的操作体验。"
+  },
+  "哥特圣剑": {
+    "en": "Gothic Sword",
+    "cn": "哥特圣剑"
+  },
+  "哥特铠甲": {
+    "en": "Gothic Armor",
+    "cn": "哥特铠甲"
+  },
+  "哥特头盔": {
+    "en": "Gothic Helmet",
+    "cn": "哥特头盔"
+  },
+  "哥特项链": {
+    "en": "Gothic Necklace",
+    "cn": "哥特项链"
+  },
+  "哥特戒指": {
+    "en": "Gothic Ring",
+    "cn": "哥特戒指"
+  },
+  "哥特手镯": {
+    "en": "Gothic Bracelet",
+    "cn": "哥特手镯"
+  },
+  "脉冲少女礼包原价": {
+    "en": "¥50",
+    "cn": "¥246.00"
+  },
+  "脉冲少女礼包现价": {
+    "en": "¥24.99",
+    "cn": "¥98.00"
+  },
+  "脉冲少女魂石": {
+    "en": "Pulse Girl Soulstone",
+    "cn": "脉冲少女魂石"
+  },
+  "圣诞刀妹": {
+    "en": "Christmas Bladey",
+    "cn": "圣诞刀妹"
+  },
+  "活动副本未开启": {
+    "en": "Activity Raid Unavailable",
+    "cn": "活动副本未开启"
+  },
+  "活动副本介绍": {
+    "en": "1. Obtain reward according to boss HP bars cost. The more boss HP bars cost, the more rewards you obtain\r\n2. Raid can be challenged 5 times at most per day. \r\n3. Raid duration is 90s. Game is over when the duration ends. \r\n4. Raid times will be refreshed",
+    "cn": "1、根据boss血量损耗条数来获得奖励，boss血量损耗越多，奖励越丰富\r\n2、副本每天可以进入5次\r\n3、副本限时为90秒，时间结束游戏结束\r\n4、副本次数每天（UTC 0）点刷新"
+  },
+  "提示": {
+    "en": "Tips",
+    "cn": "提示"
+  },
+  "仅限周六周日开启": {
+    "en": "Only available on Saturday, Sunday",
+    "cn": "仅限周六周日开启"
+  },
+  "副本奖励": {
+    "en": "Raid Reward",
+    "cn": "副本奖励"
+  },
+  "第%d阶段": {
+    "en": "Phase %d",
+    "cn": "第%d阶段"
+  },
+  "对BOSS造成%d伤害": {
+    "en": "Dealt %d damage to Boss",
+    "cn": "对BOSS造成%d伤害"
+  },
+  "天使羽衣": {
+    "en": "Angel Plumage",
+    "cn": "天使羽衣"
+  },
+  "天使发箍": {
+    "en": "Angel Headband",
+    "cn": "天使发箍"
+  },
+  "天使权杖": {
+    "en": "Angel Sceptre",
+    "cn": "天使权杖"
+  },
+  "天使圣珠": {
+    "en": "Angel Bead",
+    "cn": "天使圣珠"
+  },
+  "天使配饰": {
+    "en": "Angel Accessory",
+    "cn": "天使配饰"
+  },
+  "天使手环": {
+    "en": "Angel Bracelet",
+    "cn": "天使手环"
+  },
+  "麋鹿": {
+    "en": "Elk",
+    "cn": "麋鹿"
+  },
+  "副本将在明日开启滚屏公告": {
+    "en": "Activity Raid will open tomorrow",
+    "cn": "活动副本将在明日开启"
+  },
+  "活动副本已开启滚屏公告": {
+    "en": "Activity Raid has opened",
+    "cn": "活动副本已开启"
+  },
+  "新活动副本": {
+    "en": "Activity Raid",
+    "cn": "活动副本"
+  },
+  "圣诞刀妹礼包现价": {
+    "en": "¥1.99",
+    "cn": "¥12.00"
+  },
+  "圣诞刀妹礼包原价": {
+    "en": "¥11.99",
+    "cn": "¥78.00"
+  },
+  "新皮肤": {
+    "en": "New Skin",
+    "cn": "新皮肤"
+  },
+  "活动副本不能试玩": {
+    "en": "Can't try a hero you don't have in activity raid",
+    "cn": "活动副本无法试玩！"
+  },
+  "竞技场": {
+    "en": "Arena",
+    "cn": "竞技场"
+  },
+  "自由比赛": {
+    "en": "Free Contest",
+    "cn": "自由比赛"
+  },
+  "晋级比赛": {
+    "en": "Promotion Contest",
+    "cn": "晋级比赛"
+  },
+  "世界比赛": {
+    "en": "World Contest",
+    "cn": "世界比赛"
+  },
+  "周六~周日": {
+    "en": "Saturday ~ Sunday",
+    "cn": "周六~周日"
+  },
+  "周一~周五": {
+    "en": "Monday ~ Friday",
+    "cn": "周一~周五"
+  },
+  "世界比赛未开启": {
+    "en": "World Contest locked",
+    "cn": "世界比赛未开启"
+  },
+  "竞技场未开启": {
+    "en": "Arena locked",
+    "cn": "竞技场未开启"
+  },
+  "匹配中": {
+    "en": "Matching",
+    "cn": "匹配中"
+  },
+  "自由比赛说明": {
+    "en": "You will not add scores in Free Contest, but can get arena coin after every result",
+    "cn": "自由比赛不会增加积分，每局结算会获得竞技币"
+  },
+  "晋级比赛说明": {
+    "en": "The top 5% players of ranking list can get access into the World Contest",
+    "cn": "排行榜前5%的玩家可以获得世界比赛的资格"
+  },
+  "世界比赛说明": {
+    "en": "The top 50 countries of world ranking and top 5 of national ranking will get rewards",
+    "cn": "世界排行前50名，国家排行前5的国家将会获得奖励"
+  },
+  "战斗用时": {
+    "en": "Combat Time",
+    "cn": "战斗用时"
+  },
+  "距离结束": {
+    "en": "Remaining Time",
+    "cn": "距离结束"
+  },
+  "小时": {
+    "en": "Hour",
+    "cn": "小时"
+  },
+  "未获取世界比赛进入资格": {
+    "en": "Haven't got access into the World Contest",
+    "cn": "未获取世界比赛进入资格"
+  },
+  "本国排名": {
+    "en": "National",
+    "cn": "本国排名"
+  },
+  "竞技场排行日期说明": {
+    "en": "%s episode %d in %d",
+    "cn": "%d年第%d期%s"
+  },
+  "恭喜获得": {
+    "en": "Congratulations on getting",
+    "cn": "恭喜获得"
+  },
+  "饺子": {
+    "en": "Dumpling",
+    "cn": "饺子"
+  },
+  "提莫": {
+    "en": "Bane",
+    "cn": "厄运"
+  },
+  "霹雳狗": {
+    "en": "Thunderbolt Dog",
+    "cn": "霹雳狗"
+  },
+  "斗者上衣": {
+    "en": "Fighter's Jerkin",
+    "cn": "斗者上衣"
+  },
+  "斗者裤子": {
+    "en": "Fighter's Pants",
+    "cn": "斗者裤子"
+  },
+  "斗者鞋子": {
+    "en": "Fighter's Shoes",
+    "cn": "斗者鞋子"
+  },
+  "斗者戒指": {
+    "en": "Fighter's Ring",
+    "cn": "斗者戒指"
+  },
+  "斗者手镯": {
+    "en": "Fighter's Bracelet",
+    "cn": "斗者手镯"
+  },
+  "斗者长剑": {
+    "en": "Fighter's Sword",
+    "cn": "斗者长剑"
+  },
+  "斗士上衣": {
+    "en": "Grappler's Jerkin",
+    "cn": "斗士上衣"
+  },
+  "斗士裤子": {
+    "en": "Grappler's Pants",
+    "cn": "斗士裤子"
+  },
+  "斗士鞋子": {
+    "en": "Grappler's Shoes",
+    "cn": "斗士鞋子"
+  },
+  "斗士戒指": {
+    "en": "Grappler's Ring",
+    "cn": "斗士戒指"
+  },
+  "斗士手镯": {
+    "en": "Grappler's Bracelet",
+    "cn": "斗士手镯"
+  },
+  "斗士长剑": {
+    "en": "Grappler's Sword",
+    "cn": "斗士长剑"
+  },
+  "斗皇上衣": {
+    "en": "Gladiator's Jerkin",
+    "cn": "斗皇上衣"
+  },
+  "斗皇裤子": {
+    "en": "Gladiator's Pants",
+    "cn": "斗皇裤子"
+  },
+  "斗皇鞋子": {
+    "en": "Gladiator's Shoes",
+    "cn": "斗皇鞋子"
+  },
+  "斗皇戒指": {
+    "en": "Gladiator's Ring",
+    "cn": "斗皇戒指"
+  },
+  "斗皇手镯": {
+    "en": "Gladiator's Bracelet",
+    "cn": "斗皇手镯"
+  },
+  "斗皇长剑": {
+    "en": "Gladiator's Sword",
+    "cn": "斗皇长剑"
+  },
+  "竞技币不足": {
+    "en": "No enough Arnea coin",
+    "cn": "竞技币不足"
+  },
+  "未上榜": {
+    "en": "Not ranked",
+    "cn": "未上榜"
+  },
+  "竞技币": {
+    "en": "Arena coin",
+    "cn": "竞技币"
+  },
+  "积分": {
+    "en": "Score",
+    "cn": "积分"
+  },
+  "匹配选手": {
+    "en": "Match",
+    "cn": "匹配选手"
+  },
+  "匹配失败": {
+    "en": "Matching failed",
+    "cn": "匹配失败"
+  },
+  "提莫描述": {
+    "en": "Cute bane likes Carrots. Under it's loveliness appearance, Hides a killing spree heart of bravery and confidence. He hides in the darkness to murder his enemies with its Blowgun and Carrots.",
+    "cn": "喜欢吃萝卜的厄运，萌萌的外表下隐藏着狙杀一切的信心，隐藏在暗处通过吹箭和萝卜击杀一切敌人!"
+  },
+  "水晶礼包中现价": {
+    "en": "¥19.99",
+    "cn": "¥60.00"
+  },
+  "水晶礼包中原价": {
+    "en": "¥72",
+    "cn": "¥492.00"
+  },
+  "提莫魂石": {
+    "en": "Bane Soulstone",
+    "cn": "厄运魂石"
+  },
+  "蔷薇": {
+    "en": "Rose",
+    "cn": "蔷薇"
+  },
+  "蔷薇魂石": {
+    "en": "Rose Soulstone",
+    "cn": "蔷薇魂石"
+  },
+  "蔷薇描述": {
+    "en": "Rose is a sword master from another dimension. She ran into the world of stickman by time and space confusion. She has killed millions of enemies when the devildom invaded.",
+    "cn": "来自异次元的剑术宗师，因时空错乱闯入了火柴人世界，擅长以剑气来攻击敌人，在抵抗魔界入侵时杀敌无数，人称死亡蔷薇"
+  },
+  "竞技场介绍": {
+    "en": "1. Promotions are on every Monday to Friday; National Competitions are on Saturday and Sunday\r\n2. The top 5% of players on the current national ranking list of Promotions are qualified to take part in World Competitions on Saturday and Sunday.\r\n3. Players",
+    "cn": "1、每周一至周五是晋级赛比赛时间，周六周日是国家赛比赛时间\r\n2、晋级赛当前国家排行榜前5%的玩家可以获得世界比赛的资格，在周六日可以参加世界比赛。\r\n3、未获得晋级赛资格的玩家，周六周日可以参加自由赛，自由赛不会产生竞技积分，只会产出竞技币。\r\n4、世界比赛分为个人赛和国家赛，玩家通过个人赛获得的积分会在国家排行里自动相加。\r\n5、国家排行内前5的国家会获得国家奖励，奖励是整个国家所有人都能领取\r\n6、世界比赛个人排行只有前50名可以获得奖励。\r\n7、竞技场排行奖励需要在对应的排行榜内领取。"
+  },
+  "蔷薇礼包原价": {
+    "en": "¥42.00",
+    "cn": "¥166.00"
+  },
+  "蔷薇礼包现价": {
+    "en": "¥9.99",
+    "cn": "¥68.00"
+  },
+  "套装属性": {
+    "en": "Suit Attribute",
+    "cn": "套装属性"
+  },
+  "增幅": {
+    "en": "Infusing",
+    "cn": "增幅"
+  },
+  "符文": {
+    "en": "Rune",
+    "cn": "符文"
+  },
+  "所需材料": {
+    "en": "Materials needed",
+    "cn": "所需材料"
+  },
+  "全部符文": {
+    "en": "All runes",
+    "cn": "全部符文"
+  },
+  "特殊": {
+    "en": "Special",
+    "cn": "特殊"
+  },
+  "增幅需要材料": {
+    "en": "Materials needed for amplification",
+    "cn": "增幅需要材料"
+  },
+  "符文强化介绍": {
+    "en": "1. The upper limit for rune enhancement is Lv.50\r\n2. The item of Enforcement Stone and gold are needed to enhance runes.\r\n3. There is a chance that the rune enhancement may fail, which will reduce the level of rune enhancement",
+    "cn": "1、符文强化等级上限为50级\r\n2、符文强化需要强化石道具和金币进行强化\r\n3、符文强化有一定几率会失败，失败会降低符文强化等级"
+  },
+  "符文增幅介绍": {
+    "en": "1. The Amplification Book can be used to add attributes to runes.\r\n2. The added attributes can be any of ATK, HP,DEF and Crit at random \r\n3. The added attributes can be amplified and in turn improved.\r\n4. The Amplification Stone and coin need to be used t",
+    "cn": "1、符文可以用增幅书为符文附加属性。\r\n2、附加属性为攻击、血量、防御、暴击随机附加一个\r\n3、附加属性可以增幅，增幅会提升附加属性。\r\n4、附加属性增幅需要使用增幅石和铜币。\r\n5、附加属性增幅有一定几率失败，失败会降低属性值。\r\n6、附加属性可以增幅到50级"
+  },
+  "分解": {
+    "en": "Decompose",
+    "cn": "分解"
+  },
+  "光辉套装": {
+    "en": "Glory Suit",
+    "cn": "光辉套装"
+  },
+  "光辉之荣耀": {
+    "en": "Glory Honor",
+    "cn": "光辉之荣耀"
+  },
+  "光辉之恩赐": {
+    "en": "Glory Gift",
+    "cn": "光辉之恩赐"
+  },
+  "光辉之神佑": {
+    "en": "Glory Blessing",
+    "cn": "光辉之神佑"
+  },
+  "光辉之赞歌": {
+    "en": "Glory Paean",
+    "cn": "光辉之赞歌"
+  },
+  "光辉之重生": {
+    "en": "Glory Resurrection",
+    "cn": "光辉之重生"
+  },
+  "暴力套装": {
+    "en": "Rampage Suit",
+    "cn": "暴力套装"
+  },
+  "暴走之杀戮": {
+    "en": "Rampage Kill",
+    "cn": "暴走之杀戮"
+  },
+  "暴走之审判": {
+    "en": "Rampage Trial",
+    "cn": "暴走之审判"
+  },
+  "暴走之梦魇": {
+    "en": "Rampage Nightmare",
+    "cn": "暴走之梦魇"
+  },
+  "暴走之主宰": {
+    "en": "Rampage Dominance",
+    "cn": "暴走之主宰"
+  },
+  "暴走之恐惧": {
+    "en": "Rampage Fear",
+    "cn": "暴走之恐惧"
+  },
+  "磐石套装": {
+    "en": "Rock Suit",
+    "cn": "磐石套装"
+  },
+  "磐石之守护": {
+    "en": "Rock Protection",
+    "cn": "磐石之守护"
+  },
+  "磐石之金刚": {
+    "en": "Rock King Kong",
+    "cn": "磐石之金刚"
+  },
+  "磐石之圣恺": {
+    "en": "Rock Gauntlet",
+    "cn": "磐石之圣恺"
+  },
+  "磐石之永生": {
+    "en": "Rock Eternity",
+    "cn": "磐石之永生"
+  },
+  "磐石之不朽": {
+    "en": "Rock Immortal",
+    "cn": "磐石之不朽"
+  },
+  "宝箱介绍": {
+    "en": "Standard Treasure Probability↓White gear  49.25%↓Green gear  40%↓Blue gear  10%↓Purple gear  0.5%↓Orange gear  0.25%↓Deluxe Treasure Probability↓White gear  37.5%↓Green gear  30%↓Blue gear  20%↓Purple gear  10%↓Orange gear  2.5%",
+    "cn": "普通宝箱概率↓白色装备49.25%↓绿色装备40%↓蓝色装备10%↓紫色装备0.5%↓橙色装备0.25%↓高级宝箱概率↓白色装备37.5%↓绿色装备30%↓蓝色装备20%↓紫色装备10%↓橙色装备2.5%"
+  },
+  "符文详情": {
+    "en": "Rune Detail",
+    "cn": "符文详情"
+  },
+  "强化成功": {
+    "en": "Enhance Success",
+    "cn": "强化成功"
+  },
+  "强化失败": {
+    "en": "Enhance Failed",
+    "cn": "强化失败"
+  },
+  "增幅成功": {
+    "en": "Infuse Success",
+    "cn": "增幅成功"
+  },
+  "增幅失败": {
+    "en": "Infuse Failed",
+    "cn": "增幅失败"
+  },
+  "增幅石": {
+    "en": "Amplication Gem",
+    "cn": "增幅石"
+  },
+  "强化石": {
+    "en": "Boost Stone",
+    "cn": "强化石"
+  },
+  "增幅书": {
+    "en": "Amplication Book",
+    "cn": "增幅书"
+  },
+  "用于符文强化，产出途径：深渊副本第二章": {
+    "en": "Use to boost runes. Source: Abyss Raid Chapter 2",
+    "cn": "用于符文强化，产出途径：深渊副本第二章"
+  },
+  "用于符文附加属性，附加属性是随机附加一个，产出途径：深渊副本第二章": {
+    "en": "Use to add an extra attribute to runes. Source: Abyss Raid Chapter 2",
+    "cn": "用于符文附加属性，附加属性是随机附加一个，产出途径：深渊副本第二章"
+  },
+  "用于符文附加属性强化，产出途径：深渊副本第二章": {
+    "en": "Use to enhance the extra attribute of runes. Source: Abyss Raid Chapter 2",
+    "cn": "用于符文附加属性强化，产出途径：深渊副本第二章"
+  },
+  "强化已满级": {
+    "en": "Enhance Max LV",
+    "cn": "强化已满级"
+  },
+  "增幅已满级": {
+    "en": "Infuse Max LV",
+    "cn": "增幅已满级"
+  },
+  "符文背包": {
+    "en": "Rune Pack",
+    "cn": "符文背包"
+  },
+  "绿色": {
+    "en": "Magical",
+    "cn": "绿色"
+  },
+  "蓝色": {
+    "en": "Rare",
+    "cn": "蓝色"
+  },
+  "紫色": {
+    "en": "Epic",
+    "cn": "紫色"
+  },
+  "橙色": {
+    "en": "Legendary",
+    "cn": "橙色"
+  },
+  "红色": {
+    "en": "Celestial",
+    "cn": "红色"
+  },
+  "缺少": {
+    "en": "Lack",
+    "cn": "缺少"
+  },
+  "掉落符文": {
+    "en": "Drop Runes",
+    "cn": "符文掉落"
+  },
+  "立即获得": {
+    "en": "Acquire Now",
+    "cn": "立即获得"
+  },
+  "没有相应品级的符文要分解": {
+    "en": "No rune of the corresponding rank to decompose.",
+    "cn": "没有相应品级的符文要分解"
+  },
+  "选中分解的符文中有高级符文，是否确定分解": {
+    "en": "There are advanced runes in the ones selected to compose, sure to proceed?",
+    "cn": "选中分解的符文中有高级符文，是否确定分解"
+  },
+  "请选中想要分解的符文品级": {
+    "en": "Please select the rank of rune you want to decompose.",
+    "cn": "请选中想要分解的符文品级"
+  },
+  "地狱火": {
+    "en": "Hellfire",
+    "cn": "地狱火"
+  },
+  "3周年圣剑": {
+    "en": "3rd Anniv Rapier",
+    "cn": "3周年圣剑"
+  },
+  "3周年铠甲": {
+    "en": "3rd Anniv Cuirass",
+    "cn": "3周年铠甲"
+  },
+  "3周年头盔": {
+    "en": "3rd Anniv Helmet",
+    "cn": "3周年头盔"
+  },
+  "3周年项链": {
+    "en": "3rd Anniv Necklace",
+    "cn": "3周年项链"
+  },
+  "3周年戒指": {
+    "en": "3rd Anniv Ring",
+    "cn": "3周年戒指"
+  },
+  "3周年手镯": {
+    "en": "3rd Anniv Bracelet",
+    "cn": "3周年手镯"
+  },
+  "3周年": {
+    "en": "3rd Anniversary",
+    "cn": "3周年"
+  },
+  "缺少增幅石": {
+    "en": "Not enough Ampligems",
+    "cn": "缺少增幅石"
+  },
+  "缺少强化石": {
+    "en": "Not enough Boostones",
+    "cn": "缺少强化石"
+  },
+  "缺少增幅书": {
+    "en": "Not enough Amplibooks",
+    "cn": "缺少增幅书"
+  },
+  "双倍领取": {
+    "en": "Claim X2",
+    "cn": "双倍领取"
+  },
+  "本次强化失败会导致符文降级": {
+    "en": "Enhancement fails, Rune will be degraded",
+    "cn": "本次强化失败会导致符文降级"
+  },
+  "本次增幅失败会导致符文降级": {
+    "en": "Infusion fails, Rune will be degraded",
+    "cn": "本次增幅失败会导致符文降级"
+  },
+  "使用强化保护卷强化不降级": {
+    "en": "Using Enhancing Ticket to enhance will not degrade Rune",
+    "cn": "使用强化保护卷强化不降级"
+  },
+  "使用增幅保护卷增幅不降级": {
+    "en": "Using Infusion Ticket to infuse will not degrade Rune",
+    "cn": "使用增幅保护卷增幅不降级"
+  },
+  "使用强化保护卷": {
+    "en": "Use Enhancing Ticket",
+    "cn": "使用强化保护卷"
+  },
+  "使用增幅保护卷": {
+    "en": "Use Infusion Ticket",
+    "cn": "使用增幅保护卷"
+  },
+  "强化失败，但使用强化保护卷没有降级": {
+    "en": "Enhancement failed, but Rune wasn't degraded due to the use of Enhancing Ticket",
+    "cn": "强化失败，但使用强化保护卷没有降级"
+  },
+  "增幅失败，但使用增幅保护卷没有降级": {
+    "en": "Infusion failed, but Rune wasn't degraded due to the use of Infusion Ticket",
+    "cn": "增幅失败，但使用增幅保护卷没有降级"
+  },
+  "强化保护卷数量不足": {
+    "en": "Insufficient Enhancing Tickets",
+    "cn": "强化保护卷数量不足"
+  },
+  "增幅保护卷数量不足": {
+    "en": "Insufficient Infusion Tickets",
+    "cn": "增幅保护卷数量不足"
+  },
+  "普通增幅": {
+    "en": "Infusing",
+    "cn": "普通增幅"
+  },
+  "保护卷增幅": {
+    "en": "Infusing",
+    "cn": "保护卷增幅"
+  },
+  "普通强化": {
+    "en": "Enhance",
+    "cn": "普通强化"
+  },
+  "保护卷强化": {
+    "en": "Enhance",
+    "cn": "保护卷强化"
+  },
+  "保护符文强化失败不掉级": {
+    "en": "Protect the rune to avoid degrade when enhance failed",
+    "cn": "保护符文强化失败不掉级"
+  },
+  "保护符文增幅失败不掉级": {
+    "en": "Protect the rune to avoid degrade when infuse failed",
+    "cn": "保护符文增幅失败不掉级"
+  },
+  "强化保护券": {
+    "en": "Enhancing Ticket",
+    "cn": "强化保护券"
+  },
+  "增幅保护券": {
+    "en": "Infusing Ticket",
+    "cn": "增幅保护券"
+  },
+  "是否保存数据并退出": {
+    "en": "Do you want to save data and exit",
+    "cn": "是否保存数据并退出"
+  },
+  "保存退出": {
+    "en": "Save",
+    "cn": "保存退出"
+  },
+  "立即退出": {
+    "en": "Exit now",
+    "cn": "立即退出"
+  },
+  "传送门": {
+    "en": "Portal",
+    "cn": "传送门"
+  },
+  "废品": {
+    "en": "Waste",
+    "cn": "废品"
+  },
+  "古董": {
+    "en": "Antique",
+    "cn": "古董"
+  },
+  "雷达": {
+    "en": "Radar",
+    "cn": "雷达"
+  },
+  "雷管": {
+    "en": "Detonator",
+    "cn": "雷管"
+  },
+  "炸弹": {
+    "en": "Bomb",
+    "cn": "炸弹"
+  },
+  "矿镐": {
+    "en": "Ore pickaxe",
+    "cn": "矿镐"
+  },
+  "挖矿副本专属道具，重置当天挖矿次数": {
+    "en": "Special item for mining dungeons. Can reset the number of mining times on the day",
+    "cn": "挖矿副本专属道具，重置当天挖矿次数"
+  },
+  "挖矿副本专属道具，可随机传送到一个位置": {
+    "en": "Special item for mining dungeons. Can send you  to a random location",
+    "cn": "挖矿副本专属道具，可随机传送到一个位置"
+  },
+  "挖矿副本专属道具，出售可获得少量金币": {
+    "en": "Special item for mining dungeons. You can get some Gold by selling it",
+    "cn": "挖矿副本专属道具，出售可获得少量金币"
+  },
+  "挖矿副本专属道具，出售可获得大量金币": {
+    "en": "Special item for mining dungeons. You can get a large amount of Gold by selling it",
+    "cn": "挖矿副本专属道具，出售可获得大量金币"
+  },
+  "挖矿副本专属道具，可探测当前位置9*9是否有道具": {
+    "en": "Special item for mining dungeons. Can detect whether or not there are items on the 9*9 area around the current location",
+    "cn": "挖矿副本专属道具，可探测当前位置9*9是否有道具"
+  },
+  "挖矿副本专属道具，十字形炸开土地，可炸开石头": {
+    "en": "Special item for mining dungeons. Can blow up the land in the shape of cross and can blow up rocks",
+    "cn": "挖矿副本专属道具，十字形炸开土地，可炸开石头"
+  },
+  "挖矿副本专属道具，对当前位置9*9炸开土地，可炸开石头": {
+    "en": "Special item for mining dungeons. Can blow up the 9*9 area around the current location and can blow up rocks",
+    "cn": "挖矿副本专属道具，对当前位置9*9炸开土地，可炸开石头"
+  },
+  "挖矿副本专属道具，增加一次挖矿次数": {
+    "en": "Special item for mining dungeons. Can increase the number of mining times by one",
+    "cn": "挖矿副本专属道具，增加一次挖矿次数"
+  },
+  "天师": {
+    "en": "Taoist",
+    "cn": "天师"
+  },
+  "天师描述": {
+    "en": "The mysterious Oriental hermit Taoist, who is good at using Qi to control the sword and different dharma symbols and has varied tactics and great power.",
+    "cn": "神秘东方隐居的道士，擅长使用以气驭剑和各种法阵符箓，战斗多变，实力强大。"
+  },
+  "无法到达该位置": {
+    "en": "Cannot reach this location",
+    "cn": "无法到达该位置"
+  },
+  "矿镐不足": {
+    "en": "Insufficient Ore pickaxes",
+    "cn": "矿镐不足"
+  },
+  "没有挖到宝物": {
+    "en": "No treasure was dug out",
+    "cn": "没有挖到宝物"
+  },
+  "已在该位置": {
+    "en": "Already in the position",
+    "cn": "已在该位置"
+  },
+  "挖矿": {
+    "en": "Mine",
+    "cn": "挖矿"
+  },
+  "炸弹不足": {
+    "en": "Insufficient Bombs",
+    "cn": "炸弹不足"
+  },
+  "雷管不足": {
+    "en": "Insufficient Detonators",
+    "cn": "雷管不足"
+  },
+  "传送门不足": {
+    "en": "Insufficient Portals",
+    "cn": "传送门不足"
+  },
+  "挖矿副本": {
+    "en": "Mining Dungeon",
+    "cn": "挖矿副本"
+  },
+  "挖矿介绍": {
+    "en": "1. You can mine 30 times a day, and after that you won't be able to mine.\r\n2. Walking in the excavated area does not consume mining times\r\n3. Mining times reset at 0:00 (UTC-0:00) every day\r\n4. Mining maps reset at 0:00 (UTC-0:00) on Monday\r\n5. The locati",
+    "cn": "1、每天可以挖矿次数30次，次数结束后将无法进行挖矿。\r\n2、已挖开的区域行走不消耗次数\r\n3、挖矿次数每天0点（UTC-0）重置\r\n4、挖矿地图每周一0点（UTC-0）重置\r\n5、每天进入地图位置为上次退出时的位置"
+  },
+  "挖矿介绍11": {
+    "en": "Mining Introduction",
+    "cn": "挖矿介绍"
+  },
+  "天师礼包原价": {
+    "en": "¥42.00",
+    "cn": "¥166.00"
+  },
+  "天师礼包现价": {
+    "en": "¥9.99",
+    "cn": "¥68.00"
+  },
+  "天师魂石": {
+    "en": "Taoist Soulstone",
+    "cn": "天师魂石"
+  },
+  "无法使用，请稍后再试": {
+    "en": "Can't use. Plz try later",
+    "cn": "无法使用，请稍后再试"
+  },
+  "天师礼包": {
+    "en": "Taoist Pack",
+    "cn": "天师礼包"
+  },
+  "请等待位移结束": {
+    "en": "please wait for moving finish",
+    "cn": "请等待位移结束"
+  },
+  "重置卷轴不足": {
+    "en": "Insufficient Reset Scroll",
+    "cn": "重置卷轴不足"
+  },
+  "重置卷轴": {
+    "en": "Reset Scroll",
+    "cn": "重置卷轴"
+  },
+  "广告缓存中请稍后": {
+    "en": "Ads loading, one second please",
+    "cn": "广告缓冲中，请稍等......"
+  },
+  "狂舞暴击": {
+    "en": "PhantomCrit",
+    "cn": "狂舞暴击"
+  },
+  "狂舞打击": {
+    "en": "PhantomStrike",
+    "cn": "狂舞打击"
+  },
+  "狂舞抵御": {
+    "en": "PhantomDefense",
+    "cn": "狂舞抵御"
+  },
+  "狂舞琉璃": {
+    "en": "PhantomJade",
+    "cn": "狂舞琉璃"
+  },
+  "狂舞吸取": {
+    "en": "PhantomDrain",
+    "cn": "狂舞吸取"
+  },
+  "死亡狂想曲": {
+    "en": "BloodyRounds",
+    "cn": "死亡狂想曲"
+  },
+  "死亡爆破": {
+    "en": "BloodyBlast",
+    "cn": "死亡爆破"
+  },
+  "死亡空间": {
+    "en": "BloodySpace",
+    "cn": "死亡空间"
+  },
+  "死亡抗拒": {
+    "en": "BloodyResist",
+    "cn": "死亡抗拒"
+  },
+  "死亡剥离": {
+    "en": "BloodyPeel",
+    "cn": "死亡剥离"
+  },
+  "南瓜": {
+    "en": "Pumpkin",
+    "cn": "南瓜"
+  },
+  "获取不到权限无法继续运行游戏是否继续获取权限": {
+    "en": "Storage permissions are required to play this↓ game, we use this permission to access game↓ data stored on this device.",
+    "cn": "本游戏需要存储权限，我们使用此权限来访问存↓储在此设备上的游戏数据，是否继续获取权限？"
+  },
+  "狂舞套装": {
+    "en": "Phantom Suit",
+    "cn": "狂舞套装"
+  },
+  "死亡黎明": {
+    "en": "BloodyDawn",
+    "cn": "死亡黎明"
+  },
+  "CDK": {
+    "en": "CDKey",
+    "cn": "CDKey"
+  },
+  "暂无装备": {
+    "en": "No equipment",
+    "cn": "暂无装备"
+  },
+  "暂无符文": {
+    "en": "No runes",
+    "cn": "暂无符文"
+  },
+  "圣诞老人魂石": {
+    "en": "Santa Claus Soulstone",
+    "cn": "圣诞老人魂石"
+  },
+  "圣诞老人": {
+    "en": "Santa Claus",
+    "cn": "圣诞老人"
+  },
+  "圣诞老人描述": {
+    "en": "The Santa Claus which went pass the Stickman island,  when he has fallen down to the island his reindeer and sleigh was stolen by the devils. In order to claim back the presents, he joined in the fight against the evils.",
+    "cn": "路过火柴人大陆的圣诞老人，因遭遇时空风暴跌落在火柴人大陆，下落途中被魔界之人抢走了麋鹿和圣诞车，为了救回心爱之物，加入了与魔界的战斗之中。"
+  },
+  "广告未播放完,无法获得奖励": {
+    "en": "Please finish watching the advertisement, in order to receive the reward.",
+    "cn": "广告未播放完,无法获得奖励"
+  },
+  "媚灵狐": {
+    "en": "Charming",
+    "cn": "媚灵狐"
+  },
+  "魔界裂缝": {
+    "en": "Celestial crack",
+    "cn": "魔界裂缝"
+  },
+  "魔界裂缝介绍": {
+    "en": "1. Each stage can only be completed once a day.\r\n2. If completed the previous stage, you may unlock the next stage\r\n3. After completing all stages, there'll be a reward to receive.\r\n4. The underworld dungeon will reset everyday at 0 AM (UTC-0)",
+    "cn": "1、每个关卡每天只可以通关一次。\r\n2、上一个关卡通关后，可开启下一个关卡。\r\n3、通关全部关卡后，可以获得通关奖励\r\n4、魔界副本每天0点（UTC-0）重置"
+  },
+  "扎克": {
+    "en": "Zack",
+    "cn": "扎克"
+  },
+  "扎克魂石": {
+    "en": "Zack Soulstone",
+    "cn": "扎克魂石"
+  },
+  "扎克描述": {
+    "en": "Once upon a time there was a battle master, due to the infection of the underworld's air his body began to change differently that his limbs could grow big.",
+    "cn": "曾经的战斗宗师，因感染魔界气息导致身体变异，可任意放大"
+  },
+  "每日重置关卡进度": {
+    "en": "Everyday auto resets the stages progress.",
+    "cn": "每日重置关卡进度"
+  },
+  "暂未开启": {
+    "en": "Coming Soon",
+    "cn": "暂未开启"
+  },
+  "第一层": {
+    "en": "Level 1",
+    "cn": "第一层"
+  },
+  "第二层": {
+    "en": "Level 2",
+    "cn": "第二层"
+  },
+  "第三层": {
+    "en": "Level 3",
+    "cn": "第三层"
+  },
+  "第四层": {
+    "en": "Level 4",
+    "cn": "第四层"
+  },
+  "第五层": {
+    "en": "Level 5",
+    "cn": "第五层"
+  },
+  "关卡未解锁请继续努力": {
+    "en": "Unlock after passing previous stage",
+    "cn": "关卡未解锁请继续努力"
+  },
+  "已通过的关卡无法重复攻打": {
+    "en": "Can only pass once each day",
+    "cn": "已通过的关卡无法重复攻打"
+  },
+  "bug提示": {
+    "en": "You met bug. Please contact with customer service for reward. Search for League of Stickman on facebook.",
+    "cn": "您遇到bug，请联系客服领取奖励。facebook搜索League of Stickman"
+  },
+  "安装包出现异常，请去官网重新下载安装": {
+    "en": "Apk error. Please download again from google play.",
+    "cn": "安装包异常，请前往谷歌商店重新下载"
+  },
+  "流水长矛": {
+    "en": "Stream Spear",
+    "cn": "流水长矛"
+  },
+  "流水护甲": {
+    "en": "Stream Armor",
+    "cn": "流水护甲"
+  },
+  "流水头盔": {
+    "en": "Stream Helmet",
+    "cn": "流水头盔"
+  },
+  "流水战靴": {
+    "en": "Stream Boots",
+    "cn": "流水战靴"
+  },
+  "流水戒指": {
+    "en": "Stream Ring",
+    "cn": "流水戒指"
+  },
+  "流水项链": {
+    "en": "Stream Necklace",
+    "cn": "流水项链"
+  },
+  "星辰幻刃": {
+    "en": "Star Shadow Blade",
+    "cn": "星辰幻刃"
+  },
+  "星辰头盔": {
+    "en": "Star Helmet",
+    "cn": "星辰头盔"
+  },
+  "星辰战衣": {
+    "en": "Star Armor",
+    "cn": "星辰战衣"
+  },
+  "星辰穿梭": {
+    "en": "Star Boots",
+    "cn": "星辰穿梭"
+  },
+  "星辰项链": {
+    "en": "Star Necklace",
+    "cn": "星辰项链"
+  },
+  "星辰戒指": {
+    "en": "Star Ring",
+    "cn": "星辰戒指"
+  },
+  "龙魂圣枪": {
+    "en": "Dragon Holy Pike",
+    "cn": "龙魂圣枪"
+  },
+  "龙魂面具": {
+    "en": "Dragon Helmet",
+    "cn": "龙魂面具"
+  },
+  "龙魂战铠": {
+    "en": "Dragon Armor",
+    "cn": "龙魂战铠"
+  },
+  "龙魂护胫": {
+    "en": "Dragon Boots",
+    "cn": "龙魂护胫"
+  },
+  "龙魂项链": {
+    "en": "Dragon Necklace",
+    "cn": "龙魂项链"
+  },
+  "龙魂戒指": {
+    "en": "Dragon Ring",
+    "cn": "龙魂戒指"
+  },
+  "流水套装碎片": {
+    "en": "Stream Piece",
+    "cn": "流水套装碎片"
+  },
+  "星辰套装碎片": {
+    "en": "Star Piece",
+    "cn": "星辰套装碎片"
+  },
+  "龙魂套装碎片": {
+    "en": "Dragon Piece",
+    "cn": "龙魂套装碎片"
+  },
+  "用于兑换流水套装。产出途径：魔界裂缝": {
+    "en": "Used  for exchange Stream set. Can be obainted from Celestial Crack",
+    "cn": "用于兑换流水套装。产出途径：魔界裂缝"
+  },
+  "用于兑换星辰套装。产出途径：魔界裂缝": {
+    "en": "Used  for exchange Star set. Can be obainted from Celestial Crack",
+    "cn": "用于兑换星辰套装。产出途径：魔界裂缝"
+  },
+  "用于兑换龙魂套装。产出途径：魔界裂缝": {
+    "en": "Used  for exchange Dragon set. Can be obainted from Celestial Crack",
+    "cn": "用于兑换龙魂套装。产出途径：魔界裂缝"
+  },
+  "合成标题": {
+    "en": "Arsenal",
+    "cn": "兵器库"
+  },
+  "合成介绍": {
+    "en": "1. You can use the materials from Celestial Crack to make certain set here.\n2. Different materials are used for different sets. Each material can make all parts of one set.\n3. Wear any 3/6 equip of one set (e.g. six weapons) can activate set attributes.",
+    "cn": "1、在兵器库中，可以将魔界裂缝掉落的材料合成特定套装的装备。\n2、不同材料对应的套装不同，每种材料都可用于兑换该套装的所有部位。\n3、集齐同一套装的任意3/6件装备（可重复）即可激活套装属性。"
+  },
+  "3星合成": {
+    "en": "3-Star",
+    "cn": "3星"
+  },
+  "4星合成": {
+    "en": "4-Star",
+    "cn": "4星"
+  },
+  "5星合成": {
+    "en": "5-Star",
+    "cn": "5星"
+  },
+  "设计图": {
+    "en": "Blueprint",
+    "cn": "设计图"
+  },
+  "合成": {
+    "en": "Make",
+    "cn": "合成"
+  },
+  "合成按钮": {
+    "en": "Arsenal",
+    "cn": "兵器库"
+  },
+  "挑战模式": {
+    "en": "Mode Select",
+    "cn": "挑战模式"
+  },
+  "普通模式": {
+    "en": "Normal",
+    "cn": "普通模式"
+  },
+  "精英模式": {
+    "en": "Elite",
+    "cn": "精英模式"
+  },
+  "噩梦模式": {
+    "en": "Nightmare",
+    "cn": "噩梦模式"
+  },
+  "圣光扇": {
+    "en": "Golden fan",
+    "cn": "圣光扇"
+  },
+  "圣光头盔": {
+    "en": "Golden helmet",
+    "cn": "圣光头盔"
+  },
+  "圣光铠甲": {
+    "en": "Gold armor",
+    "cn": "圣光铠甲"
+  },
+  "圣光吊坠": {
+    "en": "Gold pendant",
+    "cn": "圣光吊坠"
+  },
+  "圣光戒指": {
+    "en": "Gold ring",
+    "cn": "圣光戒指"
+  },
+  "圣光战靴": {
+    "en": "Golden Boots",
+    "cn": "圣光战靴"
+  },
+  "静谧套装": {
+    "en": "Silent suit",
+    "cn": "静谧套装"
+  },
+  "灵心套装": {
+    "en": "Spirit suit",
+    "cn": "灵心套装"
+  },
+  "大地套装": {
+    "en": "Earth suit",
+    "cn": "大地套装"
+  },
+  "霸王套装": {
+    "en": "Overlord suit",
+    "cn": "霸王套装"
+  },
+  "凰焰套装": {
+    "en": "Phoenix Flame Suit",
+    "cn": "凰焰套装"
+  },
+  "圣光套装": {
+    "en": "Gold suit",
+    "cn": "圣光套装"
+  },
+  "静谧之刃": {
+    "en": "Tranquil Blade",
+    "cn": "静谧之刃"
+  },
+  "静谧上衣": {
+    "en": "Tranquil Top",
+    "cn": "静谧上衣"
+  },
+  "静谧帽子": {
+    "en": "Tranquil Hat",
+    "cn": "静谧帽子"
+  },
+  "静谧之鞋": {
+    "en": "Tranquil Shoes",
+    "cn": "静谧之鞋"
+  },
+  "静谧戒指": {
+    "en": "Tranquil Ring",
+    "cn": "静谧戒指"
+  },
+  "静谧项链": {
+    "en": "Tranquil pendant",
+    "cn": "静谧项链"
+  },
+  "灵心之爪": {
+    "en": "Spirit Claw",
+    "cn": "灵心之爪"
+  },
+  "灵心上衣": {
+    "en": "Spirit armor",
+    "cn": "灵心上衣"
+  },
+  "灵心帽子": {
+    "en": "Spirit Hat",
+    "cn": "灵心帽子"
+  },
+  "灵心之鞋": {
+    "en": "Spirit Shoes",
+    "cn": "灵心之鞋"
+  },
+  "灵心戒指": {
+    "en": "Spirit Ring",
+    "cn": "灵心戒指"
+  },
+  "灵心项链": {
+    "en": "Spirit pendant",
+    "cn": "灵心项链"
+  },
+  "大地战戟": {
+    "en": "Earth Halberd",
+    "cn": "大地战戟"
+  },
+  "大地上衣": {
+    "en": "Earth armor",
+    "cn": "大地上衣"
+  },
+  "大地帽子": {
+    "en": "Earth hat",
+    "cn": "大地帽子"
+  },
+  "大地之鞋": {
+    "en": "Earth Shoes",
+    "cn": "大地之鞋"
+  },
+  "大地戒指": {
+    "en": "Earth Ring",
+    "cn": "大地戒指"
+  },
+  "大地项链": {
+    "en": "Earth Necklace",
+    "cn": "大地项链"
+  },
+  "霸王弯刀": {
+    "en": "Overlord knife",
+    "cn": "霸王弯刀"
+  },
+  "霸王上衣": {
+    "en": "Overlord armor",
+    "cn": "霸王上衣"
+  },
+  "霸王帽子": {
+    "en": "Overlord hat",
+    "cn": "霸王帽子"
+  },
+  "霸王之鞋": {
+    "en": "Overlord Shoes",
+    "cn": "霸王之鞋"
+  },
+  "霸王戒指": {
+    "en": "Overlord Ring",
+    "cn": "霸王戒指"
+  },
+  "霸王项链": {
+    "en": "Overlord pendant",
+    "cn": "霸王项链"
+  },
+  "凰焰之扇": {
+    "en": "Flame Fan",
+    "cn": "凰焰之扇"
+  },
+  "凰焰上衣": {
+    "en": "Flame Armor",
+    "cn": "凰焰上衣"
+  },
+  "凰焰帽子": {
+    "en": "Flame Hat",
+    "cn": "凰焰帽子"
+  },
+  "凰焰之鞋": {
+    "en": "Flame Shoes",
+    "cn": "凰焰之鞋"
+  },
+  "凰焰戒指": {
+    "en": "Flame Ring",
+    "cn": "凰焰戒指"
+  },
+  "凰焰项链": {
+    "en": "Flame Necklace",
+    "cn": "凰焰项链"
+  },
+  "套装说明": {
+    "en": "Set description",
+    "cn": "套装说明"
+  },
+  "俩件套": {
+    "en": "Two-piece",
+    "cn": "两件套"
+  },
+  "四件套": {
+    "en": "Four-piece",
+    "cn": "四件套"
+  },
+  "六件套": {
+    "en": "Six-piece",
+    "cn": "六件套"
+  }
+}

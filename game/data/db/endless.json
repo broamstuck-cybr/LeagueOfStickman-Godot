@@ -1,0 +1,1726 @@
+{
+  "floors": [
+    {
+      "id": 101,
+      "rating": 15,
+      "score": 20,
+      "copper": 100,
+      "coin": 60,
+      "items": []
+    },
+    {
+      "id": 102,
+      "rating": 33,
+      "score": 30,
+      "copper": 105,
+      "coin": 144,
+      "items": []
+    },
+    {
+      "id": 103,
+      "rating": 54,
+      "score": 40,
+      "copper": 110,
+      "coin": 407,
+      "items": []
+    },
+    {
+      "id": 104,
+      "rating": 72,
+      "score": 50,
+      "copper": 115,
+      "coin": 688,
+      "items": []
+    },
+    {
+      "id": 105,
+      "rating": 90,
+      "score": 60,
+      "copper": 120,
+      "coin": 976,
+      "items": []
+    },
+    {
+      "id": 106,
+      "rating": 126,
+      "score": 70,
+      "copper": 125,
+      "coin": 1246,
+      "items": []
+    },
+    {
+      "id": 107,
+      "rating": 144,
+      "score": 80,
+      "copper": 130,
+      "coin": 1535,
+      "items": []
+    },
+    {
+      "id": 108,
+      "rating": 162,
+      "score": 90,
+      "copper": 135,
+      "coin": 2219,
+      "items": []
+    },
+    {
+      "id": 109,
+      "rating": 183,
+      "score": 100,
+      "copper": 140,
+      "coin": 3119,
+      "items": []
+    },
+    {
+      "id": 110,
+      "rating": 204,
+      "score": 500,
+      "copper": 145,
+      "coin": 3133,
+      "items": []
+    },
+    {
+      "id": 111,
+      "rating": 219,
+      "score": 120,
+      "copper": 150,
+      "coin": 3643,
+      "items": []
+    },
+    {
+      "id": 112,
+      "rating": 240,
+      "score": 130,
+      "copper": 155,
+      "coin": 4770,
+      "items": []
+    },
+    {
+      "id": 113,
+      "rating": 261,
+      "score": 140,
+      "copper": 160,
+      "coin": 6530,
+      "items": []
+    },
+    {
+      "id": 114,
+      "rating": 273,
+      "score": 150,
+      "copper": 165,
+      "coin": 8939,
+      "items": []
+    },
+    {
+      "id": 115,
+      "rating": 285,
+      "score": 1000,
+      "copper": 170,
+      "coin": 8956,
+      "items": []
+    },
+    {
+      "id": 116,
+      "rating": 312,
+      "score": 170,
+      "copper": 175,
+      "coin": 10981,
+      "items": []
+    },
+    {
+      "id": 117,
+      "rating": 330,
+      "score": 180,
+      "copper": 180,
+      "coin": 13261,
+      "items": []
+    },
+    {
+      "id": 118,
+      "rating": 405,
+      "score": 190,
+      "copper": 185,
+      "coin": 15802,
+      "items": []
+    },
+    {
+      "id": 119,
+      "rating": 369,
+      "score": 200,
+      "copper": 190,
+      "coin": 18610,
+      "items": []
+    },
+    {
+      "id": 120,
+      "rating": 384,
+      "score": 1500,
+      "copper": 195,
+      "coin": 18847,
+      "items": []
+    },
+    {
+      "id": 121,
+      "rating": 405,
+      "score": 220,
+      "copper": 200,
+      "coin": 21247,
+      "items": []
+    },
+    {
+      "id": 122,
+      "rating": 426,
+      "score": 230,
+      "copper": 205,
+      "coin": 23920,
+      "items": []
+    },
+    {
+      "id": 123,
+      "rating": 498,
+      "score": 240,
+      "copper": 210,
+      "coin": 30772,
+      "items": []
+    },
+    {
+      "id": 124,
+      "rating": 459,
+      "score": 250,
+      "copper": 215,
+      "coin": 33760,
+      "items": []
+    },
+    {
+      "id": 125,
+      "rating": 480,
+      "score": 2000,
+      "copper": 220,
+      "coin": 34672,
+      "items": []
+    },
+    {
+      "id": 126,
+      "rating": 498,
+      "score": 270,
+      "copper": 225,
+      "coin": 37235,
+      "items": []
+    },
+    {
+      "id": 127,
+      "rating": 516,
+      "score": 280,
+      "copper": 230,
+      "coin": 39356,
+      "items": []
+    },
+    {
+      "id": 128,
+      "rating": 594,
+      "score": 290,
+      "copper": 235,
+      "coin": 42450,
+      "items": []
+    },
+    {
+      "id": 129,
+      "rating": 555,
+      "score": 300,
+      "copper": 240,
+      "coin": 44418,
+      "items": []
+    },
+    {
+      "id": 130,
+      "rating": 579,
+      "score": 2500,
+      "copper": 245,
+      "coin": 45370,
+      "items": []
+    },
+    {
+      "id": 131,
+      "rating": 594,
+      "score": 320,
+      "copper": 250,
+      "coin": 48610,
+      "items": []
+    },
+    {
+      "id": 132,
+      "rating": 609,
+      "score": 330,
+      "copper": 255,
+      "coin": 51886,
+      "items": []
+    },
+    {
+      "id": 133,
+      "rating": 684,
+      "score": 340,
+      "copper": 260,
+      "coin": 56098,
+      "items": []
+    },
+    {
+      "id": 134,
+      "rating": 648,
+      "score": 350,
+      "copper": 265,
+      "coin": 58689,
+      "items": []
+    },
+    {
+      "id": 135,
+      "rating": 666,
+      "score": 3000,
+      "copper": 270,
+      "coin": 59681,
+      "items": []
+    },
+    {
+      "id": 136,
+      "rating": 684,
+      "score": 370,
+      "copper": 275,
+      "coin": 62586,
+      "items": []
+    },
+    {
+      "id": 137,
+      "rating": 702,
+      "score": 380,
+      "copper": 280,
+      "coin": 66042,
+      "items": []
+    },
+    {
+      "id": 138,
+      "rating": 780,
+      "score": 390,
+      "copper": 285,
+      "coin": 70259,
+      "items": []
+    },
+    {
+      "id": 139,
+      "rating": 741,
+      "score": 400,
+      "copper": 290,
+      "coin": 73787,
+      "items": []
+    },
+    {
+      "id": 140,
+      "rating": 1530,
+      "score": 3500,
+      "copper": 295,
+      "coin": 74084,
+      "items": []
+    },
+    {
+      "id": 141,
+      "rating": 1560,
+      "score": 420,
+      "copper": 300,
+      "coin": 77684,
+      "items": []
+    },
+    {
+      "id": 142,
+      "rating": 1590,
+      "score": 430,
+      "copper": 305,
+      "coin": 81320,
+      "items": []
+    },
+    {
+      "id": 143,
+      "rating": 1740,
+      "score": 440,
+      "copper": 310,
+      "coin": 84992,
+      "items": []
+    },
+    {
+      "id": 144,
+      "rating": 1668,
+      "score": 450,
+      "copper": 315,
+      "coin": 88700,
+      "items": []
+    },
+    {
+      "id": 145,
+      "rating": 1704,
+      "score": 4000,
+      "copper": 320,
+      "coin": 89012,
+      "items": []
+    },
+    {
+      "id": 146,
+      "rating": 1740,
+      "score": 470,
+      "copper": 325,
+      "coin": 93557,
+      "items": []
+    },
+    {
+      "id": 147,
+      "rating": 1776,
+      "score": 480,
+      "copper": 330,
+      "coin": 98143,
+      "items": []
+    },
+    {
+      "id": 148,
+      "rating": 1944,
+      "score": 490,
+      "copper": 335,
+      "coin": 102770,
+      "items": []
+    },
+    {
+      "id": 149,
+      "rating": 2112,
+      "score": 500,
+      "copper": 340,
+      "coin": 107438,
+      "items": []
+    },
+    {
+      "id": 150,
+      "rating": 5000,
+      "score": 5000,
+      "copper": 345,
+      "coin": 108550,
+      "items": []
+    },
+    {
+      "id": 151,
+      "rating": 7000,
+      "score": 520,
+      "copper": 350,
+      "coin": 109662,
+      "items": []
+    },
+    {
+      "id": 152,
+      "rating": 9000,
+      "score": 530,
+      "copper": 355,
+      "coin": 110774,
+      "items": []
+    },
+    {
+      "id": 153,
+      "rating": 11000,
+      "score": 540,
+      "copper": 360,
+      "coin": 111886,
+      "items": []
+    },
+    {
+      "id": 154,
+      "rating": 13000,
+      "score": 550,
+      "copper": 365,
+      "coin": 112998,
+      "items": []
+    },
+    {
+      "id": 155,
+      "rating": 15000,
+      "score": 6000,
+      "copper": 370,
+      "coin": 114110,
+      "items": []
+    },
+    {
+      "id": 156,
+      "rating": 17000,
+      "score": 570,
+      "copper": 375,
+      "coin": 115222,
+      "items": []
+    },
+    {
+      "id": 157,
+      "rating": 19000,
+      "score": 580,
+      "copper": 380,
+      "coin": 116334,
+      "items": []
+    },
+    {
+      "id": 158,
+      "rating": 21000,
+      "score": 590,
+      "copper": 385,
+      "coin": 117446,
+      "items": []
+    },
+    {
+      "id": 159,
+      "rating": 23000,
+      "score": 600,
+      "copper": 390,
+      "coin": 118558,
+      "items": []
+    },
+    {
+      "id": 160,
+      "rating": 50000,
+      "score": 7000,
+      "copper": 395,
+      "coin": 119670,
+      "items": []
+    },
+    {
+      "id": 201,
+      "rating": 27,
+      "score": 30,
+      "copper": 360,
+      "coin": 60,
+      "items": []
+    },
+    {
+      "id": 202,
+      "rating": 36,
+      "score": 45,
+      "copper": 366,
+      "coin": 144,
+      "items": []
+    },
+    {
+      "id": 203,
+      "rating": 54,
+      "score": 60,
+      "copper": 372,
+      "coin": 407,
+      "items": []
+    },
+    {
+      "id": 204,
+      "rating": 72,
+      "score": 75,
+      "copper": 378,
+      "coin": 688,
+      "items": []
+    },
+    {
+      "id": 205,
+      "rating": 90,
+      "score": 90,
+      "copper": 384,
+      "coin": 976,
+      "items": []
+    },
+    {
+      "id": 206,
+      "rating": 126,
+      "score": 105,
+      "copper": 390,
+      "coin": 1246,
+      "items": []
+    },
+    {
+      "id": 207,
+      "rating": 144,
+      "score": 120,
+      "copper": 396,
+      "coin": 1535,
+      "items": []
+    },
+    {
+      "id": 208,
+      "rating": 162,
+      "score": 135,
+      "copper": 402,
+      "coin": 2219,
+      "items": []
+    },
+    {
+      "id": 209,
+      "rating": 183,
+      "score": 150,
+      "copper": 408,
+      "coin": 3119,
+      "items": []
+    },
+    {
+      "id": 210,
+      "rating": 204,
+      "score": 500,
+      "copper": 414,
+      "coin": 3133,
+      "items": []
+    },
+    {
+      "id": 211,
+      "rating": 219,
+      "score": 180,
+      "copper": 420,
+      "coin": 3643,
+      "items": []
+    },
+    {
+      "id": 212,
+      "rating": 240,
+      "score": 195,
+      "copper": 426,
+      "coin": 4770,
+      "items": []
+    },
+    {
+      "id": 213,
+      "rating": 261,
+      "score": 210,
+      "copper": 432,
+      "coin": 6530,
+      "items": []
+    },
+    {
+      "id": 214,
+      "rating": 273,
+      "score": 225,
+      "copper": 438,
+      "coin": 8939,
+      "items": []
+    },
+    {
+      "id": 215,
+      "rating": 285,
+      "score": 1000,
+      "copper": 444,
+      "coin": 8956,
+      "items": []
+    },
+    {
+      "id": 216,
+      "rating": 312,
+      "score": 255,
+      "copper": 450,
+      "coin": 10981,
+      "items": []
+    },
+    {
+      "id": 217,
+      "rating": 330,
+      "score": 270,
+      "copper": 456,
+      "coin": 13261,
+      "items": []
+    },
+    {
+      "id": 218,
+      "rating": 405,
+      "score": 285,
+      "copper": 462,
+      "coin": 15802,
+      "items": []
+    },
+    {
+      "id": 219,
+      "rating": 369,
+      "score": 300,
+      "copper": 468,
+      "coin": 18610,
+      "items": []
+    },
+    {
+      "id": 220,
+      "rating": 384,
+      "score": 1500,
+      "copper": 474,
+      "coin": 18847,
+      "items": []
+    },
+    {
+      "id": 221,
+      "rating": 405,
+      "score": 330,
+      "copper": 480,
+      "coin": 21247,
+      "items": []
+    },
+    {
+      "id": 222,
+      "rating": 426,
+      "score": 345,
+      "copper": 486,
+      "coin": 23920,
+      "items": []
+    },
+    {
+      "id": 223,
+      "rating": 498,
+      "score": 360,
+      "copper": 492,
+      "coin": 30772,
+      "items": []
+    },
+    {
+      "id": 224,
+      "rating": 459,
+      "score": 375,
+      "copper": 498,
+      "coin": 33760,
+      "items": []
+    },
+    {
+      "id": 225,
+      "rating": 480,
+      "score": 2000,
+      "copper": 504,
+      "coin": 34672,
+      "items": []
+    },
+    {
+      "id": 226,
+      "rating": 498,
+      "score": 405,
+      "copper": 510,
+      "coin": 37235,
+      "items": []
+    },
+    {
+      "id": 227,
+      "rating": 516,
+      "score": 420,
+      "copper": 516,
+      "coin": 39356,
+      "items": []
+    },
+    {
+      "id": 228,
+      "rating": 594,
+      "score": 435,
+      "copper": 522,
+      "coin": 42450,
+      "items": []
+    },
+    {
+      "id": 229,
+      "rating": 555,
+      "score": 450,
+      "copper": 528,
+      "coin": 44418,
+      "items": []
+    },
+    {
+      "id": 230,
+      "rating": 579,
+      "score": 2500,
+      "copper": 534,
+      "coin": 45370,
+      "items": []
+    },
+    {
+      "id": 231,
+      "rating": 594,
+      "score": 480,
+      "copper": 540,
+      "coin": 48610,
+      "items": []
+    },
+    {
+      "id": 232,
+      "rating": 609,
+      "score": 495,
+      "copper": 546,
+      "coin": 51886,
+      "items": []
+    },
+    {
+      "id": 233,
+      "rating": 684,
+      "score": 510,
+      "copper": 552,
+      "coin": 56098,
+      "items": []
+    },
+    {
+      "id": 234,
+      "rating": 648,
+      "score": 525,
+      "copper": 558,
+      "coin": 58689,
+      "items": []
+    },
+    {
+      "id": 235,
+      "rating": 666,
+      "score": 3000,
+      "copper": 564,
+      "coin": 59681,
+      "items": []
+    },
+    {
+      "id": 236,
+      "rating": 684,
+      "score": 555,
+      "copper": 570,
+      "coin": 62586,
+      "items": []
+    },
+    {
+      "id": 237,
+      "rating": 702,
+      "score": 570,
+      "copper": 576,
+      "coin": 66042,
+      "items": []
+    },
+    {
+      "id": 238,
+      "rating": 780,
+      "score": 585,
+      "copper": 582,
+      "coin": 70259,
+      "items": []
+    },
+    {
+      "id": 239,
+      "rating": 741,
+      "score": 600,
+      "copper": 588,
+      "coin": 73787,
+      "items": []
+    },
+    {
+      "id": 240,
+      "rating": 1530,
+      "score": 3500,
+      "copper": 594,
+      "coin": 74084,
+      "items": []
+    },
+    {
+      "id": 241,
+      "rating": 1560,
+      "score": 630,
+      "copper": 600,
+      "coin": 77684,
+      "items": []
+    },
+    {
+      "id": 242,
+      "rating": 1590,
+      "score": 645,
+      "copper": 606,
+      "coin": 81320,
+      "items": []
+    },
+    {
+      "id": 243,
+      "rating": 1740,
+      "score": 660,
+      "copper": 612,
+      "coin": 84992,
+      "items": []
+    },
+    {
+      "id": 244,
+      "rating": 1668,
+      "score": 675,
+      "copper": 618,
+      "coin": 88700,
+      "items": []
+    },
+    {
+      "id": 245,
+      "rating": 1704,
+      "score": 4000,
+      "copper": 624,
+      "coin": 89012,
+      "items": []
+    },
+    {
+      "id": 246,
+      "rating": 1740,
+      "score": 705,
+      "copper": 630,
+      "coin": 93557,
+      "items": []
+    },
+    {
+      "id": 247,
+      "rating": 1776,
+      "score": 720,
+      "copper": 636,
+      "coin": 98143,
+      "items": []
+    },
+    {
+      "id": 248,
+      "rating": 1944,
+      "score": 735,
+      "copper": 642,
+      "coin": 102770,
+      "items": []
+    },
+    {
+      "id": 249,
+      "rating": 2112,
+      "score": 750,
+      "copper": 648,
+      "coin": 107438,
+      "items": []
+    },
+    {
+      "id": 250,
+      "rating": 5000,
+      "score": 5000,
+      "copper": 654,
+      "coin": 108550,
+      "items": []
+    },
+    {
+      "id": 251,
+      "rating": 8000,
+      "score": 760,
+      "copper": 660,
+      "coin": 109662,
+      "items": []
+    },
+    {
+      "id": 252,
+      "rating": 11000,
+      "score": 770,
+      "copper": 666,
+      "coin": 110774,
+      "items": []
+    },
+    {
+      "id": 253,
+      "rating": 14000,
+      "score": 780,
+      "copper": 672,
+      "coin": 111886,
+      "items": []
+    },
+    {
+      "id": 254,
+      "rating": 17000,
+      "score": 790,
+      "copper": 678,
+      "coin": 112998,
+      "items": []
+    },
+    {
+      "id": 255,
+      "rating": 20000,
+      "score": 6000,
+      "copper": 684,
+      "coin": 114110,
+      "items": []
+    },
+    {
+      "id": 256,
+      "rating": 23000,
+      "score": 810,
+      "copper": 690,
+      "coin": 115222,
+      "items": []
+    },
+    {
+      "id": 257,
+      "rating": 26000,
+      "score": 820,
+      "copper": 696,
+      "coin": 116334,
+      "items": []
+    },
+    {
+      "id": 258,
+      "rating": 29000,
+      "score": 830,
+      "copper": 702,
+      "coin": 117446,
+      "items": []
+    },
+    {
+      "id": 259,
+      "rating": 32000,
+      "score": 840,
+      "copper": 708,
+      "coin": 118558,
+      "items": []
+    },
+    {
+      "id": 260,
+      "rating": 70000,
+      "score": 7000,
+      "copper": 714,
+      "coin": 119670,
+      "items": []
+    },
+    {
+      "id": 301,
+      "rating": 108,
+      "score": 50,
+      "copper": 720,
+      "coin": 60,
+      "items": []
+    },
+    {
+      "id": 302,
+      "rating": 135,
+      "score": 75,
+      "copper": 728,
+      "coin": 144,
+      "items": []
+    },
+    {
+      "id": 303,
+      "rating": 162,
+      "score": 100,
+      "copper": 736,
+      "coin": 407,
+      "items": []
+    },
+    {
+      "id": 304,
+      "rating": 189,
+      "score": 125,
+      "copper": 744,
+      "coin": 688,
+      "items": []
+    },
+    {
+      "id": 305,
+      "rating": 216,
+      "score": 150,
+      "copper": 752,
+      "coin": 976,
+      "items": []
+    },
+    {
+      "id": 306,
+      "rating": 243,
+      "score": 175,
+      "copper": 760,
+      "coin": 1246,
+      "items": []
+    },
+    {
+      "id": 307,
+      "rating": 270,
+      "score": 200,
+      "copper": 768,
+      "coin": 1535,
+      "items": []
+    },
+    {
+      "id": 308,
+      "rating": 297,
+      "score": 225,
+      "copper": 776,
+      "coin": 2219,
+      "items": []
+    },
+    {
+      "id": 309,
+      "rating": 324,
+      "score": 250,
+      "copper": 784,
+      "coin": 3119,
+      "items": []
+    },
+    {
+      "id": 310,
+      "rating": 351,
+      "score": 500,
+      "copper": 792,
+      "coin": 3133,
+      "items": []
+    },
+    {
+      "id": 311,
+      "rating": 378,
+      "score": 300,
+      "copper": 800,
+      "coin": 3643,
+      "items": []
+    },
+    {
+      "id": 312,
+      "rating": 405,
+      "score": 325,
+      "copper": 808,
+      "coin": 4770,
+      "items": []
+    },
+    {
+      "id": 313,
+      "rating": 432,
+      "score": 350,
+      "copper": 816,
+      "coin": 6530,
+      "items": []
+    },
+    {
+      "id": 314,
+      "rating": 459,
+      "score": 375,
+      "copper": 824,
+      "coin": 8939,
+      "items": []
+    },
+    {
+      "id": 315,
+      "rating": 486,
+      "score": 1000,
+      "copper": 832,
+      "coin": 8956,
+      "items": []
+    },
+    {
+      "id": 316,
+      "rating": 513,
+      "score": 425,
+      "copper": 840,
+      "coin": 10981,
+      "items": []
+    },
+    {
+      "id": 317,
+      "rating": 540,
+      "score": 450,
+      "copper": 848,
+      "coin": 13261,
+      "items": []
+    },
+    {
+      "id": 318,
+      "rating": 567,
+      "score": 475,
+      "copper": 856,
+      "coin": 15802,
+      "items": []
+    },
+    {
+      "id": 319,
+      "rating": 594,
+      "score": 500,
+      "copper": 864,
+      "coin": 18610,
+      "items": []
+    },
+    {
+      "id": 320,
+      "rating": 621,
+      "score": 1500,
+      "copper": 872,
+      "coin": 18847,
+      "items": []
+    },
+    {
+      "id": 321,
+      "rating": 648,
+      "score": 550,
+      "copper": 880,
+      "coin": 21247,
+      "items": []
+    },
+    {
+      "id": 322,
+      "rating": 675,
+      "score": 575,
+      "copper": 888,
+      "coin": 23920,
+      "items": []
+    },
+    {
+      "id": 323,
+      "rating": 702,
+      "score": 600,
+      "copper": 896,
+      "coin": 30772,
+      "items": []
+    },
+    {
+      "id": 324,
+      "rating": 729,
+      "score": 625,
+      "copper": 904,
+      "coin": 33760,
+      "items": []
+    },
+    {
+      "id": 325,
+      "rating": 756,
+      "score": 2000,
+      "copper": 912,
+      "coin": 34672,
+      "items": []
+    },
+    {
+      "id": 326,
+      "rating": 783,
+      "score": 675,
+      "copper": 920,
+      "coin": 37235,
+      "items": []
+    },
+    {
+      "id": 327,
+      "rating": 810,
+      "score": 700,
+      "copper": 928,
+      "coin": 39356,
+      "items": []
+    },
+    {
+      "id": 328,
+      "rating": 837,
+      "score": 725,
+      "copper": 936,
+      "coin": 42450,
+      "items": []
+    },
+    {
+      "id": 329,
+      "rating": 864,
+      "score": 750,
+      "copper": 944,
+      "coin": 44418,
+      "items": []
+    },
+    {
+      "id": 330,
+      "rating": 891,
+      "score": 2500,
+      "copper": 952,
+      "coin": 45370,
+      "items": []
+    },
+    {
+      "id": 331,
+      "rating": 918,
+      "score": 800,
+      "copper": 960,
+      "coin": 48610,
+      "items": []
+    },
+    {
+      "id": 332,
+      "rating": 945,
+      "score": 825,
+      "copper": 968,
+      "coin": 51886,
+      "items": []
+    },
+    {
+      "id": 333,
+      "rating": 972,
+      "score": 850,
+      "copper": 976,
+      "coin": 56098,
+      "items": []
+    },
+    {
+      "id": 334,
+      "rating": 999,
+      "score": 875,
+      "copper": 984,
+      "coin": 58689,
+      "items": []
+    },
+    {
+      "id": 335,
+      "rating": 1026,
+      "score": 3000,
+      "copper": 992,
+      "coin": 59681,
+      "items": []
+    },
+    {
+      "id": 336,
+      "rating": 1053,
+      "score": 925,
+      "copper": 1000,
+      "coin": 62586,
+      "items": []
+    },
+    {
+      "id": 337,
+      "rating": 1080,
+      "score": 950,
+      "copper": 1008,
+      "coin": 66042,
+      "items": []
+    },
+    {
+      "id": 338,
+      "rating": 1107,
+      "score": 975,
+      "copper": 1016,
+      "coin": 70259,
+      "items": []
+    },
+    {
+      "id": 339,
+      "rating": 1134,
+      "score": 1000,
+      "copper": 1024,
+      "coin": 73787,
+      "items": []
+    },
+    {
+      "id": 340,
+      "rating": 4644,
+      "score": 3500,
+      "copper": 1032,
+      "coin": 74084,
+      "items": []
+    },
+    {
+      "id": 341,
+      "rating": 4752,
+      "score": 1050,
+      "copper": 1040,
+      "coin": 77684,
+      "items": []
+    },
+    {
+      "id": 342,
+      "rating": 4860,
+      "score": 1075,
+      "copper": 1048,
+      "coin": 81320,
+      "items": []
+    },
+    {
+      "id": 343,
+      "rating": 4968,
+      "score": 1100,
+      "copper": 1056,
+      "coin": 84992,
+      "items": []
+    },
+    {
+      "id": 344,
+      "rating": 5076,
+      "score": 1125,
+      "copper": 1064,
+      "coin": 88700,
+      "items": []
+    },
+    {
+      "id": 345,
+      "rating": 5184,
+      "score": 4000,
+      "copper": 1072,
+      "coin": 89012,
+      "items": []
+    },
+    {
+      "id": 346,
+      "rating": 5292,
+      "score": 1175,
+      "copper": 1080,
+      "coin": 93557,
+      "items": []
+    },
+    {
+      "id": 347,
+      "rating": 5400,
+      "score": 1200,
+      "copper": 1088,
+      "coin": 98143,
+      "items": []
+    },
+    {
+      "id": 348,
+      "rating": 5508,
+      "score": 1225,
+      "copper": 1096,
+      "coin": 102770,
+      "items": []
+    },
+    {
+      "id": 349,
+      "rating": 5616,
+      "score": 1250,
+      "copper": 1104,
+      "coin": 107438,
+      "items": []
+    },
+    {
+      "id": 350,
+      "rating": 5724,
+      "score": 5000,
+      "copper": 1112,
+      "coin": 108550,
+      "items": []
+    },
+    {
+      "id": 351,
+      "rating": 10000,
+      "score": 1300,
+      "copper": 1120,
+      "coin": 109662,
+      "items": []
+    },
+    {
+      "id": 352,
+      "rating": 15000,
+      "score": 1325,
+      "copper": 1128,
+      "coin": 110774,
+      "items": []
+    },
+    {
+      "id": 353,
+      "rating": 20000,
+      "score": 1350,
+      "copper": 1136,
+      "coin": 111886,
+      "items": []
+    },
+    {
+      "id": 354,
+      "rating": 25000,
+      "score": 1375,
+      "copper": 1144,
+      "coin": 112998,
+      "items": []
+    },
+    {
+      "id": 355,
+      "rating": 30000,
+      "score": 6000,
+      "copper": 1152,
+      "coin": 114110,
+      "items": []
+    },
+    {
+      "id": 356,
+      "rating": 35000,
+      "score": 1425,
+      "copper": 1160,
+      "coin": 115222,
+      "items": []
+    },
+    {
+      "id": 357,
+      "rating": 40000,
+      "score": 1450,
+      "copper": 1168,
+      "coin": 116334,
+      "items": []
+    },
+    {
+      "id": 358,
+      "rating": 45000,
+      "score": 1475,
+      "copper": 1176,
+      "coin": 117446,
+      "items": []
+    },
+    {
+      "id": 359,
+      "rating": 50000,
+      "score": 1500,
+      "copper": 1184,
+      "coin": 118558,
+      "items": []
+    },
+    {
+      "id": 360,
+      "rating": 55000,
+      "score": 7000,
+      "copper": 1192,
+      "coin": 119670,
+      "items": []
+    }
+  ],
+  "tasks": [
+    {
+      "id": "1001",
+      "desc": "Kill 10 Normal Monster(s) in ↓  Normal Dungeons",
+      "req": 1,
+      "amount": 10,
+      "reward": 3
+    },
+    {
+      "id": "1002",
+      "desc": "Kill 5 Elite Monster(s) in↓ Normal Dungeons",
+      "req": 2,
+      "amount": 5,
+      "reward": 3
+    },
+    {
+      "id": "1003",
+      "desc": "Trail hero 1 time",
+      "req": 30,
+      "amount": 1,
+      "reward": 3
+    },
+    {
+      "id": "1004",
+      "desc": "Clear Normal Dungeons for 2 time(s)",
+      "req": 4,
+      "amount": 2,
+      "reward": 3
+    },
+    {
+      "id": "1005",
+      "desc": "Kill 10 Normal Monster(s) in ↓  Normal Dungeons",
+      "req": 1,
+      "amount": 10,
+      "reward": 3
+    },
+    {
+      "id": "1006",
+      "desc": "Kill 5 Elite Monster(s) in↓ Normal Dungeons",
+      "req": 2,
+      "amount": 5,
+      "reward": 3
+    },
+    {
+      "id": "1007",
+      "desc": "Trail hero 1 time",
+      "req": 30,
+      "amount": 1,
+      "reward": 3
+    },
+    {
+      "id": "1008",
+      "desc": "Clear Normal Dungeons for 3 time(s)",
+      "req": 4,
+      "amount": 3,
+      "reward": 3
+    },
+    {
+      "id": "1009",
+      "desc": "Kill 10 Normal Monster(s) in ↓  Normal Dungeons",
+      "req": 1,
+      "amount": 10,
+      "reward": 3
+    },
+    {
+      "id": "1010",
+      "desc": "Kill 5 Elite Monster(s) in↓ Normal Dungeons",
+      "req": 2,
+      "amount": 5,
+      "reward": 3
+    },
+    {
+      "id": "1011",
+      "desc": "Trail hero 1 time",
+      "req": 30,
+      "amount": 1,
+      "reward": 3
+    },
+    {
+      "id": "1012",
+      "desc": "Clear Normal Dungeons for 3 time(s)",
+      "req": 4,
+      "amount": 3,
+      "reward": 3
+    },
+    {
+      "id": "1013",
+      "desc": "Kill 10 Normal Monster(s) in ↓  Normal Dungeons",
+      "req": 1,
+      "amount": 10,
+      "reward": 3
+    },
+    {
+      "id": "1014",
+      "desc": "Kill 5 Elite Monster(s) in↓ Normal Dungeons",
+      "req": 2,
+      "amount": 5,
+      "reward": 3
+    },
+    {
+      "id": "1015",
+      "desc": "Trail hero 1 time",
+      "req": 30,
+      "amount": 1,
+      "reward": 3
+    },
+    {
+      "id": "1016",
+      "desc": "Clear Normal Dungeons for 4 time(s)",
+      "req": 4,
+      "amount": 4,
+      "reward": 3
+    },
+    {
+      "id": "1017",
+      "desc": "Kill 10 Normal Monster(s) in ↓  Normal Dungeons",
+      "req": 1,
+      "amount": 10,
+      "reward": 3
+    },
+    {
+      "id": "1018",
+      "desc": "Kill 5 Elite Monster(s) in↓ Normal Dungeons",
+      "req": 2,
+      "amount": 5,
+      "reward": 3
+    },
+    {
+      "id": "1019",
+      "desc": "Trail hero 1 time",
+      "req": 30,
+      "amount": 1,
+      "reward": 3
+    },
+    {
+      "id": "1020",
+      "desc": "Clear Normal Dungeons for 4 time(s)",
+      "req": 4,
+      "amount": 4,
+      "reward": 3
+    }
+  ],
+  "boss_pool": [
+    "1001++",
+    "1001+++",
+    "1002++",
+    "1002+++",
+    "1003++",
+    "1003+++",
+    "1004++",
+    "1004+++",
+    "1005++",
+    "1005+++",
+    "1006++",
+    "1006+++",
+    "1006++++",
+    "1008+++",
+    "1008++++",
+    "1009+++",
+    "1009++++",
+    "1010+++",
+    "1010++++",
+    "1011+++",
+    "1011++++",
+    "1012+++",
+    "1012++++",
+    "1013+++",
+    "1014+++",
+    "1015+++",
+    "1015++++",
+    "1016+++",
+    "1016++++",
+    "1017+++",
+    "1017++++",
+    "1020+++",
+    "1020++++",
+    "1032+++",
+    "1032++++",
+    "1033+++",
+    "1033++++",
+    "1034+++",
+    "1034++++",
+    "1035+++",
+    "1035++++",
+    "1036+++",
+    "1036++++",
+    "1037+++",
+    "1037++++",
+    "1038+++",
+    "1038++++",
+    "1039+",
+    "1039+++",
+    "1039++++",
+    "1040+++",
+    "1040++++",
+    "1042+++",
+    "1042++++",
+    "1043++",
+    "1043+++",
+    "1043++++",
+    "1044+++",
+    "1044++++",
+    "1045++",
+    "1045+++",
+    "1045++++",
+    "2001++",
+    "2001+++",
+    "2002++",
+    "2002+++",
+    "2003++",
+    "2003+++",
+    "2004++",
+    "2004+++",
+    "2005++",
+    "2005+++",
+    "2006++",
+    "2006+++",
+    "2007++",
+    "2007+++",
+    "2008++",
+    "2008+++",
+    "2009++",
+    "2009+++",
+    "2010++",
+    "2010+++",
+    "2011++",
+    "2011+++",
+    "2012",
+    "2012+",
+    "2012++",
+    "2012+++",
+    "2013",
+    "2013+",
+    "2013++",
+    "2013+++",
+    "2014",
+    "2014+",
+    "2014++",
+    "2014+++",
+    "2015+",
+    "2015++",
+    "2015+++",
+    "2017+++",
+    "2122",
+    "2200",
+    "2201",
+    "2202",
+    "2203",
+    "2204",
+    "3012++",
+    "3013++",
+    "3014++",
+    "3015++",
+    "3016++",
+    "3017++",
+    "3018++",
+    "3019++",
+    "3020++",
+    "3021++",
+    "3022++",
+    "3023++",
+    "3024++",
+    "3025++",
+    "3026++",
+    "3027++",
+    "3028++",
+    "3029++",
+    "3030++",
+    "3031++",
+    "3032++",
+    "3033++",
+    "3034++",
+    "3035++",
+    "3036++",
+    "3037++",
+    "3038++",
+    "3039+++",
+    "3040+++",
+    "3041+++",
+    "3042+++",
+    "3043+++"
+  ]
+}

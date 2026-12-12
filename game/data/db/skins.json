@@ -1,0 +1,356 @@
+{
+  "1001": [
+    {
+      "skin_id": "1001",
+      "name": "Gus",
+      "cn_name": "盖伦",
+      "price": 0,
+      "playable": true
+    },
+    {
+      "skin_id": "1001A",
+      "name": "Hellfire",
+      "cn_name": "地狱火",
+      "price": 100,
+      "playable": true
+    }
+  ],
+  "1005": [
+    {
+      "skin_id": "1005",
+      "name": "Athy",
+      "cn_name": "寒冰",
+      "price": 0,
+      "playable": true
+    },
+    {
+      "skin_id": "1005A",
+      "name": "Light Arrow",
+      "cn_name": "光明之箭",
+      "price": 100,
+      "playable": true
+    },
+    {
+      "skin_id": "1005B",
+      "name": "STK Athy",
+      "cn_name": "STK寒冰",
+      "price": 600,
+      "playable": true
+    }
+  ],
+  "1003": [
+    {
+      "skin_id": "1003",
+      "name": "BM",
+      "cn_name": "剑圣",
+      "price": 0,
+      "playable": true
+    },
+    {
+      "skin_id": "1003A",
+      "name": "Infinite  BM",
+      "cn_name": "无极剑圣",
+      "price": 1000,
+      "playable": true
+    }
+  ],
+  "1006": [
+    {
+      "skin_id": "1006",
+      "name": "Feist",
+      "cn_name": "铁拳",
+      "price": 0,
+      "playable": true
+    }
+  ],
+  "1004": [
+    {
+      "skin_id": "1004",
+      "name": "Sven",
+      "cn_name": "流浪",
+      "price": 0,
+      "playable": true
+    }
+  ],
+  "1002": [
+    {
+      "skin_id": "1002",
+      "name": "Klown",
+      "cn_name": "小丑",
+      "price": 0,
+      "playable": true
+    }
+  ],
+  "1008": [
+    {
+      "skin_id": "1008",
+      "name": "Kalpa",
+      "cn_name": "劫",
+      "price": 0,
+      "playable": true
+    },
+    {
+      "skin_id": "1008A",
+      "name": "STK Kalpa",
+      "cn_name": "STK劫",
+      "price": 500,
+      "playable": true
+    }
+  ],
+  "1009": [
+    {
+      "skin_id": "1009",
+      "name": "Monkey",
+      "cn_name": "猴子",
+      "price": 0,
+      "playable": true
+    }
+  ],
+  "1010": [
+    {
+      "skin_id": "1010",
+      "name": "Raven",
+      "cn_name": "瑞文",
+      "price": 0,
+      "playable": true
+    },
+    {
+      "skin_id": "1010A",
+      "name": "STK Raven",
+      "cn_name": "STK瑞文",
+      "price": 1000,
+      "playable": true
+    }
+  ],
+  "1011": [
+    {
+      "skin_id": "1011",
+      "name": "Samurai",
+      "cn_name": "武士",
+      "price": 0,
+      "playable": true
+    },
+    {
+      "skin_id": "1011A",
+      "name": "STK Samurai",
+      "cn_name": "STK武士",
+      "price": 1000,
+      "playable": true
+    }
+  ],
+  "1012": [
+    {
+      "skin_id": "1012",
+      "name": "Hunter",
+      "cn_name": "猎手",
+      "price": 0,
+      "playable": true
+    },
+    {
+      "skin_id": "1012A",
+      "name": "Hunter Alt (1012A)",
+      "cn_name": "SKT猎手",
+      "price": 1000,
+      "playable": true
+    }
+  ],
+  "1013": [
+    {
+      "skin_id": "1013",
+      "name": "Vulcan",
+      "cn_name": "火神",
+      "price": 0,
+      "playable": true
+    }
+  ],
+  "1015": [
+    {
+      "skin_id": "1015",
+      "name": "Bladey",
+      "cn_name": "刀妹",
+      "price": 0,
+      "playable": true
+    },
+    {
+      "skin_id": "1015A",
+      "name": "STK Bladey",
+      "cn_name": "STK刀妹",
+      "price": 800,
+      "playable": true
+    },
+    {
+      "skin_id": "1015B",
+      "name": "Christmas Bladey",
+      "cn_name": "圣诞刀妹",
+      "price": 100,
+      "playable": true
+    }
+  ],
+  "1016": [
+    {
+      "skin_id": "1016",
+      "name": "Zilong",
+      "cn_name": "子龙",
+      "price": 0,
+      "playable": true
+    },
+    {
+      "skin_id": "1016A",
+      "name": "STK Zilong",
+      "cn_name": "STK子龙",
+      "price": 500,
+      "playable": true
+    }
+  ],
+  "1014": [
+    {
+      "skin_id": "1014",
+      "name": "Zero",
+      "cn_name": "八神",
+      "price": 0,
+      "playable": true
+    }
+  ],
+  "1017": [
+    {
+      "skin_id": "1017",
+      "name": "Monk",
+      "cn_name": "武僧",
+      "price": 0,
+      "playable": true
+    }
+  ],
+  "1032": [
+    {
+      "skin_id": "1032",
+      "name": "Prince",
+      "cn_name": "皇子",
+      "price": 0,
+      "playable": true
+    }
+  ],
+  "1033": [
+    {
+      "skin_id": "1033",
+      "name": "Shooter",
+      "cn_name": "女枪",
+      "price": 0,
+      "playable": true
+    }
+  ],
+  "1020": [
+    {
+      "skin_id": "1020",
+      "name": "Fox",
+      "cn_name": "灵狐",
+      "price": 0,
+      "playable": true
+    },
+    {
+      "skin_id": "1020A",
+      "name": "Charming",
+      "cn_name": "媚灵狐",
+      "price": 500,
+      "playable": true
+    }
+  ],
+  "1034": [
+    {
+      "skin_id": "1034",
+      "name": "Captain",
+      "cn_name": "船长",
+      "price": 0,
+      "playable": true
+    }
+  ],
+  "1035": [
+    {
+      "skin_id": "1035",
+      "name": "Reaper",
+      "cn_name": "收割者",
+      "price": 0,
+      "playable": true
+    }
+  ],
+  "1036": [
+    {
+      "skin_id": "1036",
+      "name": "Ninja",
+      "cn_name": "忍者",
+      "price": 0,
+      "playable": true
+    }
+  ],
+  "1037": [
+    {
+      "skin_id": "1037",
+      "name": "Fish",
+      "cn_name": "小鱼人",
+      "price": 0,
+      "playable": true
+    }
+  ],
+  "1038": [
+    {
+      "skin_id": "1038",
+      "name": "Sparta",
+      "cn_name": "斯巴达",
+      "price": 0,
+      "playable": true
+    }
+  ],
+  "1039": [
+    {
+      "skin_id": "1039",
+      "name": "Pulse Girl",
+      "cn_name": "脉冲少女",
+      "price": 0,
+      "playable": true
+    }
+  ],
+  "1040": [
+    {
+      "skin_id": "1040",
+      "name": "Bane",
+      "cn_name": "提莫",
+      "price": 0,
+      "playable": true
+    }
+  ],
+  "1042": [
+    {
+      "skin_id": "1042",
+      "name": "Rose",
+      "cn_name": "蔷薇",
+      "price": 0,
+      "playable": true
+    }
+  ],
+  "1043": [
+    {
+      "skin_id": "1043",
+      "name": "Taoist",
+      "cn_name": "天师",
+      "price": 0,
+      "playable": true
+    }
+  ],
+  "1044": [
+    {
+      "skin_id": "1044",
+      "name": "Santa Claus",
+      "cn_name": "圣诞老人",
+      "price": 0,
+      "playable": true
+    }
+  ],
+  "1045": [
+    {
+      "skin_id": "1045",
+      "name": "Zack",
+      "cn_name": "扎克",
+      "price": 0,
+      "playable": true
+    }
+  ]
+}
